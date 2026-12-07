@@ -1,0 +1,426 @@
+{
+  "id": "lesson-15",
+  "number": 15,
+  "title": "3B A really good ending?",
+  "subtitle": "B2.1 · The position of adverbs and adverbial phrases",
+  "status": "available",
+  "publishedAt": "2026-12-07",
+  "notification": {
+    "enabled": true,
+    "version": 1
+  },
+  "grammarIds": [
+    "grammar-lesson-15-adverb-position"
+  ],
+  "vocabularyId": "vocab-lesson-15-everyday-expressions",
+  "totalPoints": 21,
+  "blocks": [
+    {
+      "type": "grammar-link",
+      "title": "Положение наречий в предложении",
+      "text": "Категории наречий и обстоятельств, обычное положение и смысловые акценты.",
+      "grammarId": "grammar-lesson-15-adverb-position",
+      "buttonLabel": "Review grammar"
+    },
+    {
+      "type": "section",
+      "title": "1 · GRAMMAR — The position of adverbs and adverbial phrases"
+    },
+    {
+      "type": "exercise",
+      "id": "hw15-ex1a",
+      "title": "1a · Circle the adverb or adverbial phrase that is different.",
+      "instructions": "Circle the adverb or adverbial phrase that is different.",
+      "items": [
+        {
+          "id": "1a-1",
+          "number": 1,
+          "prompt": "time — all day / indoors / soon / tonight",
+          "example": true,
+          "exampleAnswer": "indoors"
+        },
+        {
+          "id": "1a-2",
+          "number": 2,
+          "prompt": "place",
+          "input": "select",
+          "options": [
+            "here",
+            "in fact",
+            "in the park",
+            "outside"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "1a-3",
+          "number": 3,
+          "prompt": "manner",
+          "input": "select",
+          "options": [
+            "absolutely",
+            "fluently",
+            "rudely",
+            "slowly"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "1a-4",
+          "number": 4,
+          "prompt": "degree",
+          "input": "select",
+          "options": [
+            "a bit",
+            "almost",
+            "hard",
+            "very"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "1a-5",
+          "number": 5,
+          "prompt": "comment",
+          "input": "select",
+          "options": [
+            "clearly",
+            "fortunately",
+            "obviously",
+            "sometimes"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "1a-6",
+          "number": 6,
+          "prompt": "frequency",
+          "input": "select",
+          "options": [
+            "always",
+            "hardly ever",
+            "normally",
+            "straight away"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw15-ex1b",
+      "title": "1b · Re-order the words to make sentences.",
+      "instructions": "Re-order the words to make sentences. Put the adverb in its usual position.",
+      "items": [
+        {
+          "id": "1b-1",
+          "number": 1,
+          "prompt": "I / umbrella / an / had / luckily / taken",
+          "example": true,
+          "exampleAnswer": "Luckily, I had taken an umbrella."
+        },
+        {
+          "id": "1b-2",
+          "number": 2,
+          "prompt": "ill / hardly ever / daughter / is / my",
+          "input": "text",
+          "answer": "My daughter is hardly ever ill.",
+          "acceptedAnswers": [
+            "My daughter is hardly ever ill."
+          ],
+          "words": [
+            "ill",
+            "hardly ever",
+            "daughter",
+            "is",
+            "my"
+          ],
+          "placeholder": "Write the complete sentence"
+        },
+        {
+          "id": "1b-3",
+          "number": 3,
+          "prompt": "parents / next year / are / his / retiring",
+          "input": "text",
+          "answer": "His parents are retiring next year.",
+          "acceptedAnswers": [
+            "His parents are retiring next year."
+          ],
+          "words": [
+            "parents",
+            "next year",
+            "are",
+            "his",
+            "retiring"
+          ],
+          "placeholder": "Write the complete sentence"
+        },
+        {
+          "id": "1b-4",
+          "number": 4,
+          "prompt": "boy / rude / teacher / was / to / the / extremely / his",
+          "input": "text",
+          "answer": "The boy was extremely rude to his teacher.",
+          "acceptedAnswers": [
+            "The boy was extremely rude to his teacher."
+          ],
+          "words": [
+            "boy",
+            "rude",
+            "teacher",
+            "was",
+            "to",
+            "the",
+            "extremely",
+            "his"
+          ],
+          "placeholder": "Write the complete sentence"
+        },
+        {
+          "id": "1b-5",
+          "number": 5,
+          "prompt": "dresses / my / stylishly / very / sister",
+          "input": "text",
+          "answer": "My sister dresses very stylishly.",
+          "acceptedAnswers": [
+            "My sister dresses very stylishly."
+          ],
+          "words": [
+            "dresses",
+            "my",
+            "stylishly",
+            "very",
+            "sister"
+          ],
+          "placeholder": "Write the complete sentence"
+        },
+        {
+          "id": "1b-6",
+          "number": 6,
+          "prompt": "is / James / apparently / divorced / getting",
+          "input": "text",
+          "answer": "Apparently, James is getting divorced.",
+          "acceptedAnswers": [
+            "Apparently, James is getting divorced.",
+            "James is apparently getting divorced."
+          ],
+          "words": [
+            "is",
+            "James",
+            "apparently",
+            "divorced",
+            "getting"
+          ],
+          "placeholder": "Write the complete sentence"
+        },
+        {
+          "id": "1b-7",
+          "number": 7,
+          "prompt": "were / would / you / never / thought / I / have / 30",
+          "input": "text",
+          "answer": "I would never have thought you were 30.",
+          "acceptedAnswers": [
+            "I would never have thought you were 30."
+          ],
+          "words": [
+            "were",
+            "would",
+            "you",
+            "never",
+            "thought",
+            "I",
+            "have",
+            "30"
+          ],
+          "placeholder": "Write the complete sentence"
+        },
+        {
+          "id": "1b-8",
+          "number": 8,
+          "prompt": "bandaged / was / by a nurse / his ankle / carefully",
+          "input": "text",
+          "answer": "His ankle was carefully bandaged by a nurse.",
+          "acceptedAnswers": [
+            "His ankle was carefully bandaged by a nurse.",
+            "His ankle was bandaged carefully by a nurse."
+          ],
+          "words": [
+            "bandaged",
+            "was",
+            "by a nurse",
+            "his ankle",
+            "carefully"
+          ],
+          "placeholder": "Write the complete sentence"
+        },
+        {
+          "id": "1b-9",
+          "number": 9,
+          "prompt": "be / in five minutes / I’ll / there",
+          "input": "text",
+          "answer": "I’ll be there in five minutes.",
+          "acceptedAnswers": [
+            "I’ll be there in five minutes.",
+            "I'll be there in five minutes."
+          ],
+          "words": [
+            "be",
+            "in five minutes",
+            "I’ll",
+            "there"
+          ],
+          "placeholder": "Write the complete sentence"
+        },
+        {
+          "id": "1b-10",
+          "number": 10,
+          "prompt": "go / much / the / to / later / in / I / summer / bed",
+          "input": "text",
+          "answer": "I go to bed much later in the summer.",
+          "acceptedAnswers": [
+            "I go to bed much later in the summer."
+          ],
+          "words": [
+            "go",
+            "much",
+            "the",
+            "to",
+            "later",
+            "in",
+            "I",
+            "summer",
+            "bed"
+          ],
+          "placeholder": "Write the complete sentence"
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw15-ex1c",
+      "title": "1c · Rewrite the sentences.",
+      "instructions": "In each sentence one of the highlighted adverbs or adverbial phrases is in the wrong position. Rewrite the sentences.",
+      "items": [
+        {
+          "id": "1c-1",
+          "number": 1,
+          "prompt": "He usually immediately gets up when his alarm rings.",
+          "highlightWords": [
+            "usually",
+            "immediately"
+          ],
+          "example": true,
+          "exampleAnswer": "He usually gets up immediately when his alarm rings."
+        },
+        {
+          "id": "1c-2",
+          "number": 2,
+          "prompt": "Although she studies a lot, she goes rarely to the library.",
+          "highlightWords": [
+            "a lot",
+            "rarely"
+          ],
+          "input": "text",
+          "answer": "Although she studies a lot, she rarely goes to the library.",
+          "acceptedAnswers": [
+            "Although she studies a lot, she rarely goes to the library."
+          ],
+          "placeholder": "Rewrite the complete sentence"
+        },
+        {
+          "id": "1c-3",
+          "number": 3,
+          "prompt": "I crashed my new car unfortunately last week.",
+          "highlightWords": [
+            "unfortunately",
+            "last week"
+          ],
+          "input": "text",
+          "answer": "Unfortunately, I crashed my new car last week.",
+          "acceptedAnswers": [
+            "Unfortunately, I crashed my new car last week.",
+            "I unfortunately crashed my new car last week."
+          ],
+          "placeholder": "Rewrite the complete sentence"
+        },
+        {
+          "id": "1c-4",
+          "number": 4,
+          "prompt": "Ideally, we should leave tomorrow early.",
+          "highlightWords": [
+            "Ideally",
+            "early"
+          ],
+          "input": "text",
+          "answer": "Ideally, we should leave early tomorrow.",
+          "acceptedAnswers": [
+            "Ideally, we should leave early tomorrow.",
+            "We should ideally leave early tomorrow."
+          ],
+          "placeholder": "Rewrite the complete sentence"
+        },
+        {
+          "id": "1c-5",
+          "number": 5,
+          "prompt": "I can understand a word hardly when people speak English quickly.",
+          "highlightWords": [
+            "hardly",
+            "quickly"
+          ],
+          "input": "text",
+          "answer": "I can hardly understand a word when people speak English quickly.",
+          "acceptedAnswers": [
+            "I can hardly understand a word when people speak English quickly."
+          ],
+          "placeholder": "Rewrite the complete sentence"
+        },
+        {
+          "id": "1c-6",
+          "number": 6,
+          "prompt": "Kevin nearly forgot yesterday his doctor’s appointment.",
+          "highlightWords": [
+            "nearly",
+            "yesterday"
+          ],
+          "input": "text",
+          "answer": "Kevin nearly forgot his doctor’s appointment yesterday.",
+          "acceptedAnswers": [
+            "Kevin nearly forgot his doctor’s appointment yesterday."
+          ],
+          "placeholder": "Rewrite the complete sentence"
+        },
+        {
+          "id": "1c-7",
+          "number": 7,
+          "prompt": "She’s angry incredibly because her husband came home late last night.",
+          "highlightWords": [
+            "incredibly",
+            "last night"
+          ],
+          "input": "text",
+          "answer": "She’s incredibly angry because her husband came home late last night.",
+          "acceptedAnswers": [
+            "She’s incredibly angry because her husband came home late last night."
+          ],
+          "placeholder": "Rewrite the complete sentence"
+        },
+        {
+          "id": "1c-8",
+          "number": 8,
+          "prompt": "It surprisingly didn’t rain at all while we were in London.",
+          "highlightWords": [
+            "surprisingly",
+            "at all"
+          ],
+          "input": "text",
+          "answer": "Surprisingly, it didn’t rain at all while we were in London.",
+          "acceptedAnswers": [
+            "Surprisingly, it didn’t rain at all while we were in London.",
+            "It didn’t rain at all while we were in London, surprisingly."
+          ],
+          "placeholder": "Rewrite the complete sentence"
+        }
+      ]
+    }
+  ]
+}

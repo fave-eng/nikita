@@ -1707,3 +1707,76 @@ window.VOCABULARY_DATA.push({
     }
   ]
 });
+
+window.VOCABULARY_DATA.push({
+  "id": "vocab-lesson-15-everyday-expressions",
+  "title": "A really good ending? · Everyday expressions",
+  "category": "lesson",
+  "lessonId": "lesson-15",
+  "description": "Words and expressions from Unit 3B · B2.1",
+  "words": [
+    {
+      "id": "l16-1",
+      "uniqueKey": "retire",
+      "en": "retire",
+      "ru": "выходить на пенсию",
+      "transcription": "",
+      "exampleEn": "His parents are retiring next year.",
+      "group": "everyday"
+    },
+    {
+      "id": "l16-2",
+      "uniqueKey": "get divorced",
+      "en": "get divorced",
+      "ru": "развестись; оформлять развод",
+      "transcription": "",
+      "exampleEn": "James is apparently getting divorced.",
+      "group": "everyday"
+    },
+    {
+      "id": "l16-3",
+      "uniqueKey": "rude",
+      "en": "rude",
+      "ru": "грубый; невежливый",
+      "transcription": "",
+      "exampleEn": "The boy was extremely rude to his teacher.",
+      "group": "everyday"
+    },
+    {
+      "id": "l16-4",
+      "uniqueKey": "crash",
+      "en": "crash",
+      "ru": "разбить (машину); попасть в аварию",
+      "transcription": "",
+      "exampleEn": "I crashed my new car last week.",
+      "group": "everyday"
+    },
+    {
+      "id": "l16-5",
+      "uniqueKey": "appointment",
+      "en": "appointment",
+      "ru": "запланированная встреча; запись к врачу",
+      "transcription": "",
+      "exampleEn": "Kevin nearly forgot his doctor’s appointment.",
+      "group": "everyday"
+    },
+    {
+      "id": "l16-6",
+      "uniqueKey": "alarm",
+      "en": "alarm",
+      "ru": "будильник; сигнал тревоги",
+      "transcription": "",
+      "exampleEn": "His alarm rings at seven every morning.",
+      "group": "everyday"
+    },
+    {
+      "id": "l16-7",
+      "uniqueKey": "get up",
+      "en": "get up",
+      "ru": "вставать с постели",
+      "transcription": "",
+      "exampleEn": "He usually gets up when his alarm rings.",
+      "group": "everyday"
+    }
+  ]
+});

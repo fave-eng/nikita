@@ -997,12 +997,31 @@
     [data-task^="hw14-"] .feedback {grid-column:2;}
     @media(max-width:520px){[data-task="hw14-ex1d"] .exercise-control,[data-task="hw14-ex3b"] .exercise-control{padding:10px;}[data-task="hw14-ex3a"] .dialogue-answer-select{width:min(100%,205px);}}
 
-</style>
+
+    /* Lesson 15: compact adverb-category choices and sentence builder. */
+    [data-task="hw15-ex1a"] .exercise-item { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 12px; align-items: center; }
+    [data-task="hw15-ex1a"] .exercise-item-header { min-width: 0; margin: 0; }
+    [data-task="hw15-ex1a"] .exercise-control { min-width: 0; padding-left: 0; }
+    [data-task="hw15-ex1a"] select { width: min(100%, 220px); min-width: 0; min-height: 42px; }
+    [data-task="hw15-ex1b"] .text-field, [data-task="hw15-ex1c"] .text-field { width: 100%; }
+    .hw15-word-assembly { display: flex; flex-direction: column; gap: 7px; margin: 10px 0 8px; }
+    .hw15-word-assembly .hw15-chips { display: flex; gap: 7px; flex-wrap: wrap; }
+    .hw15-word-assembly .hw15-chip { display: inline-flex; align-items: center; justify-content: center; min-height: 37px; border: 1.3px solid #c7d2fe; background: #f5f3ff; color: #3730a3; border-radius: 10px; padding: 6px 11px; font-size: .94rem; font-weight: 650; cursor: pointer; touch-action: manipulation; }
+    .hw15-word-assembly .hw15-chip:hover, .hw15-word-assembly .hw15-chip:focus-visible { background: #e0e7ff; outline: 2px solid #a5b4fc; outline-offset: 1px; }
+    .hw15-word-assembly .hw15-chip[disabled] { opacity: .37; cursor: default; }
+    .hw15-word-assembly .hw15-builder-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .hw15-word-assembly .hw15-builder-actions button { background: transparent; color: #4338ca; border: 0; font-size: .88rem; font-weight: 750; padding: 4px 7px; border-radius: 8px; cursor: pointer; }
+    .hw15-word-assembly .hw15-builder-actions button:hover { background: #eef2ff; }
+    .hw15-word-assembly .hw15-build-label { color: #64748b; font-size: .84rem; }
+    [data-task="hw15-ex1c"] .hw15-highlight { background: #e2e8f0; box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: 0 3px; border-radius: 4px; font-weight: 650; }
+    @media (max-width: 620px) { [data-task="hw15-ex1a"] .exercise-item { grid-template-columns: minmax(0,1fr); gap: 7px; } [data-task="hw15-ex1a"] select { width: min(100%, 240px); } }
+
+  </style>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
   <script src="config.js" defer></script>
-  <script src="data/vocabulary-data.js?v=23" defer></script>
-  <script src="data/grammar-data.js?v=18" defer></script>
+  <script src="data/vocabulary-data.js?v=24" defer></script>
+  <script src="data/grammar-data.js?v=19" defer></script>
   <script src="app.js?v=22" defer></script>
 </head>
 <body class="has-bottom-nav" data-page="homework" data-view="lesson">
@@ -1746,6 +1765,90 @@
         sync();
       };
 
+
+      const enhanceLesson15 = () => {
+        if (lessonId !== 'lesson-15') return;
+        const wordBlock = lesson?.blocks?.find((block) => block.id === 'hw15-ex1b');
+        const wordExercise = root.querySelector('[data-task="hw15-ex1b"]');
+        if (wordBlock && wordExercise) {
+          for (const item of wordBlock.items || []) {
+            if (item.example || !Array.isArray(item.words)) continue;
+            const node = wordExercise.querySelector(`[data-exercise-item="${esc(item.id)}"]`);
+            if (!node || node.dataset.hw15WordsReady === 'true') continue;
+            const input = node.querySelector('input.text-field');
+            const header = node.querySelector('.exercise-item-header');
+            if (!input || !header || input.disabled) continue;
+            node.dataset.hw15WordsReady = 'true';
+            const originalPrompt = node.querySelector('.exercise-prompt');
+            if (originalPrompt) originalPrompt.hidden = true;
+            input.setAttribute('aria-label', 'Write the full sentence using the scrambled words');
+            const box = document.createElement('div');
+            box.className = 'hw15-word-assembly';
+            const label = document.createElement('span');
+            label.className = 'hw15-build-label';
+            label.textContent = 'Tap words to build the complete sentence, or type in the box.';
+            const chips = document.createElement('div');
+            chips.className = 'hw15-chips';
+            const actions = document.createElement('div');
+            actions.className = 'hw15-builder-actions';
+            const undo = document.createElement('button');
+            undo.type = 'button'; undo.textContent = 'Undo word';
+            const reset = document.createElement('button');
+            reset.type = 'button'; reset.textContent = 'Reset';
+            actions.append(undo, reset);
+            const buttons = item.words.map((word, index) => {
+              const button = document.createElement('button');
+              button.type = 'button'; button.className = 'hw15-chip';
+              button.textContent = word;
+              button.setAttribute('aria-label', `Add word ${word}`);
+              button.dataset.wordIndex = String(index);
+              chips.append(button);
+              return button;
+            });
+            const selected = [];
+            const write = () => {
+              const words = selected.map((index) => item.words[index]);
+              const sentence = words.join(' ').replace(/^./, (letter) => letter.toUpperCase());
+              input.value = sentence ? sentence + (selected.length === item.words.length ? '.' : '') : '';
+              input.dispatchEvent(new Event('input', { bubbles: true }));
+              buttons.forEach((button, idx) => { button.disabled = selected.includes(idx); });
+            };
+            buttons.forEach((button, idx) => button.addEventListener('click', () => { if (!selected.includes(idx)) { selected.push(idx); write(); } }));
+            undo.addEventListener('click', () => { if (selected.length) { selected.pop(); write(); } });
+            reset.addEventListener('click', () => { selected.length = 0; write(); });
+            box.append(label, chips, actions);
+            header.insertAdjacentElement('afterend', box);
+          }
+        }
+
+        const correctionBlock = lesson?.blocks?.find((block) => block.id === 'hw15-ex1c');
+        const correctionExercise = root.querySelector('[data-task="hw15-ex1c"]');
+        if (!correctionBlock || !correctionExercise) return;
+        for (const item of correctionBlock.items || []) {
+          const node = correctionExercise.querySelector(`[data-exercise-item="${esc(item.id)}"]`);
+          const prompt = node?.querySelector('.exercise-prompt');
+          if (!prompt || prompt.dataset.hw15HighlightReady === 'true' || !Array.isArray(item.highlightWords)) continue;
+          const original = prompt.textContent || '';
+          const words = item.highlightWords.filter(Boolean);
+          if (!words.length) continue;
+          const escaped = words.map((word) => word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+          const matcher = new RegExp('(' + escaped.join('|') + ')', 'g');
+          const fragment = document.createDocumentFragment();
+          let last = 0;
+          for (const match of original.matchAll(matcher)) {
+            fragment.append(document.createTextNode(original.slice(last, match.index)));
+            const marked = document.createElement('span');
+            marked.className = 'hw15-highlight';
+            marked.textContent = match[0];
+            fragment.append(marked);
+            last = match.index + match[0].length;
+          }
+          fragment.append(document.createTextNode(original.slice(last)));
+          prompt.replaceChildren(fragment);
+          prompt.dataset.hw15HighlightReady = 'true';
+        }
+      };
+
       const applyEnhancements = () => {
         if (!lesson || applying) return;
         applying = true;
@@ -1787,6 +1890,7 @@
           applyLesson9Enhancements();
           if (lessonId === 'lesson-12') enhanceLesson9ConversationVocabulary();
           enhanceLesson13Crossword();
+          enhanceLesson15();
         } finally {
           applying = false;
         }
@@ -1794,7 +1898,7 @@
 
       new MutationObserver(applyEnhancements).observe(root, { childList: true, subtree: true });
 
-      fetch(`data/lessons/${encodeURIComponent(lessonId)}.json?embedded-media=19`, { cache: 'no-store' })
+      fetch(`data/lessons/${encodeURIComponent(lessonId)}.json?embedded-media=20`, { cache: 'no-store' })
         .then((response) => {
           if (!response.ok) throw new Error(`HTTP ${response.status}`);
           return response.json();

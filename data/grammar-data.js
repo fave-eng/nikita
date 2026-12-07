@@ -2664,3 +2664,229 @@ window.GRAMMAR_DATA.push({
     }
   ]
 });
+
+window.GRAMMAR_DATA.push({
+  "id": "grammar-lesson-15-adverb-position",
+  "order": 14,
+  "title": "Положение наречий и обстоятельственных выражений",
+  "level": "B2.1",
+  "status": "available",
+  "linkedLessonId": "lesson-15",
+  "page": "grammar-topic.html?id=grammar-lesson-15-adverb-position",
+  "passScore": 100,
+  "overview": {
+    "lead": "Положение наречия зависит от его функции: частота, образ действия, степень, место, время или комментарий ко всему высказыванию.",
+    "keyRule": "Частота — перед смысловым глаголом, но после be; образ действия — обычно после глагола/дополнения; степень — перед словом, которое усиливает; комментарий — часто в начале предложения.",
+    "subjects": [],
+    "example": "She is usually calm, but she spoke incredibly quickly yesterday."
+  },
+  "uses": [],
+  "forms": [],
+  "commonMistakes": [],
+  "quizExercises": [
+    {
+      "title": "1 · Обычное положение",
+      "instructions": "Выберите естественный нейтральный порядок слов.",
+      "items": [
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "frequency and be",
+          "prompt": "Which sentence has the usual neutral word order?",
+          "options": [
+            "She usually is late for work.",
+            "She is usually late for work."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "mid-position",
+          "prompt": "Which sentence has the usual neutral word order?",
+          "options": [
+            "I have never visited Dublin.",
+            "I have visited never Dublin."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "adverb + object",
+          "prompt": "Which sentence has the usual neutral word order?",
+          "options": [
+            "They speak fluently English.",
+            "They speak English fluently."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "degree",
+          "prompt": "Which sentence has the usual neutral word order?",
+          "options": [
+            "He was extremely tired.",
+            "He was tired extremely."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "2 · Поставьте наречие на место",
+      "instructions": "Перепишите всё предложение, поставив слово в скобках на его обычное место.",
+      "items": [
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "frequency",
+          "prompt": "She is tired after work. (often)",
+          "answer": "She is often tired after work.",
+          "acceptedAnswers": [
+            "She is often tired after work."
+          ],
+          "placeholder": "Write the complete sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "frequency with have",
+          "prompt": "We have seen that film. (never)",
+          "answer": "We have never seen that film.",
+          "acceptedAnswers": [
+            "We have never seen that film."
+          ],
+          "placeholder": "Write the complete sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "manner",
+          "prompt": "He speaks French. (fluently)",
+          "answer": "He speaks French fluently.",
+          "acceptedAnswers": [
+            "He speaks French fluently."
+          ],
+          "placeholder": "Write the complete sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "manner",
+          "prompt": "The driver stopped the car. (carefully)",
+          "answer": "The driver stopped the car carefully.",
+          "acceptedAnswers": [
+            "The driver stopped the car carefully.",
+            "The driver carefully stopped the car."
+          ],
+          "placeholder": "Write the complete sentence"
+        }
+      ]
+    },
+    {
+      "title": "3 · Значение и позиция",
+      "instructions": "Выберите наиболее точный вариант по смыслу и правилу.",
+      "items": [
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "hard vs hardly",
+          "prompt": "Which sentence means «I can almost not hear you»?",
+          "options": [
+            "I can hear you hard.",
+            "I can hardly hear you."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "comment",
+          "prompt": "Which beginning expresses the speaker’s attitude to the whole event?",
+          "options": [
+            "Fortunately, nobody was hurt.",
+            "Nobody was hurt fortunately quickly."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "frequency",
+          "prompt": "Which sentence places the adverb of frequency naturally?",
+          "options": [
+            "He hardly ever eats out.",
+            "He eats hardly ever out."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "time and manner",
+          "prompt": "Which has a natural order for manner and time?",
+          "options": [
+            "She answered yesterday calmly.",
+            "She answered calmly yesterday."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "4 · Исправьте порядок слов",
+      "instructions": "Напишите целое исправленное предложение.",
+      "items": [
+        {
+          "type": "text",
+          "difficulty": "Challenge",
+          "skill": "hardly",
+          "prompt": "I can understand hardly what he means.",
+          "answer": "I can hardly understand what he means.",
+          "acceptedAnswers": [
+            "I can hardly understand what he means."
+          ],
+          "placeholder": "Write the complete corrected sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Challenge",
+          "skill": "sentence adverb",
+          "prompt": "I lost yesterday my wallet, unfortunately.",
+          "answer": "Unfortunately, I lost my wallet yesterday.",
+          "acceptedAnswers": [
+            "Unfortunately, I lost my wallet yesterday.",
+            "I lost my wallet yesterday, unfortunately.",
+            "I unfortunately lost my wallet yesterday."
+          ],
+          "placeholder": "Write the complete corrected sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Challenge",
+          "skill": "manner after object",
+          "prompt": "They checked carefully the documents.",
+          "answer": "They checked the documents carefully.",
+          "acceptedAnswers": [
+            "They checked the documents carefully.",
+            "They carefully checked the documents."
+          ],
+          "placeholder": "Write the complete corrected sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Challenge",
+          "skill": "frequency after be",
+          "prompt": "He always is nervous before exams.",
+          "answer": "He is always nervous before exams.",
+          "acceptedAnswers": [
+            "He is always nervous before exams."
+          ],
+          "placeholder": "Write the complete corrected sentence"
+        }
+      ]
+    }
+  ]
+});

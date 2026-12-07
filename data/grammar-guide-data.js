@@ -1934,3 +1934,224 @@ Object.assign(window.GRAMMAR_GUIDES, {
     ]
   }
 });
+
+window.GRAMMAR_GUIDES["grammar-lesson-15-adverb-position"] = {
+  "title": "Положение наречий и обстоятельственных выражений",
+  "intro": "Наречие может уточнять время, место, способ действия, частоту, степень признака или отношение говорящего к информации. Правильная позиция зависит не только от формы слова, но и от того, к чему именно оно относится. Важно различать нейтральный порядок и стилистически допустимые перестановки.",
+  "sections": [
+    {
+      "type": "comparison",
+      "title": "Шесть типов: значение и обычная позиция",
+      "columns": [
+        "Тип",
+        "Что обозначает",
+        "Частое положение",
+        "Пример"
+      ],
+      "rows": [
+        [
+          "Time — время",
+          "Когда? Как долго?",
+          "Часто в конце или начале",
+          "We’ll leave tomorrow. / Tomorrow we’ll leave."
+        ],
+        [
+          "Place — место",
+          "Где? Куда?",
+          "Обычно после глагола или дополнения",
+          "She waited outside."
+        ],
+        [
+          "Manner — образ действия",
+          "Как?",
+          "После глагола или его дополнения",
+          "He spoke politely. / He answered the question carefully."
+        ],
+        [
+          "Degree — степень",
+          "Насколько?",
+          "Перед прилагательным или наречием",
+          "incredibly angry; very stylishly"
+        ],
+        [
+          "Comment — комментарий",
+          "Оценка/позиция автора",
+          "Часто в начале, с запятой",
+          "Fortunately, nobody was hurt."
+        ],
+        [
+          "Frequency — частота",
+          "Как часто?",
+          "Перед смысловым глаголом, после be",
+          "She rarely goes there. / He is usually early."
+        ]
+      ]
+    },
+    {
+      "type": "patterns",
+      "title": "Наречия частоты: середина предложения",
+      "items": [
+        {
+          "label": "Перед смысловым глаголом",
+          "formula": "subject + frequency adverb + main verb",
+          "example": "My daughter hardly ever feels ill."
+        },
+        {
+          "label": "После be",
+          "formula": "subject + be + frequency adverb",
+          "example": "She is rarely late."
+        },
+        {
+          "label": "После первого вспомогательного или модального глагола",
+          "formula": "subject + auxiliary/modal + frequency adverb + main verb",
+          "example": "I have never been to Dublin. / He can usually help."
+        },
+        {
+          "label": "Фразы частоты, а не односложные наречия",
+          "formula": "every week / twice a month → often end position",
+          "example": "I see her twice a week."
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Почему место наречия важно",
+      "columns": [
+        "Нормально в нейтральном порядке",
+        "Неудачно или другой акцент",
+        "Почему"
+      ],
+      "rows": [
+        [
+          "She is usually tired.",
+          "She usually is tired.",
+          "С be наречие частоты обычно следует за глаголом; другой порядок возможен при контрастном выделении, но не нейтрален."
+        ],
+        [
+          "I can hardly understand her.",
+          "I can understand her hardly.",
+          "Hardly (= почти не) ставится перед основным смысловым глаголом; это не обстоятельство образа действия."
+        ],
+        [
+          "He spoke English fluently.",
+          "He spoke fluently English.",
+          "Обычно не ставим наречие образа действия между переходным глаголом и прямым дополнением."
+        ],
+        [
+          "She was incredibly angry.",
+          "She was angry incredibly.",
+          "Наречие степени стоит перед прилагательным, которое усиливает."
+        ]
+      ]
+    },
+    {
+      "type": "patterns",
+      "title": "Образ действия, место и время: конец предложения",
+      "items": [
+        {
+          "label": "Обычная последовательность",
+          "formula": "verb (+ object) + manner + place + time",
+          "example": "She spoke quietly in the library yesterday."
+        },
+        {
+          "label": "Если есть дополнение",
+          "formula": "verb + object + manner",
+          "example": "The nurse bandaged his ankle carefully."
+        },
+        {
+          "label": "Если есть обстоятельство времени",
+          "formula": "time phrase → often at the end / sometimes at the beginning",
+          "example": "We are leaving next year. / Next year, we are leaving."
+        },
+        {
+          "label": "Наречие перед смысловым глаголом — возможное выделение",
+          "formula": "subject + manner adverb + verb + object",
+          "example": "The nurse carefully bandaged his ankle."
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Hard, hardly и hardly ever — не одно и то же",
+      "columns": [
+        "Выражение",
+        "Смысл",
+        "Пример"
+      ],
+      "rows": [
+        [
+          "hard",
+          "усердно, напряжённо; образ действия",
+          "She works hard."
+        ],
+        [
+          "hardly",
+          "почти не; степень/ограничение",
+          "I can hardly hear you."
+        ],
+        [
+          "hardly ever",
+          "очень редко; частота",
+          "He hardly ever goes to the cinema."
+        ]
+      ]
+    },
+    {
+      "type": "examples",
+      "title": "Комментарии ко всему предложению",
+      "pairs": [
+        {
+          "context": "Fortunately, luckily, unfortunately и apparently часто ставятся в начале предложения и отделяются запятой.",
+          "sentence": "Fortunately, the alarm rang on time."
+        },
+        {
+          "context": "Некоторые комментарии можно поместить и в середине: обычно после первого вспомогательного глагола или перед смысловым. Меняется тон, а не основной факт.",
+          "sentence": "James is apparently getting divorced."
+        },
+        {
+          "context": "Obviously и clearly могут быть комментарием ко всему высказыванию или описывать манеру/ясность в зависимости от контекста.",
+          "sentence": "Obviously, she was upset. / She explained it clearly."
+        },
+        {
+          "context": "Не все наречия времени и комментария взаимозаменяемы; вчера отвечает «когда?», fortunately — «как оценивает говорящий?».",
+          "sentence": "Unfortunately, I crashed my car last week."
+        }
+      ]
+    },
+    {
+      "type": "algorithm",
+      "title": "Как определить место наречия",
+      "steps": [
+        "Определите, какую информацию передаёт наречие: частоту, время, место, способ действия, степень или комментарий.",
+        "Если это частота, проверьте глагол: be → после него; смысловой глагол → обычно перед ним; вспомогательный глагол → после первого вспомогательного.",
+        "Если это степень (very, extremely, incredibly, hardly), ставьте наречие рядом с тем, что оно модифицирует.",
+        "Если это образ действия, не разделяйте глагол и его прямое дополнение; часто ставьте наречие после дополнения.",
+        "Если это время, ориентируйтесь на конец предложения или начало, когда нужно выделить временные рамки.",
+        "Если это комментарий ко всему событию, естественное место — начало предложения; отделите его запятой.",
+        "Оцените, меняет ли перестановка смысловой акцент. Допустимые альтернативы не всегда одинаково нейтральны."
+      ]
+    },
+    {
+      "type": "examples",
+      "title": "Типичные ошибки и тонкости",
+      "pairs": [
+        {
+          "context": "Не переносите русскую позицию «вчера» непосредственно между глаголом и дополнением.",
+          "sentence": "He forgot his appointment yesterday. (не *forgot yesterday his appointment*)"
+        },
+        {
+          "context": "После be частотное наречие обычно идёт сразу за be.",
+          "sentence": "She is usually calm. (не нейтральное *usually is calm*)"
+        },
+        {
+          "context": "Very усиливает прилагательное или другое наречие, но не обычную форму глагола.",
+          "sentence": "She dresses very stylishly. (не *very dresses*)"
+        },
+        {
+          "context": "Некоторые варианты естественны в двух позициях; не превращайте предпочтительный порядок в запрет.",
+          "sentence": "She carefully opened the box. / She opened the box carefully."
+        }
+      ]
+    }
+  ]
+};
