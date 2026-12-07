@@ -1189,8 +1189,12 @@
       const options = Array.isArray(item.options) ? item.options : [];
       const gapClass = item.layout === 'dialogue' ? 'sentence-gaps is-dialogue has-select-gaps' : 'sentence-gaps has-select-gaps';
       const segmentMarkup = (segment) => escapeHtml(segment).replaceAll('\n', '<br>');
-      const optionMarkup = options.map((option, optionIndex) => `<option value="${optionIndex}">${escapeHtml(option)}</option>`).join('');
-      control = `<div class="${gapClass}" aria-label="${prompt}">${answers.map((answer, gapIndex) => `${gapIndex < segments.length ? `<span>${segmentMarkup(segments[gapIndex])}</span>` : ''}<select class="dialogue-answer-select" data-gap-index="${gapIndex}" aria-label="Response ${gapIndex + 1}"><option value="">Choose the full answer</option>${optionMarkup}</select>`).join('')}${segments.length > answers.length ? `<span>${segmentMarkup(segments[segments.length - 1])}</span>` : ''}</div>`;
+      const optionGroups = Array.isArray(item.optionGroups) ? item.optionGroups : null;
+      const optionMarkupFor = (gapIndex) => {
+        const gapOptions = Array.isArray(optionGroups?.[gapIndex]) ? optionGroups[gapIndex] : options;
+        return gapOptions.map((option, optionIndex) => `<option value="${optionIndex}">${escapeHtml(option)}</option>`).join('');
+      };
+      control = `<div class="${gapClass}" aria-label="${prompt}">${answers.map((answer, gapIndex) => `${gapIndex < segments.length ? `<span>${segmentMarkup(segments[gapIndex])}</span>` : ''}<select class="dialogue-answer-select" data-gap-index="${gapIndex}" aria-label="Gap ${gapIndex + 1}: choose a, b, or c"><option value="">Choose</option>${optionMarkupFor(gapIndex)}</select>`).join('')}${segments.length > answers.length ? `<span>${segmentMarkup(segments[segments.length - 1])}</span>` : ''}</div>`;
     } else if (item.input === 'mark') {
       let markIndex = 0;
       const paragraphs = Array.isArray(item.paragraphs) ? item.paragraphs : [];
@@ -1886,9 +1890,15 @@
     } else if (inputType === 'gaps') {
       actual = [...itemNode.querySelectorAll('[data-gap-index]')].map((input) => input.value);
       const expected = Array.isArray(item.answers) ? item.answers : [];
+      const usedValues = new Set();
       const gapResults = expected.map((answer, index) => {
         const accepted = Array.isArray(answer) ? answer : [answer];
-        return accepted.some((variant) => normalizeAnswer(variant) === normalizeAnswer(actual[index]));
+        const normalized = normalizeAnswer(actual[index]);
+        if (item.distinctGaps === true) {
+          if (!normalized || usedValues.has(normalized)) return false;
+          usedValues.add(normalized);
+        }
+        return accepted.some((variant) => normalizeAnswer(variant) === normalized);
       });
       correct = expected.length > 0 && gapResults.every(Boolean);
       return { actual, correct, scoreCorrect: gapResults.filter(Boolean).length, scoreTotal: expected.length };

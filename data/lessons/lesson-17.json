@@ -1,0 +1,642 @@
+{
+  "id": "lesson-17",
+  "number": 17,
+  "title": "Colloquial English: Talking about books + Units 1–3 review",
+  "subtitle": "B2.1 · Fillers, books and reading, word formation, grammar & vocabulary review",
+  "status": "available",
+  "publishedAt": "2026-12-07",
+  "notification": {
+    "enabled": true,
+    "version": 1
+  },
+  "grammarIds": [
+    "grammar-lesson-14-narrative-tenses",
+    "grammar-lesson-14-so-such-that"
+  ],
+  "vocabularyId": "vocab-lesson-17-books-conversation",
+  "blocks": [
+    {
+      "type": "grammar-link",
+      "grammarId": "grammar-lesson-14-narrative-tenses",
+      "title": "Повторение: narrative tenses",
+      "text": "Повтори формы повествовательных времён, которые встречаются в статье.",
+      "buttonLabel": "Open grammar"
+    },
+    {
+      "type": "grammar-link",
+      "grammarId": "grammar-lesson-14-so-such-that",
+      "title": "Повторение: so / such … that",
+      "text": "Повтори конструкции степени и результата перед разделом Can you remember…?",
+      "buttonLabel": "Open grammar"
+    },
+    {
+      "type": "section",
+      "title": "2 & 3 · COLLOQUIAL ENGLISH — Talking about… books"
+    },
+    {
+      "type": "exercise",
+      "id": "hw17-ce1",
+      "title": "1 · LOOKING AT LANGUAGE",
+      "instructions": "Complete the ‘fillers’ in the conversations.",
+      "items": [
+        {
+          "id": "ce1-1",
+          "number": 1,
+          "example": true,
+          "prompt": "A  Which book have you enjoyed reading recently?\nB  The Hunger Games. All right, it was written for teenagers, but I really liked it.",
+          "exampleAnswer": "All right"
+        },
+        {
+          "id": "ce1-2",
+          "number": 2,
+          "prompt": "A  How are you getting on with that e-reader I gave you?",
+          "input": "gaps",
+          "layout": "dialogue",
+          "segments": [
+            "B  I was a bit worried I wouldn’t use it but, a",
+            ", it’s very handy."
+          ],
+          "answers": [
+            [
+              "ctually"
+            ]
+          ]
+        },
+        {
+          "id": "ce1-3",
+          "number": 3,
+          "prompt": "A  Do you know anything about Ken Follett’s books?",
+          "input": "gaps",
+          "layout": "dialogue",
+          "segments": [
+            "B  I think they’re s",
+            " o",
+            " thrillers, aren’t they?"
+          ],
+          "answers": [
+            [
+              "ort"
+            ],
+            [
+              "f"
+            ]
+          ]
+        },
+        {
+          "id": "ce1-4",
+          "number": 4,
+          "prompt": "A  Have you ever read a Charles Dickens novel in English?",
+          "input": "gaps",
+          "layout": "dialogue",
+          "segments": [
+            "B  No way! I m",
+            ", it would be too hard, wouldn’t it?"
+          ],
+          "answers": [
+            [
+              "ean"
+            ]
+          ]
+        },
+        {
+          "id": "ce1-5",
+          "number": 5,
+          "prompt": "A  Did you enjoy Crime and Punishment?",
+          "input": "gaps",
+          "layout": "dialogue",
+          "segments": [
+            "B  Yes, although it was a bit, y",
+            " kn",
+            ", depressing in places."
+          ],
+          "answers": [
+            [
+              "ou"
+            ],
+            [
+              "ow"
+            ]
+          ]
+        },
+        {
+          "id": "ce1-6",
+          "number": 6,
+          "prompt": "A  What do you think of the writer Dan Brown?",
+          "input": "gaps",
+          "layout": "dialogue",
+          "segments": [
+            "B  W",
+            ", he’s not a great writer, but I quite enjoy his books."
+          ],
+          "answers": [
+            [
+              "ell"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw17-ce2",
+      "title": "2 · VOCABULARY FROM THE INTERVIEW",
+      "instructions": "Complete the sentences from the interview with Julia Eccleshare with a verb from the list.",
+      "wordBank": [
+        "carve",
+        "put",
+        "reflect",
+        "takes",
+        "think"
+      ],
+      "items": [
+        {
+          "id": "ce2-1",
+          "number": 1,
+          "example": true,
+          "prompt": "There is a special thing about reading a book that you loved as a child. It takes you back to that time.",
+          "exampleAnswer": "takes"
+        },
+        {
+          "id": "ce2-2",
+          "number": 2,
+          "input": "gaps",
+          "segments": [
+            "If I ",
+            " back to it, my husband did more reading aloud than I did."
+          ],
+          "answers": [
+            [
+              "think"
+            ]
+          ]
+        },
+        {
+          "id": "ce2-3",
+          "number": 3,
+          "input": "gaps",
+          "segments": [
+            "Films don’t ",
+            " people off reading the book."
+          ],
+          "answers": [
+            [
+              "put"
+            ]
+          ]
+        },
+        {
+          "id": "ce2-4",
+          "number": 4,
+          "input": "gaps",
+          "segments": [
+            "It’s a story that you can ",
+            " on."
+          ],
+          "answers": [
+            [
+              "reflect"
+            ]
+          ]
+        },
+        {
+          "id": "ce2-5",
+          "number": 5,
+          "input": "gaps",
+          "segments": [
+            "As you get older, it’s harder to ",
+            " out time to read."
+          ],
+          "answers": [
+            [
+              "carve"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw17-ce3",
+      "title": "3 · THE CONVERSATION",
+      "instructions": "Complete the sentences with two possible words or phrases from the list.",
+      "wordBank": [
+        "I mean",
+        "kind of (x2)",
+        "like",
+        "sort of (x2)",
+        "stuff",
+        "things"
+      ],
+      "items": [
+        {
+          "id": "ce3-1",
+          "number": 1,
+          "example": true,
+          "prompt": "You can just kind of / sort of lose yourself in this imaginary world.",
+          "exampleAnswer": "kind of / sort of"
+        },
+        {
+          "id": "ce3-2",
+          "number": 2,
+          "input": "gaps",
+          "distinctGaps": true,
+          "segments": [
+            "I like science fiction and fantasy and ",
+            " / ",
+            " like that."
+          ],
+          "answers": [
+            [
+              "stuff",
+              "things"
+            ],
+            [
+              "stuff",
+              "things"
+            ]
+          ]
+        },
+        {
+          "id": "ce3-3",
+          "number": 3,
+          "input": "gaps",
+          "distinctGaps": true,
+          "segments": [
+            "It’s just something I ",
+            " / ",
+            " grew up with."
+          ],
+          "answers": [
+            [
+              "kind of",
+              "sort of"
+            ],
+            [
+              "kind of",
+              "sort of"
+            ]
+          ]
+        },
+        {
+          "id": "ce3-4",
+          "number": 4,
+          "input": "gaps",
+          "distinctGaps": true,
+          "segments": [
+            "",
+            " / ",
+            ", it’s something that I would recommend to my friends and family."
+          ],
+          "answers": [
+            [
+              "I mean",
+              "like"
+            ],
+            [
+              "I mean",
+              "like"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw17-ce4",
+      "title": "4 · VOCABULARY FROM THE CONVERSATION",
+      "instructions": "Replace the italic words with a word or phrase from the list.",
+      "wordBank": [
+        "a clue",
+        "huge",
+        "key to",
+        "out of it",
+        "tough"
+      ],
+      "items": [
+        {
+          "id": "ce4-1",
+          "number": 1,
+          "example": true,
+          "prompt": "It’s really difficult.",
+          "exampleAnswer": "tough"
+        },
+        {
+          "id": "ce4-2",
+          "number": 2,
+          "input": "gaps",
+          "segments": [
+            "I haven’t got any idea. → ",
+            ""
+          ],
+          "answers": [
+            [
+              "a clue"
+            ]
+          ]
+        },
+        {
+          "id": "ce4-3",
+          "number": 3,
+          "input": "gaps",
+          "segments": [
+            "I feel a little bit disconnected. → ",
+            ""
+          ],
+          "answers": [
+            [
+              "out of it"
+            ]
+          ]
+        },
+        {
+          "id": "ce4-4",
+          "number": 4,
+          "input": "gaps",
+          "segments": [
+            "It’s so big. → ",
+            ""
+          ],
+          "answers": [
+            [
+              "huge"
+            ]
+          ]
+        },
+        {
+          "id": "ce4-5",
+          "number": 5,
+          "input": "gaps",
+          "segments": [
+            "That’s the critical thing about any good book. → ",
+            ""
+          ],
+          "answers": [
+            [
+              "key to"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "CAN YOU REMEMBER…? 1–3 · GRAMMAR & VOCABULARY"
+    },
+    {
+      "type": "exercise",
+      "id": "hw17-reva",
+      "title": "a · GRAMMAR & VOCABULARY",
+      "instructions": "Complete the sentences with the correct form of the bold word.",
+      "items": [
+        {
+          "id": "reva-1",
+          "number": 1,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "I don’t agree with my brother’s ",
+            " views. He refuses to listen to other people’s opinions.  (MIND)"
+          ],
+          "answers": [
+            [
+              "narrow-minded"
+            ]
+          ]
+        },
+        {
+          "id": "reva-2",
+          "number": 2,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "Your wrist is quite ",
+            " – I think you might have sprained it.  (SWELL)"
+          ],
+          "answers": [
+            [
+              "swollen"
+            ]
+          ]
+        },
+        {
+          "id": "reva-3",
+          "number": 3,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "Andrea is taking antibiotics because she has a nasty throat ",
+            ".  (INFECT)"
+          ],
+          "answers": [
+            [
+              "infection"
+            ]
+          ]
+        },
+        {
+          "id": "reva-4",
+          "number": 4,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "Matt was ",
+            " relieved when he found out he’d passed his driving test.  (INCREDIBLE)"
+          ],
+          "answers": [
+            [
+              "incredibly"
+            ]
+          ]
+        },
+        {
+          "id": "reva-5",
+          "number": 5,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "My shoulders got sunburnt because I was wearing a ",
+            " dress.  (SLEEVE)"
+          ],
+          "answers": [
+            [
+              "sleeveless"
+            ]
+          ]
+        },
+        {
+          "id": "reva-6",
+          "number": 6,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "She tends to wear clothes that are practical rather than ",
+            ".  (FASHION)"
+          ],
+          "answers": [
+            [
+              "fashionable"
+            ]
+          ]
+        },
+        {
+          "id": "reva-7",
+          "number": 7,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "There was a long queue at ",
+            " because only one of the scanning machines was working.  (SECURE)"
+          ],
+          "answers": [
+            [
+              "security"
+            ]
+          ]
+        },
+        {
+          "id": "reva-8",
+          "number": 8,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "My dad’s picking me up from the airport – he said he’d wait for me in ",
+            ".  (ARRIVE)"
+          ],
+          "answers": [
+            [
+              "arrivals"
+            ]
+          ]
+        },
+        {
+          "id": "reva-9",
+          "number": 9,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "We had some shelves ",
+            " made for the space between the cupboard and the window.  (SPECIAL)"
+          ],
+          "answers": [
+            [
+              "specially"
+            ]
+          ]
+        },
+        {
+          "id": "reva-10",
+          "number": 10,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "Living on my own felt strange to start with, but I’m ",
+            " getting used to it.  (GRADUAL)"
+          ],
+          "answers": [
+            [
+              "gradually"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw17-revb",
+      "title": "b · Lucky Escape at Trabzon Airport",
+      "instructions": "Read the article. Circle a, b, or c.",
+      "items": [
+        {
+          "id": "revb-article",
+          "number": "",
+          "prompt": "",
+          "input": "select-gaps",
+          "segments": [
+            "Can you imagine how ",
+            " if you were on a plane that slid off the runway when it landed? This is exactly what happened on a domestic flight in Turkey one evening in January 2019. The plane had ",
+            " without incident from the capital, Ankara, and the flight had continued as normal. However, the pilot got into difficulties as he ",
+            " in Trabzon, in the north-east of the country. Freezing temperatures in the area ",
+            " a thick layer of ice to form on the runway. The ice was ",
+            " slippery that when the Boeing 737-800 landed, the wheels began to slide. The pilot tried to correct the mistake, but he ",
+            ". The plane slid off the tarmac and started going towards the cliffs above the Black Sea. ",
+            ", the wheels got stuck in the mud on the side of the cliffs, and the plane stopped before it reached the water. At the time, there were 168 people on board: 162 passengers, two pilots, and four cabin ",
+            ". Fortunately, they only had to wait 20 minutes for the emergency services to arrive and help them get off. ",
+            " were taken directly to hospital, but they were all sent home within a very short time. Psychologists say it may take time for some of the passengers to ",
+            " the shock."
+          ],
+          "options": [
+            "a  did you feel",
+            "b  you would feel",
+            "c  would you feel"
+          ],
+          "optionGroups": [
+            [
+              "a  did you feel",
+              "b  you would feel",
+              "c  would you feel"
+            ],
+            [
+              "a  dropped off",
+              "b  picked up",
+              "c  taken off"
+            ],
+            [
+              "a  landed",
+              "b  had landed",
+              "c  was landing"
+            ],
+            [
+              "a  caused",
+              "b  had caused",
+              "c  had been causing"
+            ],
+            [
+              "a  so",
+              "b  so much",
+              "c  such"
+            ],
+            [
+              "a  couldn’t",
+              "b  hadn’t",
+              "c  wasn’t"
+            ],
+            [
+              "a  Ideally",
+              "b  Luckily",
+              "c  Obviously"
+            ],
+            [
+              "a  staff",
+              "b  attendants",
+              "c  crew"
+            ],
+            [
+              "a  Injured",
+              "b  People injured",
+              "c  The injured"
+            ],
+            [
+              "a  come round",
+              "b  get over",
+              "c  pass out"
+            ]
+          ],
+          "answers": [
+            1,
+            2,
+            2,
+            1,
+            0,
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "layout": "article"
+        }
+      ]
+    }
+  ],
+  "totalPoints": 41
+}

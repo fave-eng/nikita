@@ -2006,3 +2006,285 @@ window.VOCABULARY_DATA.push({
     }
   ]
 });
+
+window.VOCABULARY_DATA.push({
+  "id": "vocab-lesson-17-books-conversation",
+  "title": "Books & Conversation",
+  "label": "Unit 3 · 28 useful words and phrases",
+  "icon": "📖",
+  "type": "lesson",
+  "linkedLessonId": "lesson-17",
+  "page": "vocabulary.html?id=vocab-lesson-17-books-conversation",
+  "description": "Books, colloquial expressions and air travel vocabulary from Unit 1–3 review.",
+  "groups": [
+    {
+      "id": "books",
+      "title": "Books and reading",
+      "subtitle": "Useful language for talking about books"
+    },
+    {
+      "id": "conversation",
+      "title": "Conversation",
+      "subtitle": "Natural informal expressions"
+    },
+    {
+      "id": "travel",
+      "title": "Travel and the news",
+      "subtitle": "Vocabulary from the Trabzon article"
+    }
+  ],
+  "words": [
+    {
+      "id": "hw17-v-1",
+      "uniqueKey": "e-reader",
+      "en": "e-reader",
+      "ru": "электронная книга (устройство)",
+      "transcription": "",
+      "exampleEn": "She reads novels on an e-reader.",
+      "group": "books"
+    },
+    {
+      "id": "hw17-v-2",
+      "uniqueKey": "handy",
+      "en": "handy",
+      "ru": "удобный; практичный",
+      "transcription": "",
+      "exampleEn": "The e-reader is very handy on long journeys.",
+      "group": "books"
+    },
+    {
+      "id": "hw17-v-3",
+      "uniqueKey": "thriller",
+      "en": "thriller",
+      "ru": "триллер",
+      "transcription": "",
+      "exampleEn": "I enjoy crime thrillers.",
+      "group": "books"
+    },
+    {
+      "id": "hw17-v-4",
+      "uniqueKey": "read aloud",
+      "en": "read aloud",
+      "ru": "читать вслух",
+      "transcription": "",
+      "exampleEn": "Her husband often read aloud to their children.",
+      "group": "books"
+    },
+    {
+      "id": "hw17-v-5",
+      "uniqueKey": "reflect on",
+      "en": "reflect on",
+      "ru": "размышлять о; обдумывать",
+      "transcription": "",
+      "exampleEn": "This is a story you can reflect on.",
+      "group": "books"
+    },
+    {
+      "id": "hw17-v-6",
+      "uniqueKey": "think back",
+      "en": "think back",
+      "ru": "вспоминать; возвращаться мыслями",
+      "transcription": "",
+      "exampleEn": "When I think back to my childhood, I remember those books.",
+      "group": "books"
+    },
+    {
+      "id": "hw17-v-7",
+      "uniqueKey": "put someone off",
+      "en": "put someone off",
+      "ru": "отбивать у кого-либо желание",
+      "transcription": "",
+      "exampleEn": "A bad film can put people off reading the book.",
+      "group": "books"
+    },
+    {
+      "id": "hw17-v-8",
+      "uniqueKey": "carve out time",
+      "en": "carve out time",
+      "ru": "выкраивать время",
+      "transcription": "",
+      "exampleEn": "It is hard to carve out time to read.",
+      "group": "books"
+    },
+    {
+      "id": "hw17-v-9",
+      "uniqueKey": "science fiction",
+      "en": "science fiction",
+      "ru": "научная фантастика",
+      "transcription": "",
+      "exampleEn": "She likes science fiction and fantasy.",
+      "group": "books"
+    },
+    {
+      "id": "hw17-v-10",
+      "uniqueKey": "fantasy",
+      "en": "fantasy",
+      "ru": "фэнтези",
+      "transcription": "",
+      "exampleEn": "Fantasy stories can take you to an imaginary world.",
+      "group": "books"
+    },
+    {
+      "id": "hw17-v-11",
+      "uniqueKey": "imaginary world",
+      "en": "imaginary world",
+      "ru": "воображаемый мир",
+      "transcription": "",
+      "exampleEn": "You can lose yourself in an imaginary world.",
+      "group": "books"
+    },
+    {
+      "id": "hw17-v-12",
+      "uniqueKey": "lose yourself in",
+      "en": "lose yourself in",
+      "ru": "полностью погрузиться во что-либо",
+      "transcription": "",
+      "exampleEn": "I can lose myself in a good novel.",
+      "group": "books"
+    },
+    {
+      "id": "hw17-v-13",
+      "uniqueKey": "grow up with",
+      "en": "grow up with",
+      "ru": "вырасти на чём-либо; расти вместе с кем-либо",
+      "transcription": "",
+      "exampleEn": "I grew up with these stories.",
+      "group": "books"
+    },
+    {
+      "id": "hw17-v-14",
+      "uniqueKey": "recommend to",
+      "en": "recommend to",
+      "ru": "рекомендовать кому-либо",
+      "transcription": "",
+      "exampleEn": "I would recommend this novel to my friends.",
+      "group": "books"
+    },
+    {
+      "id": "hw17-v-15",
+      "uniqueKey": "a clue",
+      "en": "a clue",
+      "ru": "понятие; догадка",
+      "transcription": "",
+      "exampleEn": "I haven’t got a clue what happened.",
+      "group": "conversation"
+    },
+    {
+      "id": "hw17-v-16",
+      "uniqueKey": "out of it",
+      "en": "out of it",
+      "ru": "не в своей тарелке; оторванный от происходящего",
+      "transcription": "",
+      "exampleEn": "I felt out of it after the long flight.",
+      "group": "conversation"
+    },
+    {
+      "id": "hw17-v-17",
+      "uniqueKey": "key to",
+      "en": "key to",
+      "ru": "ключ к чему-либо; важнейший элемент",
+      "transcription": "",
+      "exampleEn": "Good characters are key to a compelling story.",
+      "group": "conversation"
+    },
+    {
+      "id": "hw17-v-18",
+      "uniqueKey": "tough",
+      "en": "tough",
+      "ru": "трудный; тяжёлый",
+      "transcription": "",
+      "exampleEn": "It is tough to read this novel without a dictionary.",
+      "group": "conversation"
+    },
+    {
+      "id": "hw17-v-19",
+      "uniqueKey": "i mean",
+      "en": "I mean",
+      "ru": "то есть; я имею в виду",
+      "transcription": "",
+      "exampleEn": "I mean, it was written for teenagers, but I liked it.",
+      "group": "conversation"
+    },
+    {
+      "id": "hw17-v-20",
+      "uniqueKey": "kind of",
+      "en": "kind of",
+      "ru": "вроде; как бы; немного (разг.)",
+      "transcription": "",
+      "exampleEn": "I kind of grew up with those books.",
+      "group": "conversation"
+    },
+    {
+      "id": "hw17-v-21",
+      "uniqueKey": "sort of",
+      "en": "sort of",
+      "ru": "вроде; как бы; немного (разг.)",
+      "transcription": "",
+      "exampleEn": "They are sort of thrillers.",
+      "group": "conversation"
+    },
+    {
+      "id": "hw17-v-22",
+      "uniqueKey": "domestic flight",
+      "en": "domestic flight",
+      "ru": "внутренний рейс",
+      "transcription": "",
+      "exampleEn": "The incident happened on a domestic flight.",
+      "group": "travel"
+    },
+    {
+      "id": "hw17-v-23",
+      "uniqueKey": "without incident",
+      "en": "without incident",
+      "ru": "без происшествий",
+      "transcription": "",
+      "exampleEn": "The plane took off without incident.",
+      "group": "travel"
+    },
+    {
+      "id": "hw17-v-24",
+      "uniqueKey": "slide off",
+      "en": "slide off",
+      "ru": "соскользнуть; съехать с",
+      "transcription": "",
+      "exampleEn": "The plane slid off the runway.",
+      "group": "travel"
+    },
+    {
+      "id": "hw17-v-25",
+      "uniqueKey": "tarmac",
+      "en": "tarmac",
+      "ru": "асфальтированное покрытие аэродрома",
+      "transcription": "",
+      "exampleEn": "The aircraft left the tarmac.",
+      "group": "travel"
+    },
+    {
+      "id": "hw17-v-26",
+      "uniqueKey": "cliff",
+      "en": "cliff",
+      "ru": "утёс; обрыв",
+      "transcription": "",
+      "exampleEn": "The plane stopped near the edge of the cliff.",
+      "group": "travel"
+    },
+    {
+      "id": "hw17-v-27",
+      "uniqueKey": "get stuck",
+      "en": "get stuck",
+      "ru": "застрять; увязнуть",
+      "transcription": "",
+      "exampleEn": "The wheels got stuck in the mud.",
+      "group": "travel"
+    },
+    {
+      "id": "hw17-v-28",
+      "uniqueKey": "emergency services",
+      "en": "emergency services",
+      "ru": "экстренные службы",
+      "transcription": "",
+      "exampleEn": "The emergency services arrived within 20 minutes.",
+      "group": "travel"
+    }
+  ]
+});
