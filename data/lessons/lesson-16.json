@@ -352,105 +352,154 @@
           "id": "2b-2",
           "number": 2,
           "prompt": "",
-          "input": "gaps",
+          "input": "select-gaps",
           "segments": [
             "",
             " (in a perfect world), we’d each have our own room in the flat, but that isn’t possible."
           ],
           "answers": [
-            [
-              "Ideally"
-            ]
+            4
+          ],
+          "options": [
+            "Apparently",
+            "Certainly",
+            "Eventually",
+            "Gradually",
+            "Ideally",
+            "In fact",
+            "Obviously"
           ]
         },
         {
           "id": "2b-3",
           "number": 3,
           "prompt": "",
-          "input": "gaps",
+          "input": "select-gaps",
           "segments": [
             "That’s ",
             " (without a doubt) the best lobster that I’ve ever eaten – it was delicious!"
           ],
           "answers": [
-            [
-              "certainly"
-            ]
+            1
+          ],
+          "options": [
+            "apparently",
+            "certainly",
+            "eventually",
+            "gradually",
+            "ideally",
+            "in fact",
+            "obviously"
           ]
         },
         {
           "id": "2b-4",
           "number": 4,
           "prompt": "",
-          "input": "gaps",
+          "input": "select-gaps",
           "segments": [
             "My sister is ",
             " (little by little) building a new life for herself after her divorce."
           ],
           "answers": [
-            [
-              "gradually"
-            ]
+            3
+          ],
+          "options": [
+            "apparently",
+            "certainly",
+            "eventually",
+            "gradually",
+            "ideally",
+            "in fact",
+            "obviously"
           ]
         },
         {
           "id": "2b-5",
           "number": 5,
           "prompt": "",
-          "input": "gaps",
+          "input": "select-gaps",
           "segments": [
             "If you keep applying for jobs, you’ll find one ",
             " (in the end)."
           ],
           "answers": [
-            [
-              "eventually"
-            ]
+            2
+          ],
+          "options": [
+            "apparently",
+            "certainly",
+            "eventually",
+            "gradually",
+            "ideally",
+            "in fact",
+            "obviously"
           ]
         },
         {
           "id": "2b-6",
           "number": 6,
           "prompt": "",
-          "input": "gaps",
+          "input": "select-gaps",
           "segments": [
             "I thought the meal was going to be expensive, but ",
             " (the truth is) it was quite reasonable."
           ],
           "answers": [
-            [
-              "in fact"
-            ]
+            5
+          ],
+          "options": [
+            "apparently",
+            "certainly",
+            "eventually",
+            "gradually",
+            "ideally",
+            "in fact",
+            "obviously"
           ]
         },
         {
           "id": "2b-7",
           "number": 7,
           "prompt": "",
-          "input": "gaps",
+          "input": "select-gaps",
           "segments": [
             "",
             " (clearly), her son will move out when he gets a job, but for now he’s living with her."
           ],
           "answers": [
-            [
-              "Obviously"
-            ]
+            6
+          ],
+          "options": [
+            "Apparently",
+            "Certainly",
+            "Eventually",
+            "Gradually",
+            "Ideally",
+            "In fact",
+            "Obviously"
           ]
         },
         {
           "id": "2b-8",
           "number": 8,
           "prompt": "",
-          "input": "gaps",
+          "input": "select-gaps",
           "segments": [
             "",
             " (according to what I’ve heard), a lot of flights have been cancelled because of the cabin crew strike."
           ],
           "answers": [
-            [
-              "Apparently"
-            ]
+            0
+          ],
+          "options": [
+            "Apparently",
+            "Certainly",
+            "Eventually",
+            "Gradually",
+            "Ideally",
+            "In fact",
+            "Obviously"
           ]
         }
       ]
@@ -465,13 +514,18 @@
           "id": "2c-hooligans",
           "number": "",
           "prompt": "HOOLIGANS · aggressively / hardly ever / luckily / now",
-          "input": "gaps",
+          "input": "select-gaps",
           "segments": [
             "The young men walked aggressively (1 — example) through the crowded shopping centre. They had their target in their sights and wouldn’t stop until they had done what they had set out to do.\n\n(2) ",
             " she felt scared. She ran from the hooded gang, stopped, and was cornered.\n\n“Miss, you forgot your handbag.”"
           ],
           "answers": [
+            2
+          ],
+          "optionGroups": [
             [
+              "Hardly ever",
+              "Luckily",
               "Now"
             ]
           ]
@@ -480,18 +534,28 @@
           "id": "2c-revenge",
           "number": "",
           "prompt": "REVENGE IS SWEET · all day / bitterly / suddenly / very",
-          "input": "gaps",
+          "input": "select-gaps",
           "segments": [
             "They had been arguing (3) ",
             " the night before. He had come in from the garage with oil on his shoes. Fed up, desperate, she stabbed him. Horrified by what she had done, she drove away from the house along the cliff road.\n\n(4) ",
             ", she realized that the brakes weren’t working."
           ],
           "answers": [
+            1,
+            2
+          ],
+          "optionGroups": [
             [
-              "bitterly"
+              "all day",
+              "bitterly",
+              "suddenly",
+              "very"
             ],
             [
-              "Suddenly"
+              "All day",
+              "Bitterly",
+              "Suddenly",
+              "Very"
             ]
           ]
         },
@@ -499,7 +563,7 @@
           "id": "2c-generation",
           "number": "",
           "prompt": "GENERATION GAP · always / angrily / extremely / unfortunately",
-          "input": "gaps",
+          "input": "select-gaps",
           "segments": [
             "He was worried. (5) ",
             ", since his wife’s death, his teenage daughter had become (6) ",
@@ -507,14 +571,28 @@
             ". “I’ve been frantic. You’re late again.”"
           ],
           "answers": [
+            3,
+            2,
+            1
+          ],
+          "optionGroups": [
             [
+              "Always",
+              "Angrily",
+              "Extremely",
               "Unfortunately"
             ],
             [
-              "extremely"
+              "always",
+              "angrily",
+              "extremely",
+              "unfortunately"
             ],
             [
-              "angrily"
+              "always",
+              "angrily",
+              "extremely",
+              "unfortunately"
             ]
           ]
         },
@@ -522,17 +600,27 @@
           "id": "2c-story-of-my-life",
           "number": "",
           "prompt": "THE STORY OF MY LIFE · actually / last week / normally / slightly",
-          "input": "gaps",
+          "input": "select-gaps",
           "segments": [
             "Stage one: Feel fat. Go on diet. Lose weight. Feel fabulous. Buy new clothes.\n\nStage two: Eat (8) ",
             " but controlling intake. Look fabulous. New clothes (9) ",
             " tight.\n\nStage three: Eat and drink normally (potatoes, bread, pudding AND wine). New clothes don’t fit. Old clothes thrown away.\n\nBack to stage one."
           ],
           "answers": [
+            2,
+            3
+          ],
+          "optionGroups": [
             [
-              "normally"
+              "actually",
+              "last week",
+              "normally",
+              "slightly"
             ],
             [
+              "actually",
+              "last week",
+              "normally",
               "slightly"
             ]
           ]

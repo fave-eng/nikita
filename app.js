@@ -2068,7 +2068,17 @@
         });
       } else if (inputType === 'gaps' || inputType === 'select-gaps') {
         const values = Array.isArray(value) ? value : [];
-        itemNode.querySelectorAll('[data-gap-index]').forEach((input, gapIndex) => { input.value = safeText(values[gapIndex]); });
+        itemNode.querySelectorAll('[data-gap-index]').forEach((input, gapIndex) => {
+          const saved = safeText(values[gapIndex]);
+          if (inputType !== 'select-gaps' || !saved || /^\d+$/.test(saved)) {
+            input.value = saved;
+            return;
+          }
+          // Compatibility with older text-input versions of this homework.
+          const matchingOption = [...input.options].find((option) =>
+            normalizeAnswer(option.textContent) === normalizeAnswer(saved));
+          input.value = matchingOption ? matchingOption.value : saved;
+        });
       } else if (inputType === 'mark') {
         const selected = new Set(Array.isArray(value) ? value.map(Number) : []);
         itemNode.querySelectorAll('[data-mark-index]').forEach((button) => {

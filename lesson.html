@@ -1074,6 +1074,35 @@
       [data-task="hw17-revb"] select.dialogue-answer-select {min-width:128px;max-width:min(195px,95%);font-size:.81rem;}
     }
 
+  
+    /* HW16: the original example is a full sentence, not an overlapping answer panel. */
+    [data-task="hw16-ex2a"] .exercise-item.exercise-example,
+    [data-task="hw16-ex2b"] .exercise-item.exercise-example {display:block;min-width:0;}
+    [data-task="hw16-ex2a"] .exercise-example .exercise-item-header,
+    [data-task="hw16-ex2b"] .exercise-example .exercise-item-header {display:flex;align-items:flex-start;gap:12px;width:100%;min-width:0;}
+    [data-task="hw16-ex2a"] .exercise-example .exercise-number,
+    [data-task="hw16-ex2b"] .exercise-example .exercise-number {flex:0 0 34px;width:34px;min-width:34px;text-align:center;}
+    [data-task="hw16-ex2a"] .exercise-example .exercise-prompt,
+    [data-task="hw16-ex2b"] .exercise-example .exercise-prompt {flex:1 1 auto;min-width:0;max-width:none;font-size:.96rem;line-height:1.75;overflow-wrap:anywhere;}
+    [data-task="hw16-ex2a"] .hw16-example-chosen,
+    [data-task="hw16-ex2b"] .hw16-example-chosen {font-weight:800;color:#3730a3;border:1.5px solid #a5b4fc;border-radius:999px;background:#eef2ff;padding:1px 6px;white-space:nowrap;}
+    [data-task="hw16-ex2a"] .hw16-example-distractor {color:#64748b;text-decoration:line-through;}
+    [data-task="hw16-ex2b"] .hw16-bank-example {text-decoration:line-through;color:#64748b;opacity:.75;}
+    /* HW16: single-line, inline dropdowns, sized to the source word bank. */
+    [data-task="hw16-ex2b"] .sentence-gaps.has-select-gaps,
+    [data-task="hw16-ex2c"] .sentence-gaps.has-select-gaps {display:block;line-height:2.25;white-space:normal;overflow-wrap:break-word;}
+    [data-task="hw16-ex2b"] .sentence-gaps.has-select-gaps select,
+    [data-task="hw16-ex2c"] .sentence-gaps.has-select-gaps select {display:inline-block;vertical-align:baseline;width:auto;min-width:118px;max-width:min(190px,100%);min-height:36px;margin:1px 3px;padding:4px 27px 4px 9px;border-radius:9px;font-size:.92rem;}
+    [data-task="hw16-ex2c"] .sentence-gaps.has-select-gaps select {max-width:min(166px,100%);}
+    [data-task="hw16-ex2b"] .sentence-gaps.has-select-gaps > span,
+    [data-task="hw16-ex2c"] .sentence-gaps.has-select-gaps > span {white-space:normal;}
+    @media(max-width:520px) {
+      [data-task="hw16-ex2a"] .exercise-example .exercise-item-header,
+      [data-task="hw16-ex2b"] .exercise-example .exercise-item-header {gap:8px;}
+      [data-task="hw16-ex2b"] .sentence-gaps.has-select-gaps select,
+      [data-task="hw16-ex2c"] .sentence-gaps.has-select-gaps select {min-width:105px;max-width:min(155px,100%);font-size:.88rem;}
+    }
+
   </style>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
@@ -1908,6 +1937,49 @@
       };
 
 
+
+      const enhanceLesson16Examples = () => {
+        if (lessonId !== 'lesson-16') return;
+        const makeText = (value) => document.createTextNode(value);
+        const makeChosen = (value) => {
+          const chosen = document.createElement('strong');
+          chosen.className = 'hw16-example-chosen';
+          chosen.textContent = value;
+          return chosen;
+        };
+        const replaceExample = (blockId, itemId, build) => {
+          const row = root.querySelector(`[data-task="${blockId}"] [data-exercise-item="${itemId}"]`);
+          if (!row || row.dataset.hw16ExampleReady === 'true') return;
+          const prompt = row.querySelector('.exercise-prompt');
+          if (!prompt) return;
+          const parts = build();
+          prompt.replaceChildren(...parts);
+          row.querySelector('.example-answer')?.remove();
+          row.dataset.hw16ExampleReady = 'true';
+        };
+        replaceExample('hw16-ex2a', '2a-1', () => {
+          const wrong = document.createElement('span');
+          wrong.className = 'hw16-example-distractor';
+          wrong.textContent = 'ever';
+          return [makeText('Ellie ate all her lunch, '), wrong,
+            makeText(' / '), makeChosen('even'), makeText(' the vegetables!')];
+        });
+        replaceExample('hw16-ex2b', '2b-1', () => [
+          makeChosen('Basically'),
+          makeText(' (the main reason is), we haven’t got enough money to buy our own flat.')
+        ]);
+        const bank = root.querySelector('[data-task="hw16-ex2b"] .word-bank');
+        if (bank && bank.dataset.hw16ExampleReady !== 'true') {
+          const example = [...bank.querySelectorAll('span')].find((span) =>
+            span.textContent.trim().toLowerCase() === 'basically');
+          if (example) example.classList.add('hw16-bank-example');
+          bank.dataset.hw16ExampleReady = 'true';
+        }
+        // The workbook's 3a example is already in the third-stress column.
+        // Do not show a second example row with unformatted syllable markers.
+        root.querySelector('[data-task="hw16-ex3a"] [data-exercise-item="3a-absolutely"]')?.remove();
+      };
+
       const enhanceLesson16Stress = () => {
         if (lessonId !== 'lesson-16') return;
         const exercise = root.querySelector('[data-task="hw16-ex3a"]');
@@ -2003,6 +2075,7 @@
           if (lessonId === 'lesson-12') enhanceLesson9ConversationVocabulary();
           enhanceLesson13Crossword();
           enhanceLesson15();
+          enhanceLesson16Examples();
           enhanceLesson16Stress();
         } finally {
           applying = false;
@@ -2011,7 +2084,7 @@
 
       new MutationObserver(applyEnhancements).observe(root, { childList: true, subtree: true });
 
-      fetch(`data/lessons/${encodeURIComponent(lessonId)}.json?embedded-media=17`, { cache: 'no-store' })
+      fetch(`data/lessons/${encodeURIComponent(lessonId)}.json?embedded-media=18`, { cache: 'no-store' })
         .then((response) => {
           if (!response.ok) throw new Error(`HTTP ${response.status}`);
           return response.json();
