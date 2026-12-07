@@ -1540,19 +1540,19 @@
           if (text) lines = [{ text, voice: '' }];
         }
         if (!lines.length) return;
-        const lang = safeText(player.dataset.speechLang, 'en-GB');
+        // All English Corner speech players use the teacher-selected Apple Daniel voice.
         const rate = Math.min(1.35, Math.max(0.7, Number(player.dataset.speechRate || 1)));
-        const languagePrefix = lang.toLowerCase().split('-')[0];
-        const matchingVoices = window.speechSynthesis.getVoices().filter((voice) => voice.lang.toLowerCase().startsWith(languagePrefix));
-        // The waiter deliberately uses the device's standard en-GB voice,
-        // exactly like the pronunciation buttons in Vocabulary.
-        const vocabularyVoice = matchingVoices.find((item) => item.default)
-          || matchingVoices.find((item) => item.lang.toLowerCase() === lang.toLowerCase())
-          || matchingVoices[0]
-          || null;
-        const customerVoice = matchingVoices.find((item) => /samantha/i.test(item.name))
-          || matchingVoices.find((item) => /serena|sonia|kate|google uk english female/i.test(item.name))
-          || vocabularyVoice;
+        const danielVoice = (window.speechSynthesis.getVoices?.() || []).find(
+          (voice) => voice.voiceURI === 'com.apple.voice.compact.en-GB.Daniel'
+        );
+        if (!danielVoice) {
+          const fallback = player.querySelector('[data-speech-fallback]');
+          if (fallback) {
+            fallback.textContent = 'Daniel (British English) is unavailable on this device.';
+            fallback.removeAttribute('hidden');
+          }
+          return;
+        }
 
         activePlayer = player;
         player.classList.add('is-speaking');
@@ -1568,12 +1568,11 @@
           }
           const line = lines[lineIndex];
           const utterance = new SpeechSynthesisUtterance(line.text);
-          utterance.lang = lang;
+          utterance.lang = 'en-GB';
           utterance.rate = rate;
           utterance.pitch = 1;
           utterance.volume = 1;
-          const voice = line.voice === 'customer' ? customerVoice : null;
-          if (voice) utterance.voice = voice;
+          utterance.voice = danielVoice;
           utterance.onend = () => {
             if (activePlayer !== player) return;
             window.setTimeout(() => speakLine(lineIndex + 1), 220);
