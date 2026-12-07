@@ -1016,11 +1016,45 @@
     [data-task="hw15-ex1c"] .hw15-highlight { background: #e2e8f0; box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: 0 3px; border-radius: 4px; font-weight: 650; }
     @media (max-width: 620px) { [data-task="hw15-ex1a"] .exercise-item { grid-template-columns: minmax(0,1fr); gap: 7px; } [data-task="hw15-ex1a"] select { width: min(100%, 240px); } }
 
+
+    /* Homework 16 · original inline selections, story gaps and word-stress columns. */
+    [data-task="hw16-ex2a"] .exercise-item,
+    [data-task="hw16-ex2b"] .exercise-item,
+    [data-task="hw16-ex3a"] .exercise-item { display:grid;grid-template-columns:34px minmax(0,1fr);gap:8px;align-items:center; }
+    [data-task="hw16-ex2a"] .exercise-item-header,
+    [data-task="hw16-ex2b"] .exercise-item-header,
+    [data-task="hw16-ex3a"] .exercise-item-header { margin:0;align-self:center; }
+    [data-task="hw16-ex2a"] .exercise-control,
+    [data-task="hw16-ex2b"] .exercise-control,
+    [data-task="hw16-ex3a"] .exercise-control { min-width:0;padding-left:0; }
+    [data-task="hw16-ex2a"] .inline-choice-text { line-height:2.1; }
+    [data-task="hw16-ex2a"] .inline-choice-group { background:#f5f3ff;padding:3px 6px;border:1px solid #e2ddfa;border-radius:8px; }
+    [data-task="hw16-ex2b"] .sentence-gaps { display:block;line-height:2.25;white-space:normal; }
+    [data-task="hw16-ex2b"] .gap-input { display:inline-block;width:clamp(112px,14vw,160px);max-width:100%;min-height:38px;margin:1px 4px;padding:5px 7px;text-align:left;vertical-align:baseline; }
+    [data-task="hw16-ex2c"] .exercise-item {display:block;border-radius:14px;padding:14px;margin-bottom:14px;background:#fbfcff;border:1px solid #e2e8f0;}
+    [data-task="hw16-ex2c"] .exercise-item-header {font-weight:700;margin-bottom:10px;}
+    [data-task="hw16-ex2c"] .exercise-prompt {font-size:.87rem;line-height:1.55;}
+    [data-task="hw16-ex2c"] .sentence-gaps {display:block;line-height:2.18;white-space:normal;}
+    [data-task="hw16-ex2c"] .sentence-gaps .gap-input {display:inline-block;width:clamp(114px,16vw,170px);max-width:100%;min-height:38px;margin:1px 4px;padding:5px 7px;text-align:left;vertical-align:baseline;}
+    [data-task="hw16-ex2d"] .exercise-item {display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;align-items:start;}
+    [data-task="hw16-ex2d"] .exercise-control {min-width:0;padding-left:0;}
+    [data-task="hw16-ex2d"] textarea {min-height:82px;resize:vertical;width:100%;}
+    [data-task="hw16-ex3a"] .exercise-item {grid-template-columns:minmax(0,1fr) minmax(145px,190px);}
+    [data-task="hw16-ex3a"] .exercise-item-header {font-weight:700;}
+    [data-task="hw16-ex3a"] .exercise-item-header .exercise-prompt {font-size:.92rem;}
+    [data-task="hw16-ex3a"] select {width:100%;min-width:0;min-height:38px;}
+    .hw16-stress-board {margin:14px 0;padding:12px;border:1px solid #e2e8f0;border-radius:14px;background:#fbfcff;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
+    .hw16-stress-col {padding:10px;border-radius:9px;background:#fff;border:1px solid #e2e8f0;min-height:95px;}
+    .hw16-stress-col strong {display:block;font-size:.82rem;color:#334155;border-bottom:1px solid #e2e8f0;padding-bottom:8px;margin-bottom:8px;}
+    .hw16-stress-chips {display:flex;gap:6px;flex-wrap:wrap;}
+    .hw16-stress-chip {display:inline-block;padding:3px 7px;border-radius:7px;border:1px solid #ddd6fe;background:#f5f3ff;font-size:.85rem;}
+    .hw16-stress-chip .hw16-primary-stress {text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;font-weight:800;}
+    @media(max-width:660px){.hw16-stress-board{grid-template-columns:1fr;}.hw16-stress-col{min-height:70px;}[data-task="hw16-ex3a"] .exercise-item{grid-template-columns:minmax(0,1fr);gap:6px;}[data-task="hw16-ex2b"] .gap-input,[data-task="hw16-ex2c"] .gap-input{width:clamp(110px,34vw,160px);}}
   </style>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
   <script src="config.js" defer></script>
-  <script src="data/vocabulary-data.js?v=24" defer></script>
+  <script src="data/vocabulary-data.js?v=25" defer></script>
   <script src="data/grammar-data.js?v=19" defer></script>
   <script src="app.js?v=22" defer></script>
 </head>
@@ -1849,6 +1883,60 @@
         }
       };
 
+
+      const enhanceLesson16Stress = () => {
+        if (lessonId !== 'lesson-16') return;
+        const exercise = root.querySelector('[data-task="hw16-ex3a"]');
+        if (!exercise || exercise.dataset.hw16StressReady === 'true') return;
+        exercise.dataset.hw16StressReady = 'true';
+        const itemsRoot = exercise.querySelector('.exercise-items');
+        if (!itemsRoot) return;
+        const board = document.createElement('div');
+        board.className = 'hw16-stress-board';
+        board.setAttribute('aria-label','Adverbs grouped by stressed syllable');
+        const headings = ['Stress on first syllable','Stress on second syllable','Stress on third syllable'];
+        const cols = headings.map((heading, idx) => {
+          const col = document.createElement('div');
+          col.className='hw16-stress-col';
+          const title = document.createElement('strong');title.textContent = heading;
+          const list = document.createElement('div');list.className='hw16-stress-chips';
+          list.dataset.hw16Column=String(idx);
+          col.append(title,list);board.append(col);
+          return list;
+        });
+        itemsRoot.parentNode.insertBefore(board,itemsRoot);
+        const words = Array.isArray(lesson?.blocks) ? lesson.blocks.find(b => b.id === 'hw16-ex3a')?.items || [] : [];
+        const render = () => {
+          const selected = [[],[],[]];
+          selected[2].push({word:'absolutely',parts:'ab|so|lute|ly'});
+          for (const item of words) {
+            if (!item || item.example) continue;
+            const node = exercise.querySelector(`[data-exercise-item="${esc(item.id)}"]`);
+            const raw = node?.querySelector('select')?.value;
+            if (raw !== '0' && raw !== '1' && raw !== '2') continue;
+            selected[Number(raw)].push({word:item.id,parts:item.prompt});
+          }
+          selected.forEach((group,i) => {
+            const nodes = group.map((entry) => {
+              const chip = document.createElement('span');chip.className='hw16-stress-chip';
+              const segments=String(entry.parts).split('|');
+              segments.forEach((segment,partIdx)=>{
+                const span=document.createElement('span');span.textContent=segment;
+                if (partIdx===i) span.className='hw16-primary-stress';
+                chip.append(span);
+              });
+              return chip;
+            });
+            // Never update the DOM when it already has exactly the same content;
+            // this prevents observer feedback loops during syncing/re-rendering.
+            const nextHTML = nodes.map(el=>el.outerHTML).join('');
+            if (cols[i].innerHTML !== nextHTML) cols[i].replaceChildren(...nodes);
+          });
+        };
+        exercise.addEventListener('change',(event)=>{if(event.target?.matches('select'))render();});
+        render();
+      };
+
       const applyEnhancements = () => {
         if (!lesson || applying) return;
         applying = true;
@@ -1891,6 +1979,7 @@
           if (lessonId === 'lesson-12') enhanceLesson9ConversationVocabulary();
           enhanceLesson13Crossword();
           enhanceLesson15();
+          enhanceLesson16Stress();
         } finally {
           applying = false;
         }
@@ -1898,7 +1987,7 @@
 
       new MutationObserver(applyEnhancements).observe(root, { childList: true, subtree: true });
 
-      fetch(`data/lessons/${encodeURIComponent(lessonId)}.json?embedded-media=20`, { cache: 'no-store' })
+      fetch(`data/lessons/${encodeURIComponent(lessonId)}.json?embedded-media=21`, { cache: 'no-store' })
         .then((response) => {
           if (!response.ok) throw new Error(`HTTP ${response.status}`);
           return response.json();

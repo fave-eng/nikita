@@ -1780,3 +1780,229 @@ window.VOCABULARY_DATA.push({
     }
   ]
 });
+
+window.VOCABULARY_DATA.push({
+  "id": "vocab-lesson-16-adverbs-and-phrases",
+  "title": "3B · Adverbs and adverbial phrases",
+  "category": "lesson",
+  "lessonId": "lesson-16",
+  "description": "Useful adverbs, contrasts, expressions and vocabulary from the stories · B2.1",
+  "words": [
+    {
+      "id": "hw16-v-01",
+      "uniqueKey": "late",
+      "en": "late",
+      "ru": "поздно",
+      "transcription": "",
+      "exampleEn": "I got up late and missed the bus.",
+      "group": "contrasts"
+    },
+    {
+      "id": "hw16-v-02",
+      "uniqueKey": "lately",
+      "en": "lately",
+      "ru": "в последнее время",
+      "transcription": "",
+      "exampleEn": "I haven’t seen Harry lately.",
+      "group": "contrasts"
+    },
+    {
+      "id": "hw16-v-03",
+      "uniqueKey": "nearly",
+      "en": "nearly",
+      "ru": "чуть не; почти",
+      "transcription": "",
+      "exampleEn": "Dave nearly crashed his car.",
+      "group": "contrasts"
+    },
+    {
+      "id": "hw16-v-04",
+      "uniqueKey": "hardly",
+      "en": "hardly",
+      "ru": "едва; почти не",
+      "transcription": "",
+      "exampleEn": "I hardly know him.",
+      "group": "contrasts"
+    },
+    {
+      "id": "hw16-v-05",
+      "uniqueKey": "especially",
+      "en": "especially",
+      "ru": "особенно",
+      "transcription": "",
+      "exampleEn": "I especially enjoy reality shows.",
+      "group": "contrasts"
+    },
+    {
+      "id": "hw16-v-06",
+      "uniqueKey": "specially",
+      "en": "specially",
+      "ru": "специально; на заказ",
+      "transcription": "",
+      "exampleEn": "His shoes are specially made.",
+      "group": "contrasts"
+    },
+    {
+      "id": "hw16-v-07",
+      "uniqueKey": "at the moment",
+      "en": "at the moment",
+      "ru": "сейчас; в настоящий момент",
+      "transcription": "",
+      "exampleEn": "She is working in Africa at the moment.",
+      "group": "phrases"
+    },
+    {
+      "id": "hw16-v-08",
+      "uniqueKey": "at the end of",
+      "en": "at the end of",
+      "ru": "в конце чего-либо",
+      "transcription": "",
+      "exampleEn": "What happens at the end of the book?",
+      "group": "phrases"
+    },
+    {
+      "id": "hw16-v-09",
+      "uniqueKey": "in the end",
+      "en": "in the end",
+      "ru": "в конце концов; в итоге",
+      "transcription": "",
+      "exampleEn": "In the end, we went out for a drink.",
+      "group": "phrases"
+    },
+    {
+      "id": "hw16-v-10",
+      "uniqueKey": "actually",
+      "en": "actually",
+      "ru": "на самом деле; вообще-то",
+      "transcription": "",
+      "exampleEn": "Actually, I enjoyed the film.",
+      "group": "phrases"
+    },
+    {
+      "id": "hw16-v-11",
+      "uniqueKey": "ideally",
+      "en": "ideally",
+      "ru": "в идеале",
+      "transcription": "",
+      "exampleEn": "Ideally, we would each have our own room.",
+      "group": "phrases"
+    },
+    {
+      "id": "hw16-v-12",
+      "uniqueKey": "certainly",
+      "en": "certainly",
+      "ru": "несомненно; определённо",
+      "transcription": "",
+      "exampleEn": "That is certainly the best lobster I have eaten.",
+      "group": "phrases"
+    },
+    {
+      "id": "hw16-v-13",
+      "uniqueKey": "gradually",
+      "en": "gradually",
+      "ru": "постепенно",
+      "transcription": "",
+      "exampleEn": "She is gradually building a new life.",
+      "group": "phrases"
+    },
+    {
+      "id": "hw16-v-14",
+      "uniqueKey": "eventually",
+      "en": "eventually",
+      "ru": "в конце концов; в итоге",
+      "transcription": "",
+      "exampleEn": "Eventually, she found a job.",
+      "group": "phrases"
+    },
+    {
+      "id": "hw16-v-15",
+      "uniqueKey": "obviously",
+      "en": "obviously",
+      "ru": "очевидно; явно",
+      "transcription": "",
+      "exampleEn": "Obviously, he wants to move out.",
+      "group": "phrases"
+    },
+    {
+      "id": "hw16-v-16",
+      "uniqueKey": "apparently",
+      "en": "apparently",
+      "ru": "по-видимому; как говорят",
+      "transcription": "",
+      "exampleEn": "Apparently, a lot of flights have been cancelled.",
+      "group": "phrases"
+    },
+    {
+      "id": "hw16-v-17",
+      "uniqueKey": "bitterly",
+      "en": "bitterly",
+      "ru": "горько; ожесточённо",
+      "transcription": "",
+      "exampleEn": "They had been arguing bitterly.",
+      "group": "stories"
+    },
+    {
+      "id": "hw16-v-18",
+      "uniqueKey": "aggressively",
+      "en": "aggressively",
+      "ru": "агрессивно",
+      "transcription": "",
+      "exampleEn": "The young men walked aggressively through the crowd.",
+      "group": "stories"
+    },
+    {
+      "id": "hw16-v-19",
+      "uniqueKey": "suddenly",
+      "en": "suddenly",
+      "ru": "внезапно",
+      "transcription": "",
+      "exampleEn": "Suddenly, she realised the brakes were not working.",
+      "group": "stories"
+    },
+    {
+      "id": "hw16-v-20",
+      "uniqueKey": "angrily",
+      "en": "angrily",
+      "ru": "сердито; со злостью",
+      "transcription": "",
+      "exampleEn": "She shouted angrily at her father.",
+      "group": "stories"
+    },
+    {
+      "id": "hw16-v-21",
+      "uniqueKey": "extremely",
+      "en": "extremely",
+      "ru": "крайне; чрезвычайно",
+      "transcription": "",
+      "exampleEn": "His daughter had become extremely difficult.",
+      "group": "stories"
+    },
+    {
+      "id": "hw16-v-22",
+      "uniqueKey": "slightly",
+      "en": "slightly",
+      "ru": "слегка; немного",
+      "transcription": "",
+      "exampleEn": "My new clothes were slightly tight.",
+      "group": "stories"
+    },
+    {
+      "id": "hw16-v-23",
+      "uniqueKey": "frantic",
+      "en": "frantic",
+      "ru": "в панике; обезумевший от тревоги",
+      "transcription": "",
+      "exampleEn": "I have been frantic with worry.",
+      "group": "stories"
+    },
+    {
+      "id": "hw16-v-24",
+      "uniqueKey": "cornered",
+      "en": "cornered",
+      "ru": "загнанный в угол",
+      "transcription": "",
+      "exampleEn": "She was cornered by the gang.",
+      "group": "stories"
+    }
+  ]
+});

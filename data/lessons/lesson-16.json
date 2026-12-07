@@ -1,0 +1,787 @@
+{
+  "id": "lesson-16",
+  "number": 16,
+  "title": "3B A really good ending? · Adverbs and stories",
+  "subtitle": "B2.1 · Adverbs, adverbial phrases and word stress",
+  "status": "available",
+  "publishedAt": "2026-12-07",
+  "notification": {
+    "enabled": true,
+    "version": 1
+  },
+  "grammarIds": [
+    "grammar-lesson-15-adverb-position"
+  ],
+  "vocabularyId": "vocab-lesson-16-adverbs-and-phrases",
+  "blocks": [
+    {
+      "type": "grammar-link",
+      "title": "Положение наречий и обстоятельств",
+      "text": "Повтори значения наречий и их место в предложении, прежде чем выполнять упражнения.",
+      "grammarId": "grammar-lesson-15-adverb-position",
+      "buttonLabel": "Open grammar"
+    },
+    {
+      "type": "section",
+      "title": "2 · VOCABULARY — Adverbs and adverbial phrases"
+    },
+    {
+      "type": "exercise",
+      "id": "hw16-ex2a",
+      "title": "2a · Circle the correct word.",
+      "instructions": "Circle the correct word.",
+      "items": [
+        {
+          "id": "2a-1",
+          "number": 1,
+          "prompt": "Ellie ate all her lunch, ever / even the vegetables!",
+          "example": true,
+          "exampleAnswer": "even"
+        },
+        {
+          "id": "2a-2",
+          "number": 2,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "I haven’t seen Harry ",
+            ", have you?"
+          ],
+          "choices": [
+            {
+              "options": [
+                "late",
+                "lately"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2a-3",
+          "number": 3,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "I can’t stand most TV programmes, ",
+            " reality shows."
+          ],
+          "choices": [
+            {
+              "options": [
+                "specially",
+                "especially"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2a-4",
+          "number": 4,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "Dave ",
+            " crashed his car, but he braked just in time."
+          ],
+          "choices": [
+            {
+              "options": [
+                "near",
+                "nearly"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2a-5",
+          "number": 5,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "Please don’t tell me what happens, because I haven’t read the book ",
+            "."
+          ],
+          "choices": [
+            {
+              "options": [
+                "still",
+                "yet"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2a-6",
+          "number": 6,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "I’m not going to Sam’s party. I ",
+            " know him! He’s your friend, not mine."
+          ],
+          "choices": [
+            {
+              "options": [
+                "hard",
+                "hardly"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2a-7",
+          "number": 7,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "Do you ",
+            " wear jeans to work?"
+          ],
+          "choices": [
+            {
+              "options": [
+                "ever",
+                "even"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2a-8",
+          "number": 8,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "My grandparents don’t live ",
+            " here; they live about 30 miles away."
+          ],
+          "choices": [
+            {
+              "options": [
+                "near",
+                "nearly"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2a-9",
+          "number": 9,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "My father worked very ",
+            " all his life."
+          ],
+          "choices": [
+            {
+              "options": [
+                "hard",
+                "hardly"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2a-10",
+          "number": 10,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "Alan’s feet are so big that his shoes are ",
+            " made for him."
+          ],
+          "choices": [
+            {
+              "options": [
+                "especially",
+                "specially"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2a-11",
+          "number": 11,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "My cousin is a doctor, and ",
+            " she’s working in Africa."
+          ],
+          "choices": [
+            {
+              "options": [
+                "at the moment",
+                "actually"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2a-12",
+          "number": 12,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "I can’t wait to find out what happens ",
+            " of this book."
+          ],
+          "choices": [
+            {
+              "options": [
+                "at the end",
+                "in the end"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2a-13",
+          "number": 13,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "I missed my bus because I got up ",
+            "."
+          ],
+          "choices": [
+            {
+              "options": [
+                "late",
+                "lately"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2a-14",
+          "number": 14,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "We were thinking of going to the cinema, but ",
+            " we just went out for a drink."
+          ],
+          "choices": [
+            {
+              "options": [
+                "at the end",
+                "in the end"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2a-15",
+          "number": 15,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "I thought the film was going to be boring, but ",
+            " I really enjoyed it."
+          ],
+          "choices": [
+            {
+              "options": [
+                "actually",
+                "at the moment"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2a-16",
+          "number": 16,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "I didn’t finish the exam – I was ",
+            " writing when the teacher told us to stop."
+          ],
+          "choices": [
+            {
+              "options": [
+                "still",
+                "yet"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw16-ex2b",
+      "title": "2b · Complete the sentences with an adverb from the list that matches the definition in brackets.",
+      "instructions": "Complete the sentences with an adverb from the list that matches the definition in brackets.",
+      "wordBank": [
+        "apparently",
+        "basically",
+        "certainly",
+        "eventually",
+        "gradually",
+        "ideally",
+        "in fact",
+        "obviously"
+      ],
+      "items": [
+        {
+          "id": "2b-1",
+          "number": 1,
+          "prompt": "Basically (the main reason is), we haven’t got enough money to buy our own flat.",
+          "example": true,
+          "exampleAnswer": "Basically"
+        },
+        {
+          "id": "2b-2",
+          "number": 2,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "",
+            " (in a perfect world), we’d each have our own room in the flat, but that isn’t possible."
+          ],
+          "answers": [
+            [
+              "Ideally"
+            ]
+          ]
+        },
+        {
+          "id": "2b-3",
+          "number": 3,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "That’s ",
+            " (without a doubt) the best lobster that I’ve ever eaten – it was delicious!"
+          ],
+          "answers": [
+            [
+              "certainly"
+            ]
+          ]
+        },
+        {
+          "id": "2b-4",
+          "number": 4,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "My sister is ",
+            " (little by little) building a new life for herself after her divorce."
+          ],
+          "answers": [
+            [
+              "gradually"
+            ]
+          ]
+        },
+        {
+          "id": "2b-5",
+          "number": 5,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "If you keep applying for jobs, you’ll find one ",
+            " (in the end)."
+          ],
+          "answers": [
+            [
+              "eventually"
+            ]
+          ]
+        },
+        {
+          "id": "2b-6",
+          "number": 6,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "I thought the meal was going to be expensive, but ",
+            " (the truth is) it was quite reasonable."
+          ],
+          "answers": [
+            [
+              "in fact"
+            ]
+          ]
+        },
+        {
+          "id": "2b-7",
+          "number": 7,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "",
+            " (clearly), her son will move out when he gets a job, but for now he’s living with her."
+          ],
+          "answers": [
+            [
+              "Obviously"
+            ]
+          ]
+        },
+        {
+          "id": "2b-8",
+          "number": 8,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "",
+            " (according to what I’ve heard), a lot of flights have been cancelled because of the cabin crew strike."
+          ],
+          "answers": [
+            [
+              "Apparently"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw16-ex2c",
+      "title": "2c · Complete the stories with the adverbs from the lists.",
+      "instructions": "Complete the stories with the adverbs from the lists.",
+      "items": [
+        {
+          "id": "2c-hooligans",
+          "number": "",
+          "prompt": "HOOLIGANS · aggressively / hardly ever / luckily / now",
+          "input": "gaps",
+          "segments": [
+            "The young men walked aggressively (1 — example) through the crowded shopping centre. They had their target in their sights and wouldn’t stop until they had done what they had set out to do.\n\n(2) ",
+            " she felt scared. She ran from the hooded gang, stopped, and was cornered.\n\n“Miss, you forgot your handbag.”"
+          ],
+          "answers": [
+            [
+              "Now"
+            ]
+          ]
+        },
+        {
+          "id": "2c-revenge",
+          "number": "",
+          "prompt": "REVENGE IS SWEET · all day / bitterly / suddenly / very",
+          "input": "gaps",
+          "segments": [
+            "They had been arguing (3) ",
+            " the night before. He had come in from the garage with oil on his shoes. Fed up, desperate, she stabbed him. Horrified by what she had done, she drove away from the house along the cliff road.\n\n(4) ",
+            ", she realized that the brakes weren’t working."
+          ],
+          "answers": [
+            [
+              "bitterly"
+            ],
+            [
+              "Suddenly"
+            ]
+          ]
+        },
+        {
+          "id": "2c-generation",
+          "number": "",
+          "prompt": "GENERATION GAP · always / angrily / extremely / unfortunately",
+          "input": "gaps",
+          "segments": [
+            "He was worried. (5) ",
+            ", since his wife’s death, his teenage daughter had become (6) ",
+            " difficult. They had agreed 2.00 a.m. as the latest return time from nightclubs. Now it was 3.30. He prepared himself for confrontation as the door opened. “Dad!” she shouted (7) ",
+            ". “I’ve been frantic. You’re late again.”"
+          ],
+          "answers": [
+            [
+              "Unfortunately"
+            ],
+            [
+              "extremely"
+            ],
+            [
+              "angrily"
+            ]
+          ]
+        },
+        {
+          "id": "2c-story-of-my-life",
+          "number": "",
+          "prompt": "THE STORY OF MY LIFE · actually / last week / normally / slightly",
+          "input": "gaps",
+          "segments": [
+            "Stage one: Feel fat. Go on diet. Lose weight. Feel fabulous. Buy new clothes.\n\nStage two: Eat (8) ",
+            " but controlling intake. Look fabulous. New clothes (9) ",
+            " tight.\n\nStage three: Eat and drink normally (potatoes, bread, pudding AND wine). New clothes don’t fit. Old clothes thrown away.\n\nBack to stage one."
+          ],
+          "answers": [
+            [
+              "normally"
+            ],
+            [
+              "slightly"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw16-ex2d",
+      "title": "2d · Write six sentences that are true for you.",
+      "instructions": "Choose six adverbs or adverbial phrases from the list and write sentences that are true for you.",
+      "wordBank": [
+        "a lot",
+        "apparently",
+        "fluently",
+        "here",
+        "ideally",
+        "incredibly",
+        "slowly",
+        "sometimes",
+        "tonight",
+        "usually"
+      ],
+      "items": [
+        {
+          "id": "2d-1",
+          "number": 1,
+          "prompt": "",
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write your own sentence."
+        },
+        {
+          "id": "2d-2",
+          "number": 2,
+          "prompt": "",
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write your own sentence."
+        },
+        {
+          "id": "2d-3",
+          "number": 3,
+          "prompt": "",
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write your own sentence."
+        },
+        {
+          "id": "2d-4",
+          "number": 4,
+          "prompt": "",
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write your own sentence."
+        },
+        {
+          "id": "2d-5",
+          "number": 5,
+          "prompt": "",
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write your own sentence."
+        },
+        {
+          "id": "2d-6",
+          "number": 6,
+          "prompt": "",
+          "input": "textarea",
+          "scored": false,
+          "placeholder": "Write your own sentence."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "3 · PRONUNCIATION — Word stress and intonation"
+    },
+    {
+      "type": "exercise",
+      "id": "hw16-ex3a",
+      "title": "3a · Word stress: adverbs",
+      "instructions": "Underline the stressed syllable in the adverbs in the list. Then put them in the correct column.",
+      "items": [
+        {
+          "id": "3a-absolutely",
+          "number": "",
+          "prompt": "ab|so|lute|ly",
+          "example": true,
+          "exampleAnswer": "Stress on third syllable"
+        },
+        {
+          "id": "3a-actually",
+          "number": "",
+          "prompt": "ac|tu|al|ly",
+          "input": "select",
+          "options": [
+            "First syllable",
+            "Second syllable",
+            "Third syllable"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "3a-apparently",
+          "number": "",
+          "prompt": "ap|par|ent|ly",
+          "input": "select",
+          "options": [
+            "First syllable",
+            "Second syllable",
+            "Third syllable"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "3a-basically",
+          "number": "",
+          "prompt": "ba|si|cal|ly",
+          "input": "select",
+          "options": [
+            "First syllable",
+            "Second syllable",
+            "Third syllable"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "3a-definitely",
+          "number": "",
+          "prompt": "de|fi|nite|ly",
+          "input": "select",
+          "options": [
+            "First syllable",
+            "Second syllable",
+            "Third syllable"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "3a-eventually",
+          "number": "",
+          "prompt": "e|ven|tu|al|ly",
+          "input": "select",
+          "options": [
+            "First syllable",
+            "Second syllable",
+            "Third syllable"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "3a-especially",
+          "number": "",
+          "prompt": "es|pe|cial|ly",
+          "input": "select",
+          "options": [
+            "First syllable",
+            "Second syllable",
+            "Third syllable"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "3a-fortunately",
+          "number": "",
+          "prompt": "for|tu|nate|ly",
+          "input": "select",
+          "options": [
+            "First syllable",
+            "Second syllable",
+            "Third syllable"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "3a-gradually",
+          "number": "",
+          "prompt": "gra|du|al|ly",
+          "input": "select",
+          "options": [
+            "First syllable",
+            "Second syllable",
+            "Third syllable"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "3a-ideally",
+          "number": "",
+          "prompt": "i|de|al|ly",
+          "input": "select",
+          "options": [
+            "First syllable",
+            "Second syllable",
+            "Third syllable"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "3a-incredibly",
+          "number": "",
+          "prompt": "in|cre|di|bly",
+          "input": "select",
+          "options": [
+            "First syllable",
+            "Second syllable",
+            "Third syllable"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "3a-luckily",
+          "number": "",
+          "prompt": "luck|i|ly",
+          "input": "select",
+          "options": [
+            "First syllable",
+            "Second syllable",
+            "Third syllable"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "3a-obviously",
+          "number": "",
+          "prompt": "ob|vi|ous|ly",
+          "input": "select",
+          "options": [
+            "First syllable",
+            "Second syllable",
+            "Third syllable"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "3a-unfortunately",
+          "number": "",
+          "prompt": "un|for|tu|nate|ly",
+          "input": "select",
+          "options": [
+            "First syllable",
+            "Second syllable",
+            "Third syllable"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "totalPoints": 43
+}
