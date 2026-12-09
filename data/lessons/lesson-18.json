@@ -1,0 +1,429 @@
+{
+  "id": "lesson-18",
+  "number": 18,
+  "title": "4A Stormy weather · Future perfect and future continuous",
+  "subtitle": "B2.1 · English File Upper-Intermediate · Unit 4A, Grammar 1a–c",
+  "status": "available",
+  "publishedAt": "2026-12-09",
+  "notification": {
+    "enabled": false,
+    "version": 1
+  },
+  "grammarIds": [
+    "grammar-lesson-18-future-perfect",
+    "grammar-lesson-18-future-continuous"
+  ],
+  "vocabularyId": "vocab-lesson-18-future-plans",
+  "blocks": [
+    {
+      "type": "grammar-link",
+      "grammarId": "grammar-lesson-18-future-perfect",
+      "title": "Future perfect: результат к моменту в будущем",
+      "text": "Изучи образование, употребление и отличие от future continuous перед упражнениями.",
+      "buttonLabel": "Open grammar"
+    },
+    {
+      "type": "grammar-link",
+      "grammarId": "grammar-lesson-18-future-continuous",
+      "title": "Future continuous: процесс в момент будущего",
+      "text": "Повтори длительное действие в будущем, планы и вежливые вопросы.",
+      "buttonLabel": "Open grammar"
+    },
+    {
+      "type": "section",
+      "title": "4A · STORMY WEATHER — 1 GRAMMAR: future perfect and future continuous"
+    },
+    {
+      "type": "exercise",
+      "id": "hw18-ex1a",
+      "title": "1a · Circle the correct form.",
+      "instructions": "Circle the correct form.",
+      "items": [
+        {
+          "id": "1a-1",
+          "number": 1,
+          "example": true,
+          "prompt": "Hopefully, we will be saving / will have saved enough money to go on holiday by the summer.",
+          "exampleAnswer": "will have saved"
+        },
+        {
+          "id": "1a-2",
+          "number": 2,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "This time tomorrow, ",
+            " to Scotland – it’s an eight-hour journey, so take something to do on the train."
+          ],
+          "choices": [
+            {
+              "options": [
+                "we will be travelling",
+                "we will have travelled"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "1a-3",
+          "number": 3,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "I probably ",
+            " the report by Friday – can I give it to you on Monday morning?"
+          ],
+          "choices": [
+            {
+              "options": [
+                "won’t have finished",
+                "won’t be finishing"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "1a-4",
+          "number": 4,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "Don’t phone between one and two o’clock, because we ",
+            " lunch."
+          ],
+          "choices": [
+            {
+              "options": [
+                "will have had",
+                "will be having"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "1a-5",
+          "number": 5,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "We ",
+            " five meetings by the end of today."
+          ],
+          "choices": [
+            {
+              "options": [
+                "will have had",
+                "will be having"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "1a-6",
+          "number": 6,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "Jack ",
+            " for Mexico on Saturday. I’m taking him to the airport."
+          ],
+          "choices": [
+            {
+              "options": [
+                "will be leaving",
+                "will have left"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "1a-7",
+          "number": 7,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "I won’t see my children tonight – they ",
+            " to bed by the time I get home."
+          ],
+          "choices": [
+            {
+              "options": [
+                "will be going",
+                "will have gone"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "1a-8",
+          "number": 8,
+          "prompt": "",
+          "input": "inline-single",
+          "segments": [
+            "I’ve organised a surprise party for Alex – when we get to the restaurant, all her friends ",
+            " for her!"
+          ],
+          "choices": [
+            {
+              "options": [
+                "will be waiting",
+                "will have waited"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw18-ex1b",
+      "title": "1b · Complete the sentences with the future perfect or future continuous form of the verb in brackets.",
+      "instructions": "Complete the sentences with the future perfect or future continuous form of the verb in brackets.",
+      "items": [
+        {
+          "id": "1b-1",
+          "number": 1,
+          "example": true,
+          "prompt": "By the end of this month, we’ll have moved (move) house, so you can come and stay.",
+          "exampleAnswer": "we’ll have moved"
+        },
+        {
+          "id": "1b-2",
+          "number": 2,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "This time tomorrow, my parents ",
+            " (fly) over the Atlantic on their way to Boston."
+          ],
+          "answers": [
+            [
+              "will be flying"
+            ]
+          ]
+        },
+        {
+          "id": "1b-3",
+          "number": 3,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "My exams are in May, so I ",
+            " (do) them all by 1st June."
+          ],
+          "answers": [
+            [
+              "will have done"
+            ]
+          ]
+        },
+        {
+          "id": "1b-4",
+          "number": 4,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "Hopefully, you ",
+            " (read) the book I lent you by the next time I see you."
+          ],
+          "answers": [
+            [
+              "will have read"
+            ]
+          ]
+        },
+        {
+          "id": "1b-5",
+          "number": 5,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "If the match starts at 7.00 p.m., we ",
+            " (play) until 8.45 at least."
+          ],
+          "answers": [
+            [
+              "will be playing"
+            ]
+          ]
+        },
+        {
+          "id": "1b-6",
+          "number": 6,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "In a year’s time, they ",
+            " (build) the new road, and we’ll be able to get to work much quicker."
+          ],
+          "answers": [
+            [
+              "will have built"
+            ]
+          ]
+        },
+        {
+          "id": "1b-7",
+          "number": 7,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "When do you think you ",
+            " (finish) paying your mortgage?"
+          ],
+          "answers": [
+            [
+              "will have finished"
+            ]
+          ]
+        },
+        {
+          "id": "1b-8",
+          "number": 8,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "Don’t call me tomorrow morning, because I ",
+            " (drive) to Manchester."
+          ],
+          "answers": [
+            [
+              "will be driving"
+            ]
+          ]
+        },
+        {
+          "id": "1b-9",
+          "number": 9,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "It’s been raining all morning, but hopefully it ",
+            " (stop) by this afternoon."
+          ],
+          "answers": [
+            [
+              "will have stopped"
+            ]
+          ]
+        },
+        {
+          "id": "1b-10",
+          "number": 10,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "",
+            " (you go) to the supermarket later?"
+          ],
+          "answers": [
+            [
+              "Will you be going"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw18-ex1c",
+      "title": "1c · Write future perfect or future continuous questions.",
+      "instructions": "Write future perfect or future continuous questions.",
+      "items": [
+        {
+          "id": "1c-1",
+          "number": 1,
+          "example": true,
+          "prompt": "when / you / have / your next holiday",
+          "exampleAnswer": "When will you be having your next holiday?"
+        },
+        {
+          "id": "1c-2",
+          "number": 2,
+          "prompt": "what / you / do / this time tomorrow",
+          "input": "text",
+          "answer": "What will you be doing this time tomorrow?",
+          "acceptedAnswers": [
+            "What will you be doing this time tomorrow?"
+          ],
+          "placeholder": "Write the complete question"
+        },
+        {
+          "id": "1c-3",
+          "number": 3,
+          "prompt": "what time / you / get up / tomorrow morning",
+          "input": "text",
+          "answer": "What time will you be getting up tomorrow morning?",
+          "acceptedAnswers": [
+            "What time will you be getting up tomorrow morning?"
+          ],
+          "placeholder": "Write the complete question"
+        },
+        {
+          "id": "1c-4",
+          "number": 4,
+          "prompt": "how much TV / you / watch / by the end of the week",
+          "input": "text",
+          "answer": "How much TV will you have watched by the end of the week?",
+          "acceptedAnswers": [
+            "How much TV will you have watched by the end of the week?"
+          ],
+          "placeholder": "Write the complete question"
+        },
+        {
+          "id": "1c-5",
+          "number": 5,
+          "prompt": "where / you / go / next weekend",
+          "input": "text",
+          "answer": "Where will you be going next weekend?",
+          "acceptedAnswers": [
+            "Where will you be going next weekend?"
+          ],
+          "placeholder": "Write the complete question"
+        },
+        {
+          "id": "1c-6",
+          "number": 6,
+          "prompt": "when / you / finish / your English homework",
+          "input": "text",
+          "answer": "When will you be finishing your English homework?",
+          "acceptedAnswers": [
+            "When will you be finishing your English homework?",
+            "When will you have finished your English homework?"
+          ],
+          "placeholder": "Write the complete question"
+        },
+        {
+          "id": "1c-7",
+          "number": 7,
+          "prompt": "how many times / you / look at your phone / by the end of today?",
+          "input": "text",
+          "answer": "How many times will you have looked at your phone by the end of today?",
+          "acceptedAnswers": [
+            "How many times will you have looked at your phone by the end of today?"
+          ],
+          "placeholder": "Write the complete question"
+        },
+        {
+          "id": "1c-8",
+          "number": 8,
+          "prompt": "how many hours / you / spend / studying English / by the end of the week",
+          "input": "text",
+          "answer": "How many hours will you have spent studying English by the end of the week?",
+          "acceptedAnswers": [
+            "How many hours will you have spent studying English by the end of the week?"
+          ],
+          "placeholder": "Write the complete question"
+        }
+      ]
+    }
+  ],
+  "totalPoints": 23
+}
