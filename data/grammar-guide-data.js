@@ -2522,3 +2522,613 @@ Object.assign(window.GRAMMAR_GUIDES, {
     ]
   }
 });
+
+Object.assign(window.GRAMMAR_GUIDES, {
+  "grammar-lesson-21-zero-conditional": {
+    "title": "Zero conditional — общие закономерности и привычные реакции",
+    "intro": "Не воспринимайте название «нулевой тип» как механическое правило по двум временам. Главный критерий — повторяемость или закономерность: когда условие выполняется, обычно получается определённый результат. В упражнении 1a нужно сначала понять значение, затем выбрать глагол и поставить 0.",
+    "sections": [
+      {
+        "type": "timeline",
+        "title": "1. Zero conditional не означает «сейчас»",
+        "subtitle": "Это зависимость, справедливая каждый раз, когда возникает условие.",
+        "items": [
+          {
+            "label": "CONDITION",
+            "title": "Условие повторяется",
+            "text": "В любой ситуации, когда не хватает воды, происходит типичный результат.",
+            "example": "If plants don't get enough water..."
+          },
+          {
+            "label": "RESULT",
+            "title": "Постоянная закономерность",
+            "text": "Событие не обязательно происходит прямо сейчас: оно верно вообще.",
+            "example": "...they die."
+          },
+          {
+            "label": "REPEATED",
+            "title": "Привычная реакция человека",
+            "text": "Она может повторяться каждый раз, если человек занят.",
+            "example": "My sister doesn't answer if she's watching a film."
+          }
+        ]
+      },
+      {
+        "type": "patterns",
+        "title": "2. Схема и порядок частей",
+        "items": [
+          {
+            "label": "Сначала условие",
+            "formula": "If + Present Simple, Present Simple",
+            "example": "If you eat too many calories, you put on weight."
+          },
+          {
+            "label": "Сначала результат",
+            "formula": "Present Simple + if + Present Simple",
+            "example": "You put on weight if you eat too many calories."
+          },
+          {
+            "label": "Отрицание",
+            "formula": "if + don't / doesn't + bare infinitive",
+            "example": "Plants die if they don't get enough water."
+          },
+          {
+            "label": "When вместо if",
+            "formula": "When + Present Simple, Present Simple",
+            "example": "When the temperature drops below zero, roads become icy."
+          }
+        ]
+      },
+      {
+        "type": "comparison",
+        "title": "3. Zero и First — одно слово if, но разная перспектива",
+        "columns": [
+          "Ситуация",
+          "Zero: повторяемое",
+          "First: конкретное будущее"
+        ],
+        "rows": [
+          [
+            "Сон",
+            "If I don't get enough sleep, I feel awful. — Так обычно бывает.",
+            "If I don't get enough sleep tonight, I'll feel awful tomorrow. — Завтра возможный результат."
+          ],
+          [
+            "Транспорт",
+            "If my husband leaves late, he gets caught in traffic. — Обычная проблема.",
+            "If the bus doesn't come soon, I'll get a taxi. — Решение на этот случай."
+          ],
+          [
+            "Еда",
+            "If you eat too many calories, you put on weight. — Закономерность.",
+            "If we eat too much tonight, we'll feel uncomfortable. — Конкретный вечер."
+          ],
+          [
+            "Телефон",
+            "She doesn't answer if she's watching a film. — Обычное поведение.",
+            "If she's watching a film tonight, she won't answer. — Прогноз на сегодня."
+          ]
+        ]
+      },
+      {
+        "type": "comparison",
+        "title": "4. Какие времена допустимы внутри zero conditional?",
+        "columns": [
+          "Позиция",
+          "Частая форма",
+          "Почему"
+        ],
+        "rows": [
+          [
+            "Главная часть",
+            "Present Simple",
+            "Повторяющаяся реакция: My sister doesn't answer."
+          ],
+          [
+            "Условие",
+            "Present Simple",
+            "Типичное обстоятельство: if you eat too much."
+          ],
+          [
+            "Условие, действие в процессе",
+            "Present Continuous",
+            "If she's watching a film — если она в этот момент смотрит фильм; общий смысл при этом может оставаться повторяемым."
+          ],
+          [
+            "Повторяющаяся реакция с can",
+            "Present Simple / can + infinitive",
+            "If you skip meals, you can feel weak — закономерная возможность; не превращайте учебную формулу в абсолютный запрет модальных глаголов."
+          ]
+        ]
+      },
+      {
+        "type": "patterns",
+        "title": "5. Отрицание и согласование",
+        "items": [
+          {
+            "label": "I / you / we / they",
+            "formula": "don't + verb",
+            "example": "They don't get enough water."
+          },
+          {
+            "label": "he / she / it",
+            "formula": "doesn't + verb",
+            "example": "She doesn't answer her phone."
+          },
+          {
+            "label": "be в настоящем",
+            "formula": "am / is / are + adjective",
+            "example": "Some dogs bite if they are scared."
+          },
+          {
+            "label": "present continuous",
+            "formula": "am / is / are + -ing",
+            "example": "She doesn't answer if she's watching a film."
+          }
+        ]
+      },
+      {
+        "type": "algorithm",
+        "title": "6. Как решить 1a по шагам",
+        "steps": [
+          "Прочитайте обе части, не глядя на список глаголов.",
+          "Если говорящий описывает обычное правило, состояние или повторяющуюся привычку, выбирайте тип 0.",
+          "Подберите смысловой глагол из списка, а затем проверьте подлежащее и форму (are / cooks / doesn't answer и так далее).",
+          "Если речь именно о конкретном возможном будущем событии, это тип 1 — не подменяйте им тип 0.",
+          "Проверьте законченное предложение вслух: союз, отрицание и согласование с подлежащим."
+        ]
+      },
+      {
+        "type": "examples",
+        "title": "7. Трудности, которые часто путают",
+        "pairs": [
+          {
+            "context": "Present Continuous в придаточной части не превращает автоматически zero conditional в first.",
+            "sentence": "My sister doesn't answer her phone if she's watching a film."
+          },
+          {
+            "context": "Тип 0 выбирают по смыслу повторяемости, а не по одному слову if.",
+            "sentence": "If you eat too many calories, you put on weight."
+          },
+          {
+            "context": "Don't согласуется с they, doesn't — с he / she / it.",
+            "sentence": "They don't get enough water. / She doesn't answer."
+          },
+          {
+            "context": "Перемещение if-clause не меняет основного смысла; в начале нужна запятая.",
+            "sentence": "If you eat too much, you put on weight. / You put on weight if you eat too much."
+          }
+        ]
+      }
+    ]
+  },
+  "grammar-lesson-21-first-conditional": {
+    "title": "First conditional — настоящее условие, возможное будущее следствие",
+    "intro": "First conditional описывает не фантазию, а реальную возможность в будущем. Условная часть проверяет, произойдёт ли событие; главная часть описывает результат. Важно анализировать не только форму глагола, но и время ситуации, а также цель высказывания.",
+    "sections": [
+      {
+        "type": "timeline",
+        "title": "1. Как устроена логика",
+        "subtitle": "Условие пока неизвестно; следствие зависит от него.",
+        "items": [
+          {
+            "label": "NOW",
+            "title": "Пока не знаем",
+            "text": "Автобус ещё может приехать — событие не подтверждено.",
+            "example": "Maybe the bus will come soon."
+          },
+          {
+            "label": "IF",
+            "title": "Если условие исполнится",
+            "text": "Условная часть с настоящим временем обозначает возможное будущее.",
+            "example": "If the bus doesn't come soon..."
+          },
+          {
+            "label": "RESULT",
+            "title": "Тогда действие",
+            "text": "Результат зависит от выполнения условия.",
+            "example": "...I'll get a taxi."
+          }
+        ]
+      },
+      {
+        "type": "patterns",
+        "title": "2. Основные формы",
+        "items": [
+          {
+            "label": "Типичный шаблон",
+            "formula": "If + Present Simple, will + infinitive",
+            "example": "If Justin cooks dinner tonight, Karen will be delighted."
+          },
+          {
+            "label": "Сначала результат",
+            "formula": "will + infinitive + if + Present Simple",
+            "example": "I'll stay at a friend's house if I miss the last train."
+          },
+          {
+            "label": "Отрицательное условие",
+            "formula": "If + don't / doesn't + infinitive, ...",
+            "example": "If our house doesn't sell, we'll stay."
+          },
+          {
+            "label": "Отрицательный результат",
+            "formula": "... won't + infinitive",
+            "example": "If we don't sell our house, we won't move."
+          },
+          {
+            "label": "Сокращения",
+            "formula": "I'll = I will; won't = will not",
+            "example": "I'll ask a friend if you can't take me."
+          }
+        ]
+      },
+      {
+        "type": "comparison",
+        "title": "3. First conditional и Zero conditional в соседних примерах",
+        "columns": [
+          "Zero — факт или привычка",
+          "First — возможный результат",
+          "Ключевой вопрос"
+        ],
+        "rows": [
+          [
+            "If he leaves late, he gets stuck in traffic.",
+            "If he leaves late tomorrow, he'll miss the meeting.",
+            "Это происходит обычно или относится к завтрашней ситуации?"
+          ],
+          [
+            "If I don't sleep enough, I feel awful.",
+            "If I don't sleep tonight, I'll feel awful tomorrow.",
+            "Постоянная закономерность или прогноз?"
+          ],
+          [
+            "If you eat too much, you put on weight.",
+            "If you eat too much tonight, you'll feel sick.",
+            "Какой временной контекст?"
+          ]
+        ]
+      },
+      {
+        "type": "comparison",
+        "title": "4. В главной части не обязательно будет will",
+        "columns": [
+          "Форма",
+          "Смысл",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "will / won't + verb",
+            "Предположение или решение о будущем",
+            "If it rains, we'll stay at home."
+          ],
+          [
+            "can / may / might + verb",
+            "Возможность, право, неопределённость",
+            "If you're 18 or over, you can vote."
+          ],
+          [
+            "imperative",
+            "Совет, требование, инструкция",
+            "Bring your swimsuit if you want to use the pool."
+          ],
+          [
+            "should + verb",
+            "Рекомендация в ситуации",
+            "If you're worried, you should talk to a doctor."
+          ]
+        ]
+      },
+      {
+        "type": "comparison",
+        "title": "5. После if бывают не только Present Simple",
+        "columns": [
+          "Форма после if",
+          "Когда она нужна",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Present Simple",
+            "Обычный будущий факт/условие",
+            "If you miss the train, I'll wait for you."
+          ],
+          [
+            "Present Continuous",
+            "Действие будет в процессе (или ситуация в процессе сейчас)",
+            "Don't interrupt her if she's studying."
+          ],
+          [
+            "Present Perfect",
+            "Что-то уже произошло или завершилось к нужному моменту",
+            "If you haven't read the book yet, I'll buy you a copy."
+          ],
+          [
+            "Past Simple",
+            "Иная условная конструкция (second conditional), не правило для обычного first",
+            "If I had more time, I'd read more."
+          ]
+        ]
+      },
+      {
+        "type": "algorithm",
+        "title": "6. Алгоритм решения 1b",
+        "steps": [
+          "Определите, относится ли предложение к регулярной привычке или к возможному будущему событию.",
+          "Найдите if-clause и главную часть. Отрицание относится к какому глаголу?",
+          "В придаточной части о реальном будущем чаще используйте Present Simple: doesn't leave / don't take.",
+          "Если ситуация идёт прямо сейчас, допустим Present Continuous: if she is studying.",
+          "Если важно, прочитал ли человек книгу к этому моменту, выбирайте Present Perfect: if you haven't read ... yet.",
+          "В главной части проверьте смысл: will ask — решение, can vote — возможность, Bring — инструкция."
+        ]
+      },
+      {
+        "type": "examples",
+        "title": "7. Ошибки и исключения",
+        "pairs": [
+          {
+            "context": "В обычном if-clause для реального будущего после if не ставят will.",
+            "sentence": "If the bus doesn't come soon, I'll get a taxi. (не *if the bus won't come*)"
+          },
+          {
+            "context": "После will ставится начальная форма: без -s и без to.",
+            "sentence": "If it rains, she'll stay home. (не *will stays*)"
+          },
+          {
+            "context": "First conditional может иметь Present Perfect после if, когда важна завершённость.",
+            "sentence": "If you haven't read Jessie's book yet, I'll buy you a copy."
+          },
+          {
+            "context": "Не всё, где есть if, — first conditional: регулярная реакция часто относится к zero.",
+            "sentence": "If I don't get eight hours' sleep, I always feel awful."
+          }
+        ]
+      }
+    ]
+  },
+  "grammar-lesson-21-future-time-clauses": {
+    "title": "Future time clauses и союзы if / unless / in case",
+    "intro": "Чтобы правильно заполнить упражнение 1c, мало выучить перевод союзов. Надо понять временной порядок (что происходит раньше), уверенность в событии (when или if), продолжительность ожидания (until), отрицательное условие (unless) и предупреждающее действие (in case). В придаточном времени о будущем обычно употребляют настоящее.",
+    "sections": [
+      {
+        "type": "timeline",
+        "title": "1. Последовательность будущих действий",
+        "subtitle": "Союз показывает отношения между событиями, а не требует will в обеих частях.",
+        "items": [
+          {
+            "label": "A → B",
+            "title": "After: сначала A, потом B",
+            "text": "Пилатес завершится раньше душа.",
+            "example": "I'll have a shower after I do my Pilates."
+          },
+          {
+            "label": "A → B",
+            "title": "Before: сначала A, потом B",
+            "text": "Сначала Сара соберёт вещи, затем ляжет спать.",
+            "example": "Sarah will pack her suitcase before she goes to bed."
+          },
+          {
+            "label": "ASAP",
+            "title": "As soon as: сразу после",
+            "text": "Позвонит непосредственно после прибытия.",
+            "example": "He'll call me as soon as he arrives."
+          },
+          {
+            "label": "WAIT",
+            "title": "Until: не раньше момента B",
+            "text": "Пока человек не придёт, ужина не будет.",
+            "example": "We won't have dinner until you get home."
+          }
+        ]
+      },
+      {
+        "type": "comparison",
+        "title": "2. Восемь выражений из упражнения",
+        "columns": [
+          "Союз",
+          "Функция",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "after",
+            "После того как",
+            "I'll shower after I do Pilates."
+          ],
+          [
+            "as soon as",
+            "Как только, сразу после",
+            "He'll call me as soon as he arrives."
+          ],
+          [
+            "before",
+            "Перед тем как",
+            "She'll pack before she goes to bed."
+          ],
+          [
+            "if",
+            "Если (условие может выполниться или нет)",
+            "Don't wait up if I'm late."
+          ],
+          [
+            "in case",
+            "На случай, если (делаем что-то заранее)",
+            "I'll call him in case he forgets."
+          ],
+          [
+            "unless",
+            "Если не; разве что (if ... not)",
+            "We'll be on time unless the traffic is bad."
+          ],
+          [
+            "until",
+            "До тех пор, пока не",
+            "We won't have dinner until you get home."
+          ],
+          [
+            "when",
+            "Когда (ожидаем событие)",
+            "I'll stay with friends when I go to New York."
+          ]
+        ]
+      },
+      {
+        "type": "comparison",
+        "title": "3. If, when и in case — не синонимы",
+        "columns": [
+          "Выражение",
+          "Что предполагает говорящий",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "if",
+            "Неизвестно, произойдёт ли событие.",
+            "If I go to New York, I'll stay with friends. — Если поеду."
+          ],
+          [
+            "when",
+            "Поездка предполагается; говорим, когда именно будет результат.",
+            "When I go to New York, I'll stay with friends. — Когда поеду."
+          ],
+          [
+            "in case",
+            "Подготовка/предосторожность перед возможным событием.",
+            "I'll call him in case he forgets. — Позвоню заранее, чтобы не забыл."
+          ],
+          [
+            "if (вместо in case)",
+            "Действие зависит от наступления условия.",
+            "I'll call him if he forgets. — Позвоню, если он уже забудет."
+          ]
+        ]
+      },
+      {
+        "type": "comparison",
+        "title": "4. Unless и until — разный смысл",
+        "columns": [
+          "Союз",
+          "Нужно понять",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "unless = if not",
+            "Отрицательное условие — «если не».",
+            "We'll arrive in time unless the traffic is bad."
+          ],
+          [
+            "until",
+            "Время ожидания до события.",
+            "We won't have dinner until you get home."
+          ],
+          [
+            "unless + not",
+            "Лишнее отрицание часто меняет смысл.",
+            "Unless the traffic is bad = if the traffic isn't bad. Не *unless the traffic isn't bad*."
+          ],
+          [
+            "not ... until",
+            "Нельзя начинать действие раньше момента.",
+            "I won't leave until he arrives."
+          ]
+        ]
+      },
+      {
+        "type": "patterns",
+        "title": "5. Почему в придаточной части не ставим will?",
+        "items": [
+          {
+            "label": "After / before",
+            "formula": "will + verb + after / before + present simple",
+            "example": "I'll shower after I do Pilates."
+          },
+          {
+            "label": "When / as soon as",
+            "formula": "will + verb + when / as soon as + present simple",
+            "example": "I'll call you as soon as I arrive."
+          },
+          {
+            "label": "Until",
+            "formula": "won't + verb + until + present simple",
+            "example": "We won't eat until you come back."
+          },
+          {
+            "label": "If / unless / in case",
+            "formula": "if / unless / in case + present simple",
+            "example": "I'll take a jacket in case it gets cold."
+          },
+          {
+            "label": "Возможен Present Perfect",
+            "formula": "as soon as / after + present perfect",
+            "example": "I'll call you as soon as I've finished."
+          }
+        ]
+      },
+      {
+        "type": "comparison",
+        "title": "6. Придаточное времени и косвенный вопрос",
+        "columns": [
+          "Смысл",
+          "Форма",
+          "Почему"
+        ],
+        "rows": [
+          [
+            "Время события (придаточное)",
+            "I'll tell you when he arrives.",
+            "После when о будущем обычно Present Simple."
+          ],
+          [
+            "Косвенный вопрос",
+            "I don't know when he will arrive.",
+            "Это вопрос о времени прибытия, а не придаточное времени; will здесь допустим."
+          ],
+          [
+            "Завершённость события",
+            "I'll leave after I've finished.",
+            "Present Perfect подчёркивает, что работа должна быть завершена."
+          ]
+        ]
+      },
+      {
+        "type": "algorithm",
+        "title": "7. Как решить 1c, не угадывая",
+        "steps": [
+          "Сравните исходное и второе предложение: смысл должен совпасть полностью.",
+          "Определите связь: порядок событий, условие, предосторожность или длительность ожидания.",
+          "Выберите союз из восьми: after, as soon as, before, if, in case, unless, until, when.",
+          "Запишите после союза только необходимые слова с правильным порядком, обычно subject + Present Simple.",
+          "Проверьте ограничение: выражение из списка + не больше двух дополнительных слов; например, as soon as + he arrives.",
+          "Прочитайте получившееся предложение целиком, особенно если союз unless или in case — они часто меняют смысл при ошибке."
+        ]
+      },
+      {
+        "type": "examples",
+        "title": "8. Особые случаи и ловушки",
+        "pairs": [
+          {
+            "context": "As soon as вводит придаточное времени; will в нём не требуется.",
+            "sentence": "He'll call me as soon as he arrives. (не *as soon as he will arrive*)"
+          },
+          {
+            "context": "Unless = if ... not, поэтому не добавляйте второе отрицание автоматически.",
+            "sentence": "We'll arrive in time unless the traffic is bad."
+          },
+          {
+            "context": "In case — действие на случай риска; if — действие только при наступлении условия.",
+            "sentence": "I'll call him in case he forgets. / I'll call him if he forgets."
+          },
+          {
+            "context": "Present Perfect в придаточном времени возможен, если важно завершение.",
+            "sentence": "I'll go after I've packed my suitcase."
+          },
+          {
+            "context": "When предполагает поездку, if ставит её под вопрос.",
+            "sentence": "I'll stay with friends when I go to New York. / ... if I go to New York."
+          }
+        ]
+      }
+    ]
+  }
+});
