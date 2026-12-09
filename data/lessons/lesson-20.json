@@ -223,24 +223,8 @@
       "type": "exercise",
       "id": "hw20-ex2e",
       "title": "2e · Describe the weather in your country",
-      "instructions": "Write ONE paragraph about the typical weather in your country in January, April, July and October. Mention all four months, use at least five weather words from the vocabulary, and write at least five complete sentences. Your text will be saved for teacher review, not marked as right or wrong automatically.",
+      "instructions": "Write ONE paragraph about the typical weather in your country in January, April, July and October. Mention all four months and use weather vocabulary from the unit. Your text will be saved for teacher review, not marked automatically.",
       "items": [
-        {
-          "id": "2e-example",
-          "number": "Example",
-          "example": true,
-          "prompt": "Write about all four months. Connect your ideas into a paragraph.",
-          "exampleAnswer": "In my country, January is usually freezing and snowy. In April, the weather becomes milder, although it can be changeable. July is often warm, with bright sunshine and occasional showers. By October, the mornings can be chilly and damp.",
-          "workedExample": {
-            "question": "Describe the weather in your country in January, April, July and October.",
-            "completed": [
-              "",
-              "In my country, January is usually freezing and snowy. In April, the weather becomes milder, although it can be changeable. July is often warm, with bright sunshine and occasional showers. By October, the mornings can be chilly and damp.",
-              ""
-            ],
-            "explanation": "Это образец построения текста, а не сведения о конкретной стране. Напиши собственный связный абзац, описывая реальную погоду."
-          }
-        },
         {
           "id": "2e-writing",
           "number": "Your paragraph",
