@@ -3202,3 +3202,319 @@ window.GRAMMAR_DATA.push({
     }
   ]
 });
+
+window.GRAMMAR_DATA.push({
+  "id": "grammar-lesson-18-future-continuous",
+  "order": 16,
+  "title": "Future continuous: действие в процессе в будущем",
+  "level": "B2.1",
+  "status": "available",
+  "linkedLessonId": "lesson-18",
+  "page": "grammar-topic.html?id=grammar-lesson-18-future-continuous",
+  "passScore": 100,
+  "overview": {
+    "lead": "Future continuous представляет действие как процесс, который будет происходить в определённый момент в будущем. Мы как будто видим «кадр» из будущего.",
+    "keyRule": "will + be + verb-ing. В отрицании — won’t be + -ing. В вопросе Will + подлежащее + be + -ing?",
+    "subjects": [
+      "will be + -ing",
+      "at this time tomorrow",
+      "expected arrangements",
+      "polite questions",
+      "contrast with future perfect"
+    ],
+    "example": "This time tomorrow, I’ll be travelling to Scotland. — Завтра в это время я буду ехать в Шотландию."
+  },
+  "uses": [
+    {
+      "icon": "At",
+      "title": "Процесс в конкретный будущий момент",
+      "text": "Событие будет в процессе в будущем: в 8 часов, завтра утром, в это же время через неделю.",
+      "example": "At 8 tomorrow, I’ll be driving to Manchester."
+    },
+    {
+      "icon": "Plan",
+      "title": "Ожидаемый ход событий или договорённость",
+      "text": "Описывает то, что ожидается по плану или естественному расписанию, без акцента на решение сейчас.",
+      "example": "I’ll be meeting the client on Thursday."
+    },
+    {
+      "icon": "Polite",
+      "title": "Нейтральные и вежливые вопросы о планах",
+      "text": "Will you be…? часто звучит менее настойчиво, чем прямое Will you…?, особенно когда выясняем чужие планы.",
+      "example": "Will you be going to the supermarket later?"
+    },
+    {
+      "icon": "Compare",
+      "title": "Действие всё ещё идёт, а не завершено",
+      "text": "At 2:00 — процесс; by 2:00 — завершённость. Контекст важнее самого маркера.",
+      "example": "At two, we’ll be having lunch. By two, we’ll have had lunch."
+    }
+  ],
+  "forms": [
+    {
+      "id": "affirmative",
+      "icon": "+",
+      "title": "Утверждение",
+      "formula": "subject + will be + verb-ing",
+      "example": "He will be working at six.",
+      "translation": "В шесть он будет работать.",
+      "note": "После will идёт be, затем -ing: will be driving, will be reading."
+    },
+    {
+      "id": "negative",
+      "icon": "-",
+      "title": "Отрицание",
+      "formula": "subject + won’t be + verb-ing",
+      "example": "I won’t be sleeping at eight.",
+      "translation": "В восемь я не буду спать.",
+      "note": "Не пишем won’t being или will not be sleep."
+    },
+    {
+      "id": "question",
+      "icon": "?",
+      "title": "Общий вопрос",
+      "formula": "Will + subject + be + verb-ing ...?",
+      "example": "Will you be using the car tomorrow?",
+      "translation": "Ты завтра будешь пользоваться машиной?",
+      "note": "Вопрос касается плана или ожидаемого процесса."
+    },
+    {
+      "id": "wh",
+      "icon": "Where?",
+      "title": "Специальный вопрос",
+      "formula": "Wh-word + will + subject + be + verb-ing ...?",
+      "example": "Where will you be staying next weekend?",
+      "translation": "Где ты будешь останавливаться в следующие выходные?",
+      "note": "Ставим will перед подлежащим, be и -ing остаются после него."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "At seven, she will be cook.",
+      "correct": "At seven, she will be cooking.",
+      "explanation": "После be обязателен глагол с -ing."
+    },
+    {
+      "wrong": "Will you being working tomorrow?",
+      "correct": "Will you be working tomorrow?",
+      "explanation": "После will ставится be, а -ing добавляется к смысловому глаголу."
+    },
+    {
+      "wrong": "By the time I arrive, they will be finished the road. (построят)",
+      "correct": "By the time I arrive, they will have finished the road.",
+      "explanation": "Завершённый результат к сроку требует future perfect, не future continuous."
+    },
+    {
+      "wrong": "I’ll be knowing the answer by then.",
+      "correct": "I’ll know the answer by then.",
+      "explanation": "Know — статический глагол; обычно не используют в continuous, когда означает «знать»."
+    }
+  ],
+  "quizExercises": [
+    {
+      "title": "1 · Выберите процесс",
+      "instructions": "Выберите грамматически правильную форму или значение future continuous.",
+      "items": [
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "form",
+          "prompt": "Which is the future continuous form of drive?",
+          "options": [
+            "will have driven",
+            "will be driving",
+            "will drive"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "future moment",
+          "prompt": "This time tomorrow, they ___ over the Atlantic.",
+          "options": [
+            "will be flying",
+            "will have flown"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "meaning",
+          "prompt": "What does 'At nine, I’ll be studying' emphasise?",
+          "options": [
+            "An action in progress at nine",
+            "A completed action before nine"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "polite question",
+          "prompt": "Which is a neutral question about someone's plans?",
+          "options": [
+            "Will you be using the computer later?",
+            "Will you have using the computer later?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "2 · Образуйте future continuous",
+      "instructions": "Впишите полную форму глагола в future continuous, включая will.",
+      "items": [
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "verb-ing",
+          "prompt": "At six tomorrow, she ___ (travel) to London.",
+          "answer": "will be travelling",
+          "acceptedAnswers": [
+            "will be travelling",
+            "will be traveling"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "negative",
+          "prompt": "Tomorrow morning, I ___ (not work).",
+          "answer": "won't be working",
+          "acceptedAnswers": [
+            "won't be working",
+            "will not be working"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "question",
+          "prompt": "___ (you / study) at eight this evening?",
+          "answer": "Will you be studying",
+          "acceptedAnswers": [
+            "Will you be studying"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "process",
+          "prompt": "At lunchtime, we ___ (have) a meeting.",
+          "answer": "will be having",
+          "acceptedAnswers": [
+            "will be having"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        }
+      ]
+    },
+    {
+      "title": "3 · Процесс или план?",
+      "instructions": "Впишите полную форму future continuous, которая подходит по ситуации.",
+      "items": [
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "future moment",
+          "prompt": "Please don’t phone at ten. I ___ (sleep).",
+          "answer": "will be sleeping",
+          "acceptedAnswers": [
+            "will be sleeping"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "future moment",
+          "prompt": "This time next week, they ___ (ski) in the Alps.",
+          "answer": "will be skiing",
+          "acceptedAnswers": [
+            "will be skiing"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "expected arrangement",
+          "prompt": "I ___ (see) our manager on Friday as part of my usual schedule.",
+          "answer": "will be seeing",
+          "acceptedAnswers": [
+            "will be seeing"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "polite question",
+          "prompt": "___ (you / go) to the supermarket later? I only want to know your plans.",
+          "answer": "Will you be going",
+          "acceptedAnswers": [
+            "Will you be going"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        }
+      ]
+    },
+    {
+      "title": "4 · Исправьте ошибки",
+      "instructions": "Напишите полное грамматически правильное предложение.",
+      "items": [
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "verb-ing",
+          "prompt": "Tomorrow at noon, I will be drive to Manchester.",
+          "answer": "Tomorrow at noon, I will be driving to Manchester.",
+          "acceptedAnswers": [
+            "Tomorrow at noon, I will be driving to Manchester."
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "be not being",
+          "prompt": "Will you being travelling on Saturday?",
+          "answer": "Will you be travelling on Saturday?",
+          "acceptedAnswers": [
+            "Will you be travelling on Saturday?",
+            "Will you be traveling on Saturday?"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "negative",
+          "prompt": "I won't being watching TV tonight.",
+          "answer": "I won't be watching TV tonight.",
+          "acceptedAnswers": [
+            "I won't be watching TV tonight.",
+            "I will not be watching TV tonight."
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "will be",
+          "prompt": "This time tomorrow, she will being working.",
+          "answer": "This time tomorrow, she will be working.",
+          "acceptedAnswers": [
+            "This time tomorrow, she will be working."
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        }
+      ]
+    }
+  ]
+});
