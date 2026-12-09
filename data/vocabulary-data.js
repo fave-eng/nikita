@@ -2412,3 +2412,321 @@ window.VOCABULARY_DATA.push({
     }
   ]
 });
+
+window.VOCABULARY_DATA.push({
+  "id": "vocab-lesson-19-weather",
+  "title": "The Weather",
+  "label": "Unit 4A · 32 weather words and collocations",
+  "icon": "🌦️",
+  "type": "lesson",
+  "linkedLessonId": "lesson-19",
+  "page": "vocabulary.html?id=vocab-lesson-19-weather",
+  "description": "Words and collocations from 4A Stormy weather, Vocabulary 2a–c.",
+  "groups": [
+    {
+      "id": "temperature",
+      "title": "Temperatures and conditions",
+      "subtitle": "Ways to describe how the weather feels"
+    },
+    {
+      "id": "rain",
+      "title": "Rain and extreme weather",
+      "subtitle": "Precipitation, wind and storms"
+    },
+    {
+      "id": "forecast",
+      "title": "Forecasts and visibility",
+      "subtitle": "Natural weather collocations"
+    }
+  ],
+  "words": [
+    {
+      "id": "hw19-v-1",
+      "uniqueKey": "below zero",
+      "en": "below zero",
+      "ru": "ниже нуля (о температуре)",
+      "transcription": "",
+      "exampleEn": "It will be five degrees below zero tonight.",
+      "group": "temperature"
+    },
+    {
+      "id": "hw19-v-2",
+      "uniqueKey": "mild",
+      "en": "mild",
+      "ru": "мягкий, умеренно тёплый (о погоде)",
+      "transcription": "",
+      "exampleEn": "We’ve had a mild winter this year.",
+      "group": "temperature"
+    },
+    {
+      "id": "hw19-v-3",
+      "uniqueKey": "damp",
+      "en": "damp",
+      "ru": "сырой, влажный",
+      "transcription": "",
+      "exampleEn": "The clothes were still damp after the rain.",
+      "group": "temperature"
+    },
+    {
+      "id": "hw19-v-4",
+      "uniqueKey": "humid",
+      "en": "humid",
+      "ru": "влажный, душный (о воздухе)",
+      "transcription": "",
+      "exampleEn": "It gets very humid in July.",
+      "group": "temperature"
+    },
+    {
+      "id": "hw19-v-5",
+      "uniqueKey": "boiling",
+      "en": "boiling",
+      "ru": "невыносимо жаркий; очень жарко (разг.)",
+      "transcription": "",
+      "exampleEn": "It’s boiling outside today.",
+      "group": "temperature"
+    },
+    {
+      "id": "hw19-v-6",
+      "uniqueKey": "freezing",
+      "en": "freezing",
+      "ru": "очень холодный; морозный",
+      "transcription": "",
+      "exampleEn": "It’s freezing outside. Put a coat on.",
+      "group": "temperature"
+    },
+    {
+      "id": "hw19-v-7",
+      "uniqueKey": "scorching",
+      "en": "scorching",
+      "ru": "палящий, обжигающе жаркий",
+      "transcription": "",
+      "exampleEn": "We walked through the scorching heat.",
+      "group": "temperature"
+    },
+    {
+      "id": "hw19-v-8",
+      "uniqueKey": "chilly",
+      "en": "chilly",
+      "ru": "прохладный, зябкий",
+      "transcription": "",
+      "exampleEn": "It’s quite chilly this morning.",
+      "group": "temperature"
+    },
+    {
+      "id": "hw19-v-9",
+      "uniqueKey": "changeable",
+      "en": "changeable",
+      "ru": "переменчивый (о погоде)",
+      "transcription": "",
+      "exampleEn": "The weather will be changeable this weekend.",
+      "group": "temperature"
+    },
+    {
+      "id": "hw19-v-10",
+      "uniqueKey": "drizzling",
+      "en": "drizzling",
+      "ru": "моросит; моросящий (о дожде)",
+      "transcription": "",
+      "exampleEn": "It’s drizzling, so you don’t need a large umbrella.",
+      "group": "rain"
+    },
+    {
+      "id": "hw19-v-11",
+      "uniqueKey": "pouring",
+      "en": "pouring",
+      "ru": "льёт как из ведра (о дожде)",
+      "transcription": "",
+      "exampleEn": "It’s pouring outside.",
+      "group": "rain"
+    },
+    {
+      "id": "hw19-v-12",
+      "uniqueKey": "showers",
+      "en": "showers",
+      "ru": "кратковременные дожди; ливни",
+      "transcription": "",
+      "exampleEn": "There may be showers in the afternoon.",
+      "group": "rain"
+    },
+    {
+      "id": "hw19-v-13",
+      "uniqueKey": "heavy rain",
+      "en": "heavy rain",
+      "ru": "сильный дождь",
+      "transcription": "",
+      "exampleEn": "The forecast is for heavy rain.",
+      "group": "rain"
+    },
+    {
+      "id": "hw19-v-14",
+      "uniqueKey": "flood",
+      "en": "flood",
+      "ru": "наводнение; затопление",
+      "transcription": "",
+      "exampleEn": "There may be a flood if the river keeps rising.",
+      "group": "rain"
+    },
+    {
+      "id": "hw19-v-15",
+      "uniqueKey": "drought",
+      "en": "drought",
+      "ru": "засуха",
+      "transcription": "",
+      "exampleEn": "Farmers have suffered because of the drought.",
+      "group": "rain"
+    },
+    {
+      "id": "hw19-v-16",
+      "uniqueKey": "monsoon",
+      "en": "monsoon",
+      "ru": "муссон; сезон муссонных дождей",
+      "transcription": "",
+      "exampleEn": "The monsoon usually brings very heavy rain.",
+      "group": "rain"
+    },
+    {
+      "id": "hw19-v-17",
+      "uniqueKey": "hail",
+      "en": "hail",
+      "ru": "град",
+      "transcription": "",
+      "exampleEn": "The hail damaged several cars.",
+      "group": "rain"
+    },
+    {
+      "id": "hw19-v-18",
+      "uniqueKey": "thunder",
+      "en": "thunder",
+      "ru": "гром",
+      "transcription": "",
+      "exampleEn": "The sound of thunder woke me up.",
+      "group": "rain"
+    },
+    {
+      "id": "hw19-v-19",
+      "uniqueKey": "lightning",
+      "en": "lightning",
+      "ru": "молния",
+      "transcription": "",
+      "exampleEn": "Lightning lit up the sky.",
+      "group": "rain"
+    },
+    {
+      "id": "hw19-v-20",
+      "uniqueKey": "blizzard",
+      "en": "blizzard",
+      "ru": "сильная снежная буря, метель",
+      "transcription": "",
+      "exampleEn": "Cars got stuck in the snow during the blizzard.",
+      "group": "rain"
+    },
+    {
+      "id": "hw19-v-21",
+      "uniqueKey": "breeze",
+      "en": "breeze",
+      "ru": "лёгкий ветерок",
+      "transcription": "",
+      "exampleEn": "A gentle breeze came in from the sea.",
+      "group": "rain"
+    },
+    {
+      "id": "hw19-v-22",
+      "uniqueKey": "hurricane",
+      "en": "hurricane",
+      "ru": "ураган",
+      "transcription": "",
+      "exampleEn": "Several trees fell during the hurricane.",
+      "group": "rain"
+    },
+    {
+      "id": "hw19-v-23",
+      "uniqueKey": "strong winds",
+      "en": "strong winds",
+      "ru": "сильные ветры",
+      "transcription": "",
+      "exampleEn": "Strong winds blew down many trees.",
+      "group": "rain"
+    },
+    {
+      "id": "hw19-v-24",
+      "uniqueKey": "heatwave",
+      "en": "heatwave",
+      "ru": "волна жары; период аномальной жары",
+      "transcription": "",
+      "exampleEn": "We’re having a heatwave this week.",
+      "group": "rain"
+    },
+    {
+      "id": "hw19-v-25",
+      "uniqueKey": "fog",
+      "en": "fog",
+      "ru": "туман",
+      "transcription": "",
+      "exampleEn": "Planes can’t take off in thick fog.",
+      "group": "forecast"
+    },
+    {
+      "id": "hw19-v-26",
+      "uniqueKey": "mist",
+      "en": "mist",
+      "ru": "лёгкий туман; дымка",
+      "transcription": "",
+      "exampleEn": "A thin mist covered the hills.",
+      "group": "forecast"
+    },
+    {
+      "id": "hw19-v-27",
+      "uniqueKey": "smog",
+      "en": "smog",
+      "ru": "смог, загрязнённый туман",
+      "transcription": "",
+      "exampleEn": "The city was covered in smog.",
+      "group": "forecast"
+    },
+    {
+      "id": "hw19-v-28",
+      "uniqueKey": "icy roads",
+      "en": "icy roads",
+      "ru": "обледеневшие дороги",
+      "transcription": "",
+      "exampleEn": "Drivers should take care on icy roads.",
+      "group": "forecast"
+    },
+    {
+      "id": "hw19-v-29",
+      "uniqueKey": "clear skies",
+      "en": "clear skies",
+      "ru": "ясное небо",
+      "transcription": "",
+      "exampleEn": "Everyone is hoping for clear skies.",
+      "group": "forecast"
+    },
+    {
+      "id": "hw19-v-30",
+      "uniqueKey": "bright sunshine",
+      "en": "bright sunshine",
+      "ru": "яркий солнечный свет",
+      "transcription": "",
+      "exampleEn": "We’re expecting bright sunshine today.",
+      "group": "forecast"
+    },
+    {
+      "id": "hw19-v-31",
+      "uniqueKey": "sunny periods",
+      "en": "sunny periods",
+      "ru": "периоды солнечной погоды",
+      "transcription": "",
+      "exampleEn": "There were only a few sunny periods.",
+      "group": "forecast"
+    },
+    {
+      "id": "hw19-v-32",
+      "uniqueKey": "settled weather",
+      "en": "settled weather",
+      "ru": "устойчивая, спокойная погода",
+      "transcription": "",
+      "exampleEn": "We hope for more settled weather next week.",
+      "group": "forecast"
+    }
+  ]
+});
