@@ -2890,3 +2890,315 @@ window.GRAMMAR_DATA.push({
     }
   ]
 });
+
+window.GRAMMAR_DATA.push({
+  "id": "grammar-lesson-18-future-perfect",
+  "order": 15,
+  "title": "Future perfect: результат к моменту в будущем",
+  "level": "B2.1",
+  "status": "available",
+  "linkedLessonId": "lesson-18",
+  "page": "grammar-topic.html?id=grammar-lesson-18-future-perfect",
+  "passScore": 100,
+  "overview": {
+    "lead": "Future perfect показывает, что действие будет завершено к определённому моменту в будущем. Мы мысленно переносимся в эту будущую точку и смотрим назад: результат уже готов.",
+    "keyRule": "will + have + V3 (past participle). Внимание: после will всегда have, а не has.",
+    "subjects": [
+      "will have + past participle",
+      "by / by the time / before",
+      "finished result",
+      "contrast with future continuous"
+    ],
+    "example": "By 6 p.m., I’ll have finished the report. — К шести отчёт уже будет готов."
+  },
+  "uses": [
+    {
+      "icon": "Result",
+      "title": "Завершение к будущему сроку",
+      "text": "В фокусе результат к указанной будущей точке, а не продолжительность действия.",
+      "example": "By Friday, she’ll have written the report."
+    },
+    {
+      "icon": "Before",
+      "title": "Раньше другого будущего события",
+      "text": "К моменту, когда случится одно событие, другое уже закончится.",
+      "example": "By the time we arrive, the film will have started."
+    },
+    {
+      "icon": "Count",
+      "title": "Количество к будущему моменту",
+      "text": "Можно указать, сколько дел, часов или раз будет накоплено к сроку.",
+      "example": "By tonight, I’ll have attended five meetings."
+    },
+    {
+      "icon": "Predict",
+      "title": "Предполагаемый результат",
+      "text": "Форма может выражать ожидание: hopefully, probably, I think.",
+      "example": "Hopefully, the rain will have stopped by lunchtime."
+    }
+  ],
+  "forms": [
+    {
+      "id": "affirmative",
+      "icon": "+",
+      "title": "Утверждение",
+      "formula": "subject + will have + past participle (V3)",
+      "example": "They will have built the road by next summer.",
+      "translation": "К следующему лету они уже построят дорогу.",
+      "note": "У правильных глаголов V3 часто совпадает с -ed; у неправильных его нужно знать отдельно (built, gone, read)."
+    },
+    {
+      "id": "negative",
+      "icon": "-",
+      "title": "Отрицание",
+      "formula": "subject + won’t have + V3",
+      "example": "I won’t have finished the report by Friday.",
+      "translation": "К пятнице я ещё не закончу отчёт.",
+      "note": "Отрицание относится к завершённости к сроку: не означает, что работа вообще не начнётся."
+    },
+    {
+      "id": "question",
+      "icon": "?",
+      "title": "Общий вопрос",
+      "formula": "Will + subject + have + V3 ...?",
+      "example": "Will you have paid your mortgage by then?",
+      "translation": "К тому времени ты уже выплатишь ипотеку?",
+      "note": "Have не меняется по лицам: Will she have finished?"
+    },
+    {
+      "id": "wh",
+      "icon": "When?",
+      "title": "Специальный вопрос",
+      "formula": "Wh-word + will + subject + have + V3 ...?",
+      "example": "How many books will you have read by December?",
+      "translation": "Сколько книг ты прочтёшь к декабрю?",
+      "note": "В вопросе сохраняется порядок will + подлежащее + have + V3."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "She will has finished by Monday.",
+      "correct": "She will have finished by Monday.",
+      "explanation": "После will не бывает has; нужен базовый have."
+    },
+    {
+      "wrong": "By 5, I will have finish.",
+      "correct": "By 5, I will have finished.",
+      "explanation": "Требуется третья форма: have + V3."
+    },
+    {
+      "wrong": "By the time he will arrive, we’ll have left.",
+      "correct": "By the time he arrives, we’ll have left.",
+      "explanation": "В придаточном времени после by the time для будущего обычно Present Simple."
+    },
+    {
+      "wrong": "At 6, I will have worked. (процесс в 6:00)",
+      "correct": "At 6, I will be working.",
+      "explanation": "Если в фокусе процесс, который будет идти в 6:00, нужен future continuous."
+    }
+  ],
+  "quizExercises": [
+    {
+      "title": "1 · Узнай результат к сроку",
+      "instructions": "Выберите форму или предложение, обозначающее завершение к указанному будущему моменту.",
+      "items": [
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "form",
+          "prompt": "Which is the future perfect form of finish?",
+          "options": [
+            "will be finishing",
+            "will have finished",
+            "have finished"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "result",
+          "prompt": "By this evening, we ___ all the tickets.",
+          "options": [
+            "will have sold",
+            "will be selling"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "meaning",
+          "prompt": "Which sentence means the work will already be complete at 10?",
+          "options": [
+            "At 10, I’ll be writing the report.",
+            "By 10, I’ll have written the report."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "before another event",
+          "prompt": "By the time she arrives, he ___ for the airport.",
+          "options": [
+            "will have left",
+            "will be leaving"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "2 · Образуйте future perfect",
+      "instructions": "Впишите полную форму глагола в future perfect, включая will.",
+      "items": [
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "regular participle",
+          "prompt": "By tomorrow, we ___ (finish) the project.",
+          "answer": "will have finished",
+          "acceptedAnswers": [
+            "will have finished"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "irregular participle",
+          "prompt": "By Friday, she ___ (write) five emails.",
+          "answer": "will have written",
+          "acceptedAnswers": [
+            "will have written"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "negative",
+          "prompt": "I ___ (not read) the whole book by tonight.",
+          "answer": "won't have read",
+          "acceptedAnswers": [
+            "won't have read",
+            "will not have read"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "question",
+          "prompt": "___ (you / send) the documents by six?",
+          "answer": "Will you have sent",
+          "acceptedAnswers": [
+            "Will you have sent"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        }
+      ]
+    },
+    {
+      "title": "3 · Употребите форму по ситуации",
+      "instructions": "Заполните пропуск полной формой future perfect; ориентируйтесь на будущий срок.",
+      "items": [
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "future-before-future",
+          "prompt": "The concert starts at 8. You arrive at 9. The concert ___ (start) by the time you arrive.",
+          "answer": "will have started",
+          "acceptedAnswers": [
+            "will have started"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "result",
+          "prompt": "It’s 2026. The bridge is expected to be ready next year. By 2028, they ___ (build) the bridge.",
+          "answer": "will have built",
+          "acceptedAnswers": [
+            "will have built"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "completion",
+          "prompt": "Her train departs at 10. You reach the station at 10:30. By 10:30, she ___ (leave).",
+          "answer": "will have left",
+          "acceptedAnswers": [
+            "will have left"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "quantity",
+          "prompt": "After three more lessons, by the end of the month we ___ (have) eight lessons in total.",
+          "answer": "will have had",
+          "acceptedAnswers": [
+            "will have had"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        }
+      ]
+    },
+    {
+      "title": "4 · Исправьте ошибки",
+      "instructions": "Напишите полное исправленное предложение, сохранив смысл будущего результата.",
+      "items": [
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "have not has",
+          "prompt": "She will has finished the exam by noon.",
+          "answer": "She will have finished the exam by noon.",
+          "acceptedAnswers": [
+            "She will have finished the exam by noon."
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "third form",
+          "prompt": "They will have build the road by next summer.",
+          "answer": "They will have built the road by next summer.",
+          "acceptedAnswers": [
+            "They will have built the road by next summer."
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "time clause",
+          "prompt": "By the time you will arrive, we will have eaten.",
+          "answer": "By the time you arrive, we will have eaten.",
+          "acceptedAnswers": [
+            "By the time you arrive, we will have eaten."
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "third form",
+          "prompt": "Will she have wrote her essay by Friday?",
+          "answer": "Will she have written her essay by Friday?",
+          "acceptedAnswers": [
+            "Will she have written her essay by Friday?"
+          ],
+          "placeholder": "Write the missing form or the complete sentence as instructed"
+        }
+      ]
+    }
+  ]
+});
