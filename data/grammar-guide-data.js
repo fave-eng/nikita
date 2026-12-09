@@ -2155,3 +2155,370 @@ window.GRAMMAR_GUIDES["grammar-lesson-15-adverb-position"] = {
     }
   ]
 };
+
+Object.assign(window.GRAMMAR_GUIDES, {
+  "grammar-lesson-18-future-perfect": {
+    "title": "Future Perfect — завершённость к будущему моменту",
+    "intro": "Это время не просто сообщает о будущем действии. Оно переносит точку наблюдения в будущее: к выбранному времени событие уже будет завершено. Русское «к тому времени уже…» помогает понять смысл, но не заменяет анализ предложения.",
+    "sections": [
+      {
+        "type": "timeline",
+        "title": "1. Где находится точка отсчёта?",
+        "subtitle": "Future perfect смотрит из будущего момента назад на готовый результат.",
+        "items": [
+          {
+            "label": "NOW",
+            "title": "Сейчас",
+            "text": "Результат ещё не обязательно достигнут. Мы говорим о будущем предположении.",
+            "example": "I’m still writing the report."
+          },
+          {
+            "label": "BEFORE 6",
+            "title": "Работа завершится",
+            "text": "Действие должно закончиться до контрольной точки или не позже неё.",
+            "example": "I’ll have finished the report by six."
+          },
+          {
+            "label": "AT 6",
+            "title": "Будущая точка",
+            "text": "В шесть мы оцениваем итог: отчёт уже готов.",
+            "example": "At six, the report will be ready."
+          }
+        ]
+      },
+      {
+        "type": "patterns",
+        "title": "2. Формула, отрицание и вопросы",
+        "items": [
+          {
+            "label": "Утверждение",
+            "formula": "subject + will have + past participle (V3)",
+            "example": "By May, she will have saved enough money."
+          },
+          {
+            "label": "Отрицание",
+            "formula": "subject + will not / won’t have + V3",
+            "example": "I won’t have finished the report by Friday."
+          },
+          {
+            "label": "Вопрос",
+            "formula": "Will + subject + have + V3 ...?",
+            "example": "Will they have completed the road by December?"
+          },
+          {
+            "label": "Специальный вопрос",
+            "formula": "Wh-word + will + subject + have + V3 ...?",
+            "example": "How many meetings will we have had by tonight?"
+          }
+        ]
+      },
+      {
+        "type": "comparison",
+        "title": "3. Future Perfect или Future Continuous?",
+        "columns": [
+          "Что важно?",
+          "Future Perfect — результат",
+          "Future Continuous — процесс"
+        ],
+        "rows": [
+          [
+            "Шесть часов",
+            "By six, I’ll have finished the report. — К шести закончу.",
+            "At six, I’ll be finishing the report. — В шесть буду заканчивать (процесс ещё идёт)."
+          ],
+          [
+            "Обед",
+            "By two, we’ll have had lunch. — К двум уже пообедаем.",
+            "At two, we’ll be having lunch. — В два будем обедать."
+          ],
+          [
+            "Книга",
+            "By Friday, I’ll have read the book. — К пятнице прочитаю.",
+            "On Friday evening, I’ll be reading the book. — В пятницу вечером буду читать."
+          ],
+          [
+            "Поездка",
+            "By noon, they’ll have arrived. — К полудню уже приедут.",
+            "At noon, they’ll be travelling. — В полдень будут в пути."
+          ]
+        ]
+      },
+      {
+        "type": "comparison",
+        "title": "4. Слова времени: они помогают, но не решают за вас",
+        "columns": [
+          "Маркер",
+          "Значение",
+          "Пример и важная оговорка"
+        ],
+        "rows": [
+          [
+            "by Friday / by the end of May",
+            "не позднее указанного срока",
+            "I’ll have finished by Friday. Также возможен future simple: I’ll finish by Friday — иной ракурс."
+          ],
+          [
+            "by the time + Present Simple",
+            "к моменту, когда произойдёт событие",
+            "By the time he arrives, we’ll have left. После by the time не нужно will arrives."
+          ],
+          [
+            "before + время / событие",
+            "до момента",
+            "She will have left before midnight."
+          ],
+          [
+            "at 8 / this time tomorrow",
+            "конкретный момент",
+            "At 8, I’ll be driving. Не все предложения с at требуют continuous: выбор зависит от смысла."
+          ]
+        ]
+      },
+      {
+        "type": "patterns",
+        "title": "5. Третья форма: правильные и неправильные глаголы",
+        "items": [
+          {
+            "label": "Regular verbs",
+            "formula": "finish → finished; move → moved",
+            "example": "We’ll have moved by the end of this month."
+          },
+          {
+            "label": "Irregular verbs",
+            "formula": "do → done; build → built; go → gone",
+            "example": "They’ll have built the road by next summer."
+          },
+          {
+            "label": "read",
+            "formula": "read → read → read (написание одинаковое)",
+            "example": "By Friday, I will have read the book."
+          },
+          {
+            "label": "Subject-verb agreement",
+            "formula": "I / she / they + will have",
+            "example": "She will have done it. НЕ she will has done it."
+          }
+        ]
+      },
+      {
+        "type": "algorithm",
+        "title": "6. Как выбрать форму в упражнении",
+        "steps": [
+          "Найдите контрольную точку в будущем: by Friday, by the time I get home, by next month.",
+          "Спросите: действие к этой точке уже закончится или будет идти именно в этот момент?",
+          "Если важен готовый итог, выберите will have + V3.",
+          "Если важен процесс в моменте, выберите will be + -ing.",
+          "При by the time используйте Present Simple в придаточном будущего времени: by the time I get home."
+        ]
+      },
+      {
+        "type": "examples",
+        "title": "7. Ошибки, которые меняют смысл",
+        "pairs": [
+          {
+            "context": "Have после will не спрягается: для she тоже have.",
+            "sentence": "She will have finished. (не *she will has finished*)"
+          },
+          {
+            "context": "Future perfect требует третью форму глагола.",
+            "sentence": "They’ll have built it. (не *they’ll have build it*)"
+          },
+          {
+            "context": "Готовый результат к дедлайну: by two; процесс в два: at two. Но контекст первичен.",
+            "sentence": "By two, we’ll have had lunch. / At two, we’ll be having lunch."
+          },
+          {
+            "context": "Вопрос о количестве повторений до будущей точки — future perfect.",
+            "sentence": "How many times will you have checked your phone by tonight?"
+          },
+          {
+            "context": "Future perfect и простое will могут оба допускать срок by Friday; future perfect сильнее подчёркивает взгляд из будущей точки на завершённость.",
+            "sentence": "I’ll finish by Friday. / By Friday, I’ll have finished."
+          }
+        ]
+      }
+    ]
+  },
+  "grammar-lesson-18-future-continuous": {
+    "title": "Future Continuous — процесс и планы в будущем",
+    "intro": "Future continuous создаёт «кадр будущего»: в выбранный момент действие будет происходить. Оно также может нейтрально сообщать об ожидаемом плане или вежливо выяснять чужие планы; не всякое употребление буквально означает непрерывный процесс.",
+    "sections": [
+      {
+        "type": "timeline",
+        "title": "1. Представьте один кадр в будущем",
+        "subtitle": "Будущая точка находится внутри действия, а не после его завершения.",
+        "items": [
+          {
+            "label": "NOW",
+            "title": "Сейчас",
+            "text": "Мы говорим о действии, которое ещё впереди.",
+            "example": "I’m at home now."
+          },
+          {
+            "label": "TOMORROW 10",
+            "title": "Во время действия",
+            "text": "В десять утра завтра процесс будет идти.",
+            "example": "At ten tomorrow, I’ll be travelling."
+          },
+          {
+            "label": "LATER",
+            "title": "Действие завершится",
+            "text": "Future continuous не сообщает, когда именно будет достигнут результат.",
+            "example": "I’ll arrive later in the afternoon."
+          }
+        ]
+      },
+      {
+        "type": "patterns",
+        "title": "2. Структура: will be + -ing",
+        "items": [
+          {
+            "label": "Утверждение",
+            "formula": "subject + will be + verb-ing",
+            "example": "I’ll be working at eight."
+          },
+          {
+            "label": "Отрицание",
+            "formula": "subject + won’t be + verb-ing",
+            "example": "I won’t be sleeping at nine."
+          },
+          {
+            "label": "Вопрос",
+            "formula": "Will + subject + be + verb-ing ...?",
+            "example": "Will you be travelling tomorrow?"
+          },
+          {
+            "label": "Специальный вопрос",
+            "formula": "Wh-word + will + subject + be + verb-ing ...?",
+            "example": "Where will you be staying next weekend?"
+          }
+        ]
+      },
+      {
+        "type": "comparison",
+        "title": "3. Как отличается смысл — future continuous и future perfect",
+        "columns": [
+          "Контекст",
+          "Future Continuous",
+          "Future Perfect"
+        ],
+        "rows": [
+          [
+            "Обед",
+            "At one, we’ll be having lunch. — В час будем в процессе.",
+            "By one, we’ll have had lunch. — К часу пообедаем."
+          ],
+          [
+            "Дети",
+            "At nine, the children will be sleeping. — В девять будут спать.",
+            "By nine, the children will have gone to bed. — К девяти уже лягут спать."
+          ],
+          [
+            "Поезд",
+            "This time tomorrow, we’ll be travelling to Scotland. — В пути.",
+            "By this time tomorrow, we’ll have arrived in Scotland. — Уже приехали."
+          ],
+          [
+            "Работа",
+            "At five, I’ll be finishing the report. — Тогда буду заканчивать.",
+            "By five, I’ll have finished the report. — К тому моменту закончу."
+          ]
+        ]
+      },
+      {
+        "type": "comparison",
+        "title": "4. Чем future continuous отличается от других способов говорить о будущем",
+        "columns": [
+          "Форма",
+          "Что обычно выделяет",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Will + infinitive",
+            "Решение, прогноз, обещание; может обозначать будущее событие без специального акцента на процессе",
+            "I’ll call you tomorrow."
+          ],
+          [
+            "Be going to + infinitive",
+            "Намерение или прогноз на основании имеющихся признаков",
+            "I’m going to call him later."
+          ],
+          [
+            "Present Continuous",
+            "Личную договорённость или уже запланированное действие",
+            "I’m meeting Anna tomorrow."
+          ],
+          [
+            "Future Continuous",
+            "Ожидаемый ход событий или процесс в будущий момент; может смягчать вопрос",
+            "I’ll be meeting Anna tomorrow. / Will you be using the car later?"
+          ]
+        ]
+      },
+      {
+        "type": "patterns",
+        "title": "5. Вежливо спросить о планах",
+        "items": [
+          {
+            "label": "Нейтральный интерес",
+            "formula": "Will + you + be + -ing ...?",
+            "example": "Will you be going to the supermarket later?"
+          },
+          {
+            "label": "Спросить об ожидаемом использовании",
+            "formula": "Will + you + be using ...?",
+            "example": "Will you be using the car this evening?"
+          },
+          {
+            "label": "Сравните с просьбой",
+            "formula": "Will you help me? = просьба (часто)",
+            "example": "Will you be helping me? = вопрос о предполагаемом участии; значение зависит от контекста."
+          },
+          {
+            "label": "Сравните с планом",
+            "formula": "Are you meeting the manager? = договорённость",
+            "example": "Will you be meeting the manager? = нейтральное выяснение, ожидается ли встреча."
+          }
+        ]
+      },
+      {
+        "type": "algorithm",
+        "title": "6. Алгоритм выбора",
+        "steps": [
+          "Найдите будущий ориентир: at 7, this time tomorrow, tomorrow morning, next weekend.",
+          "Спросите, хотите ли вы показать действие в процессе в конкретную точку.",
+          "Если да, образуйте will be + -ing; для отрицания won’t be + -ing.",
+          "Если речь о планах другого человека, Will you be…? может звучать мягче, чем прямой Will you…?",
+          "Если требуется итог к сроку, а не происходящий процесс, используйте future perfect: will have + V3."
+        ]
+      },
+      {
+        "type": "examples",
+        "title": "7. Типичные ошибки и тонкие различия",
+        "pairs": [
+          {
+            "context": "После will обязателен be, а -ing относится к смысловому глаголу.",
+            "sentence": "She’ll be flying. (не *she’ll flying* и не *she’ll be fly*)"
+          },
+          {
+            "context": "Не заменяйте will be на will being.",
+            "sentence": "Will you be travelling tomorrow? (не *will you being travelling*)"
+          },
+          {
+            "context": "Не приписывайте continuous статическим глаголам без особого контекста.",
+            "sentence": "I’ll know by then. (обычно не *I’ll be knowing*)"
+          },
+          {
+            "context": "Future continuous не обязательно означает, что действие продлится целый день; оно пересекает заданный момент.",
+            "sentence": "At noon, I’ll be reading. (не значит, что я читаю с утра до вечера)"
+          },
+          {
+            "context": "This time tomorrow обычно помогает найти процесс. By this time tomorrow ориентирует на результат, если он важен.",
+            "sentence": "This time tomorrow, I’ll be travelling. / By this time tomorrow, I’ll have arrived."
+          }
+        ]
+      }
+    ]
+  }
+});
