@@ -3434,3 +3434,104 @@ body[data-view="lesson"] #lesson-root {
   .homework-material-chip { max-width: 100%; }
   .exercise-worked-example { padding: 13px; }
 }
+
+
+/* Homework 20: weather paragraph word banks and vowels */
+[data-task="hw20-ex2d"] .exercise-items { gap: 17px; }
+[data-task="hw20-ex2d"] .exercise-item:not(.exercise-example) {
+  border: 1px solid #dbe3ef;
+  border-radius: 15px;
+  background: #ffffff;
+  padding: 19px 17px;
+}
+[data-task="hw20-ex2d"] .exercise-item:not(.exercise-example) .exercise-item-header {
+  margin-bottom: 9px;
+}
+[data-task="hw20-ex2d"] .exercise-item:not(.exercise-example) .exercise-prompt {
+  font-size: 1.03rem;
+  color: #312e81;
+  font-weight: 900;
+  padding-top: 0;
+}
+.exercise-item-word-bank {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin: 0 0 12px 43px;
+  padding: 12px;
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+  background: #f8fbff;
+}
+.exercise-item-word-bank span {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border: 1px solid #dbe3ef;
+  border-radius: 9px;
+  color: #334155;
+  background: #fff;
+  font-size: .87rem;
+  font-weight: 720;
+}
+[data-task="hw20-ex2d"] .exercise-item-word-bank { margin-left: 0; }
+[data-task="hw20-ex2d"] .exercise-control { padding-left: 0; }
+[data-task="hw20-ex2d"] .sentence-gaps {
+  display: block;
+  line-height: 2.45;
+  color: #263548;
+  font-size: .96rem;
+}
+[data-task="hw20-ex2d"] .sentence-gaps > span:not(.gap-index-marker) {
+  display: inline;
+  white-space: normal;
+}
+[data-task="hw20-ex2d"] .gap-input {
+  display: inline-block;
+  width: 125px;
+  min-height: 39px;
+  margin: 3px 4px;
+  vertical-align: baseline;
+  background: #f8fafc;
+  font-size: .91rem;
+  text-align: left;
+  padding: 4px 9px;
+}
+.gap-index-marker {
+  display: inline;
+  color: #4f46e5;
+  font-size: .72rem;
+  font-weight: 900;
+  margin-left: 2px;
+  vertical-align: super;
+}
+[data-task="hw20-ex2e"] textarea { width: 100%; min-height: 155px; line-height: 1.7; resize: vertical; }
+[data-task="hw20-ex3a"] .exercise-prompt { color: #334155; }
+[data-task="hw20-ex3a"] .exercise-control { padding-left: 43px; }
+[data-task="hw20-ex3a"] .inline-choice-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 0;
+  white-space: normal;
+  align-items: center;
+}
+[data-task="hw20-ex3a"] .inline-choice-slash { display: none; }
+[data-task="hw20-ex3a"] .inline-choice-group label {
+  border: 1px solid #dbe3ef;
+  border-radius: 9px;
+  padding: 7px 10px;
+  background: #fff;
+  min-height: 41px;
+}
+[data-task="hw20-ex3a"] .inline-choice-group label:has(input:checked) {
+  background: #eef2ff;
+  border-color: #a5b4fc;
+}
+[data-task="hw20-ex3b"] .audio-player { width: min(100%, 560px); }
+@media (max-width: 680px) {
+  [data-task="hw20-ex2d"] .exercise-item:not(.exercise-example) { padding: 14px 12px; }
+  [data-task="hw20-ex2d"] .gap-input { width: 106px; max-width: 48%; }
+  [data-task="hw20-ex3a"] .exercise-control { padding-left: 0; }
+  .exercise-item-word-bank { margin-left: 0; }
+}
