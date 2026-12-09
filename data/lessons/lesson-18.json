@@ -36,15 +36,24 @@
     {
       "type": "exercise",
       "id": "hw18-ex1a",
-      "title": "1a · Circle the correct form.",
-      "instructions": "Circle the correct form.",
+      "title": "1a · Choose the correct future form",
+      "instructions": "Select the correct form directly in each sentence. Choose one of the two options; the example shows how the completed sentence should read.",
       "items": [
         {
           "id": "1a-1",
           "number": 1,
           "example": true,
           "prompt": "Hopefully, we will be saving / will have saved enough money to go on holiday by the summer.",
-          "exampleAnswer": "will have saved"
+          "exampleAnswer": "will have saved",
+          "workedExample": {
+            "question": "Hopefully, we will be saving / will have saved enough money to go on holiday by the summer.",
+            "completed": [
+              "Hopefully, we ",
+              "will have saved",
+              " enough money to go on holiday by the summer."
+            ],
+            "explanation": "Выбираем will have saved, потому что by the summer означает завершённый результат к будущему сроку. В остальных предложениях выбери один из двух вариантов прямо в тексте."
+          }
         },
         {
           "id": "1a-2",
@@ -184,15 +193,24 @@
     {
       "type": "exercise",
       "id": "hw18-ex1b",
-      "title": "1b · Complete the sentences with the future perfect or future continuous form of the verb in brackets.",
-      "instructions": "Complete the sentences with the future perfect or future continuous form of the verb in brackets.",
+      "title": "1b · Complete the future verb forms",
+      "instructions": "Type only the missing verb phrase into each gap, including will (e.g. will have moved). Use the verb in brackets and choose future perfect or future continuous. Do not retype the whole sentence.",
       "items": [
         {
           "id": "1b-1",
           "number": 1,
           "example": true,
-          "prompt": "By the end of this month, we’ll have moved (move) house, so you can come and stay.",
-          "exampleAnswer": "we’ll have moved"
+          "prompt": "By the end of this month, we ______ (move) house, so you can come and stay.",
+          "exampleAnswer": "will have moved",
+          "workedExample": {
+            "question": "By the end of this month, we ______ (move) house, so you can come and stay.",
+            "completed": [
+              "By the end of this month, we ",
+              "will have moved",
+              " house, so you can come and stay."
+            ],
+            "explanation": "В пропуск вписываем только will have moved: will + have + moved (третья форма глагола). Слово we уже стоит перед пропуском, повторять его не нужно."
+          }
         },
         {
           "id": "1b-2",
@@ -334,15 +352,24 @@
     {
       "type": "exercise",
       "id": "hw18-ex1c",
-      "title": "1c · Write future perfect or future continuous questions.",
-      "instructions": "Write future perfect or future continuous questions.",
+      "title": "1c · Build complete future questions",
+      "instructions": "Write the ENTIRE question using the words given, in the correct order. Add will and the correct verb form (be + -ing or have + V3), and end with a question mark.",
       "items": [
         {
           "id": "1c-1",
           "number": 1,
           "example": true,
           "prompt": "when / you / have / your next holiday",
-          "exampleAnswer": "When will you be having your next holiday?"
+          "exampleAnswer": "When will you be having your next holiday?",
+          "workedExample": {
+            "question": "when / you / have / your next holiday",
+            "completed": [
+              "",
+              "When will you be having your next holiday?",
+              ""
+            ],
+            "explanation": "Нужно написать весь вопрос, а не одно слово. Сначала вопросительное слово when, затем will + you + be having. Не забудь знак вопроса."
+          }
         },
         {
           "id": "1c-2",
