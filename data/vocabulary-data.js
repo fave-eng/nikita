@@ -2288,3 +2288,127 @@ window.VOCABULARY_DATA.push({
     }
   ]
 });
+
+window.VOCABULARY_DATA.push({
+  "id": "vocab-lesson-18-future-plans",
+  "title": "Plans, journeys & everyday life",
+  "label": "Unit 4A · 11 useful expressions",
+  "icon": "📘",
+  "type": "lesson",
+  "linkedLessonId": "lesson-18",
+  "page": "vocabulary.html?id=vocab-lesson-18-future-plans",
+  "description": "Vocabulary and useful collocations from Stormy weather, Grammar 1a–c.",
+  "groups": [
+    {
+      "id": "plans",
+      "title": "Plans and travel",
+      "subtitle": "Journeys, arrangements and everyday actions"
+    },
+    {
+      "id": "life",
+      "title": "Money and everyday life",
+      "subtitle": "Useful practical vocabulary"
+    }
+  ],
+  "words": [
+    {
+      "id": "hw18-v-1",
+      "uniqueKey": "save money",
+      "en": "save money",
+      "ru": "копить деньги; экономить деньги",
+      "transcription": "",
+      "exampleEn": "We’re saving money to go on holiday.",
+      "group": "plans"
+    },
+    {
+      "id": "hw18-v-2",
+      "uniqueKey": "go on holiday",
+      "en": "go on holiday",
+      "ru": "поехать в отпуск",
+      "transcription": "",
+      "exampleEn": "We hope to go on holiday in the summer.",
+      "group": "plans"
+    },
+    {
+      "id": "hw18-v-3",
+      "uniqueKey": "an eight-hour journey",
+      "en": "an eight-hour journey",
+      "ru": "восьмичасовая поездка",
+      "transcription": "",
+      "exampleEn": "It’s an eight-hour journey by train.",
+      "group": "plans"
+    },
+    {
+      "id": "hw18-v-4",
+      "uniqueKey": "finish a report",
+      "en": "finish a report",
+      "ru": "закончить отчёт",
+      "transcription": "",
+      "exampleEn": "I have to finish the report by Friday.",
+      "group": "plans"
+    },
+    {
+      "id": "hw18-v-5",
+      "uniqueKey": "move house",
+      "en": "move house",
+      "ru": "переезжать в другое жильё",
+      "transcription": "",
+      "exampleEn": "We’re moving house at the end of the month.",
+      "group": "plans"
+    },
+    {
+      "id": "hw18-v-6",
+      "uniqueKey": "lend someone something",
+      "en": "lend someone something",
+      "ru": "одолжить кому-либо что-либо",
+      "transcription": "",
+      "exampleEn": "I lent my friend a book last week.",
+      "group": "plans"
+    },
+    {
+      "id": "hw18-v-7",
+      "uniqueKey": "mortgage",
+      "en": "mortgage",
+      "ru": "ипотека; ипотечный кредит",
+      "transcription": "",
+      "exampleEn": "When will you finish paying your mortgage?",
+      "group": "life"
+    },
+    {
+      "id": "hw18-v-8",
+      "uniqueKey": "get to work",
+      "en": "get to work",
+      "ru": "добираться до работы",
+      "transcription": "",
+      "exampleEn": "A new road will help us get to work faster.",
+      "group": "plans"
+    },
+    {
+      "id": "hw18-v-9",
+      "uniqueKey": "organise a surprise party",
+      "en": "organise a surprise party",
+      "ru": "организовать вечеринку-сюрприз",
+      "transcription": "",
+      "exampleEn": "I’ve organised a surprise party for Alex.",
+      "group": "plans"
+    },
+    {
+      "id": "hw18-v-10",
+      "uniqueKey": "leave for",
+      "en": "leave for",
+      "ru": "уезжать в (какое-либо место)",
+      "transcription": "",
+      "exampleEn": "Jack is leaving for Mexico on Saturday.",
+      "group": "plans"
+    },
+    {
+      "id": "hw18-v-11",
+      "uniqueKey": "take something to do",
+      "en": "take something to do",
+      "ru": "взять с собой что-нибудь, чем можно заняться",
+      "transcription": "",
+      "exampleEn": "Take something to do on the train.",
+      "group": "plans"
+    }
+  ]
+});
