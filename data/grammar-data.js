@@ -3518,3 +3518,952 @@ window.GRAMMAR_DATA.push({
     }
   ]
 });
+
+window.GRAMMAR_DATA.push({
+  "id": "grammar-lesson-21-zero-conditional",
+  "order": 17,
+  "title": "Zero conditional: факты и закономерности",
+  "level": "B2.1",
+  "status": "available",
+  "linkedLessonId": "lesson-21",
+  "page": "grammar-topic.html?id=grammar-lesson-21-zero-conditional",
+  "passScore": 100,
+  "overview": {
+    "lead": "Zero conditional говорит о повторяющейся закономерности: при выполнении условия обычно происходит результат. Здесь нет обещания о конкретном будущем.",
+    "keyRule": "If / When + Present Simple, Present Simple. Можно переставлять части; при if в начале перед главной частью нужна запятая.",
+    "subjects": [
+      "general facts and habits",
+      "if / when",
+      "present simple in both clauses",
+      "exceptions: present continuous inside if"
+    ],
+    "example": "Plants die if they don't get enough water. — Растения гибнут, если им не хватает воды."
+  },
+  "uses": [
+    {
+      "icon": "Fact",
+      "title": "Общие закономерности",
+      "text": "Причинно-следственная связь, которая считается общей истиной; действие не привязано к одному событию.",
+      "example": "If plants don't get enough water, they die."
+    },
+    {
+      "icon": "Habit",
+      "title": "Повторяющиеся реакции",
+      "text": "Ситуация возникает неоднократно: когда условие выполняется, человек обычно реагирует определённо.",
+      "example": "My sister doesn't answer her phone if she's watching a film."
+    },
+    {
+      "icon": "Rule",
+      "title": "Правила и процессы",
+      "text": "Описываем типичный результат, а не единичное обещание.",
+      "example": "If you eat too many calories, you put on weight."
+    },
+    {
+      "icon": "When",
+      "title": "If или when",
+      "text": "When подчёркивает момент, в который регулярно происходит событие; if выражает условие, которое может возникнуть.",
+      "example": "When it's cold, the lake freezes. / If it gets cold, the lake freezes."
+    }
+  ],
+  "forms": [
+    {
+      "id": "affirmative",
+      "icon": "+",
+      "title": "Общий факт",
+      "formula": "If + present simple, present simple",
+      "example": "If you heat ice, it melts.",
+      "translation": "Если нагреть лёд, он тает.",
+      "note": "Можно начать с результата: Ice melts if you heat it."
+    },
+    {
+      "id": "negative",
+      "icon": "−",
+      "title": "Отрицание",
+      "formula": "If + don't / doesn't + infinitive, present simple",
+      "example": "Plants die if they don't get enough water.",
+      "translation": "Растения погибают без достаточного количества воды.",
+      "note": "После doesn't — начальная форма: doesn't get, а не doesn't gets."
+    },
+    {
+      "id": "habit",
+      "icon": "↻",
+      "title": "Обычное поведение",
+      "formula": "present simple + if + subject + present simple / present continuous",
+      "example": "She doesn't answer if she's watching TV.",
+      "translation": "Она обычно не отвечает, если в этот момент смотрит телевизор.",
+      "note": "Zero conditional определяется смыслом повторяемости; придаточное может содержать Present Continuous."
+    },
+    {
+      "id": "question",
+      "icon": "?",
+      "title": "Вопрос",
+      "formula": "What happens if + present simple?",
+      "example": "What happens if you miss a dose?",
+      "translation": "Что происходит, если пропустить дозу?",
+      "note": "Нельзя механически добавлять will в обе части."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "If I am tired, I will always feel sleepy. (описание общей закономерности)",
+      "correct": "If I'm tired, I always feel sleepy.",
+      "explanation": "В zero conditional речь об общей привычной реакции, поэтому обычно Present Simple в результате."
+    },
+    {
+      "wrong": "Plants die if they doesn't get enough water.",
+      "correct": "Plants die if they don't get enough water.",
+      "explanation": "Для they используется don't, не doesn't."
+    },
+    {
+      "wrong": "If she watches a film, she don't answer.",
+      "correct": "If she watches a film, she doesn't answer.",
+      "explanation": "Для she в Present Simple — doesn't + основная форма глагола."
+    },
+    {
+      "wrong": "If you will eat too much, you put on weight.",
+      "correct": "If you eat too much, you put on weight.",
+      "explanation": "В условии о закономерности обычно Present Simple."
+    }
+  ],
+  "quizExercises": [
+    {
+      "title": "1 · Факт или отдельное будущее?",
+      "instructions": "Выбери предложение с повторяющейся закономерностью.",
+      "items": [
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "fact",
+          "prompt": "Which expresses a general fact?",
+          "options": [
+            "If you heat water to 100°C at standard pressure, it boils.",
+            "If it rains tomorrow, I'll take an umbrella."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "present form",
+          "prompt": "If you ___ too many calories, you put on weight.",
+          "options": [
+            "eat",
+            "will eat",
+            "ate"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "habit",
+          "prompt": "Choose the zero conditional.",
+          "options": [
+            "If my bus doesn't come soon, I'll get a taxi.",
+            "If I don't sleep enough, I usually feel tired."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "habit",
+          "prompt": "A habitual reaction: My sister ___ if she's watching a film.",
+          "options": [
+            "won't answer",
+            "doesn't answer"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "2 · Поставьте правильную форму",
+      "instructions": "Напиши только пропущенную форму глагола.",
+      "items": [
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "present negative",
+          "prompt": "Plants die if they ___ (not get) enough water.",
+          "answer": "don't get",
+          "acceptedAnswers": [
+            "don't get",
+            "do not get"
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "be",
+          "prompt": "Some dogs bite if they ___ (be) scared.",
+          "answer": "are",
+          "acceptedAnswers": [
+            "are"
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "fact",
+          "prompt": "If you ___ (eat) too much, you put on weight.",
+          "answer": "eat",
+          "acceptedAnswers": [
+            "eat"
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "subject-verb agreement",
+          "prompt": "She ___ (not answer) when she is busy.",
+          "answer": "doesn't answer",
+          "acceptedAnswers": [
+            "doesn't answer",
+            "does not answer"
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        }
+      ]
+    },
+    {
+      "title": "3 · Различайте смысл",
+      "instructions": "Выберите самое точное описание функции условия.",
+      "items": [
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "first vs zero",
+          "prompt": "If the bus doesn't come soon, I'll get a taxi.",
+          "options": [
+            "Zero: recurring fact",
+            "First: one possible future situation"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "habit",
+          "prompt": "If my husband doesn't leave before 7.30, he gets caught in the rush-hour traffic.",
+          "options": [
+            "A repeated pattern",
+            "A one-time promise"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "fact",
+          "prompt": "If the sun goes down, it gets dark.",
+          "options": [
+            "A recurring fact",
+            "A prediction about a specific tomorrow"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "continuous in if",
+          "prompt": "If you aren't feeling well, you stay at home. (speaker's regular habit)",
+          "options": [
+            "Zero conditional",
+            "Second conditional"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "4 · Исправьте форму",
+      "instructions": "Напишите целое правильное предложение.",
+      "items": [
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "agreement",
+          "prompt": "If plants doesn't get water, they die.",
+          "answer": "If plants don't get water, they die.",
+          "acceptedAnswers": [
+            "If plants don't get water, they die.",
+            "If plants do not get water, they die."
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "tense",
+          "prompt": "If you will eat too much, you put on weight.",
+          "answer": "If you eat too much, you put on weight.",
+          "acceptedAnswers": [
+            "If you eat too much, you put on weight."
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "agreement",
+          "prompt": "My sister don't answer her phone if she's watching a film.",
+          "answer": "My sister doesn't answer her phone if she's watching a film.",
+          "acceptedAnswers": [
+            "My sister doesn't answer her phone if she's watching a film.",
+            "My sister does not answer her phone if she is watching a film."
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "present agreement",
+          "prompt": "When it rain, the roads get wet.",
+          "answer": "When it rains, the roads get wet.",
+          "acceptedAnswers": [
+            "When it rains, the roads get wet."
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        }
+      ]
+    }
+  ]
+});
+
+window.GRAMMAR_DATA.push({
+  "id": "grammar-lesson-21-first-conditional",
+  "order": 18,
+  "title": "First conditional: реальная возможность в будущем",
+  "level": "B2.1",
+  "status": "available",
+  "linkedLessonId": "lesson-21",
+  "page": "grammar-topic.html?id=grammar-lesson-21-first-conditional",
+  "passScore": 100,
+  "overview": {
+    "lead": "First conditional описывает реальную или возможную ситуацию в будущем и её вероятный результат. Условие ещё не обязательно выполнено.",
+    "keyRule": "If + Present Simple, will + infinitive (без to). В части с if обычно не ставим will для будущего; возможны другие настоящие формы, если они нужны по смыслу.",
+    "subjects": [
+      "real future condition",
+      "if + present, will + base form",
+      "can / might / imperative as result",
+      "present continuous and present perfect in if clause"
+    ],
+    "example": "If the bus doesn't come soon, I'll get a taxi. — Если автобус скоро не придёт, я возьму такси."
+  },
+  "uses": [
+    {
+      "icon": "If",
+      "title": "Реальная будущая возможность",
+      "text": "Говорим, что сделаем, если в будущем выполнится условие.",
+      "example": "If Justin cooks dinner tonight, Karen will be delighted."
+    },
+    {
+      "icon": "Will",
+      "title": "Результат с will",
+      "text": "В главной части will обозначает ожидаемое следствие условия.",
+      "example": "I'll stay at a friend's house if I miss the last train."
+    },
+    {
+      "icon": "Can",
+      "title": "Can / may / might вместо will",
+      "text": "Результат может выражать возможность, разрешение, совет или вероятность.",
+      "example": "If you're over 18, you can vote."
+    },
+    {
+      "icon": "Do",
+      "title": "Повелительное наклонение",
+      "text": "В главной части может стоять инструкция или просьба.",
+      "example": "Bring your swimsuit if you want to use the pool."
+    }
+  ],
+  "forms": [
+    {
+      "id": "positive",
+      "icon": "+",
+      "title": "Условие → результат",
+      "formula": "If + present simple, subject + will + verb",
+      "example": "If it rains tomorrow, we'll stay inside.",
+      "translation": "Если завтра пойдёт дождь, останемся дома.",
+      "note": "Это реальное условие, не гипотетическое if + past."
+    },
+    {
+      "id": "reverse",
+      "icon": "↔",
+      "title": "Результат → условие",
+      "formula": "subject + will + verb + if + present simple",
+      "example": "I'll get a taxi if the bus doesn't come.",
+      "translation": "Я возьму такси, если автобус не придёт.",
+      "note": "Без запятой, когда if-clause в конце, если нет отдельной интонационной паузы."
+    },
+    {
+      "id": "negative",
+      "icon": "−",
+      "title": "Отрицание в условии",
+      "formula": "If + subject + don't / doesn't + verb, ... will ...",
+      "example": "If we don't sell the house, we won't move.",
+      "translation": "Если не продадим дом, не переедем.",
+      "note": "Отрицание результата: won't + verb (не won't to + verb)."
+    },
+    {
+      "id": "variants",
+      "icon": "More",
+      "title": "Другие формы настоящего в if-clause",
+      "formula": "If + present continuous / present perfect, will ...",
+      "example": "If you haven't read the book yet, I'll buy you a copy.",
+      "translation": "Если ты ещё не прочитал книгу, куплю тебе экземпляр.",
+      "note": "Present Perfect делает акцент на результате к моменту в будущем; Present Continuous — на ситуации в процессе."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "If he will come, I'll call you.",
+      "correct": "If he comes, I'll call you.",
+      "explanation": "Для обычного условия о будущем после if нужен Present Simple, а не will."
+    },
+    {
+      "wrong": "If I miss the last train, I stay with a friend. (единичная ситуация сегодня)",
+      "correct": "If I miss the last train tonight, I'll stay with a friend.",
+      "explanation": "Will подчёркивает план на конкретную будущую ситуацию."
+    },
+    {
+      "wrong": "If you don't take an umbrella, you will gets wet.",
+      "correct": "If you don't take an umbrella, you'll get wet.",
+      "explanation": "После will — начальная форма get."
+    },
+    {
+      "wrong": "If she hasn't read the book, I won't buy it. (когда хотим сказать, что купим)",
+      "correct": "If she hasn't read the book, I'll buy her a copy.",
+      "explanation": "Отрицание в if-clause не требует отрицания в результате; смысл важнее внешней формы."
+    }
+  ],
+  "quizExercises": [
+    {
+      "title": "1 · Реальное будущее",
+      "instructions": "Выберите грамматически и логически подходящую конструкцию.",
+      "items": [
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "no will after if",
+          "prompt": "If he ___ late tonight, I'll wait for him.",
+          "options": [
+            "is",
+            "will be",
+            "was"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "future consequence",
+          "prompt": "If we don't sell our house, we ___ .",
+          "options": [
+            "won't move",
+            "don't move yesterday",
+            "didn't move"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "future possibility",
+          "prompt": "Choose the first conditional.",
+          "options": [
+            "If water freezes, it expands.",
+            "If it freezes tonight, we'll cancel the trip."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "present perfect",
+          "prompt": "Which if-clause describes a finished event?",
+          "options": [
+            "If you've finished the book, I'll lend you another.",
+            "If you will finish the book, I lend you another."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "2 · Образуйте глагольную форму",
+      "instructions": "Напишите только правильную форму глагола.",
+      "items": [
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "present negative",
+          "prompt": "If the bus ___ (not come) soon, I'll get a taxi.",
+          "answer": "doesn't come",
+          "acceptedAnswers": [
+            "doesn't come",
+            "does not come"
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "will result",
+          "prompt": "If Justin cooks tonight, Karen ___ (be) delighted.",
+          "answer": "will be",
+          "acceptedAnswers": [
+            "will be",
+            "'ll be"
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "result",
+          "prompt": "If I miss the last train, I ___ (stay) with a friend.",
+          "answer": "will stay",
+          "acceptedAnswers": [
+            "will stay",
+            "'ll stay",
+            "’ll stay"
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "present perfect",
+          "prompt": "If you ___ (not read) the book yet, I'll buy it for you.",
+          "answer": "haven't read",
+          "acceptedAnswers": [
+            "haven't read",
+            "have not read"
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        }
+      ]
+    },
+    {
+      "title": "3 · Выберите смысл",
+      "instructions": "Определите, почему выбрана такая форма.",
+      "items": [
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "imperative",
+          "prompt": "Bring your swimsuit if you want to use the pool.",
+          "options": [
+            "The main clause is an imperative.",
+            "The main clause must contain will."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "modal",
+          "prompt": "If you are 18 or over, you can vote.",
+          "options": [
+            "Can expresses ability/permission.",
+            "Can always means past tense."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "continuous in if",
+          "prompt": "If she is studying, don't interrupt her.",
+          "options": [
+            "Present continuous shows an ongoing situation.",
+            "Present continuous is forbidden after if."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "contrast",
+          "prompt": "If he doesn't leave before 7.30, he gets caught in traffic. (regularly)",
+          "options": [
+            "Zero conditional — a regular pattern.",
+            "First conditional — a one-time future plan."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "4 · Исправьте предложение",
+      "instructions": "Напишите всё предложение без грамматических ошибок.",
+      "items": [
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "no will after if",
+          "prompt": "If he will come soon, I'll call you.",
+          "answer": "If he comes soon, I'll call you.",
+          "acceptedAnswers": [
+            "If he comes soon, I'll call you."
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "will + infinitive",
+          "prompt": "If it rains, we will stays home.",
+          "answer": "If it rains, we will stay home.",
+          "acceptedAnswers": [
+            "If it rains, we will stay home."
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "present simple",
+          "prompt": "If she don't answer, I'll text her.",
+          "answer": "If she doesn't answer, I'll text her.",
+          "acceptedAnswers": [
+            "If she doesn't answer, I'll text her.",
+            "If she does not answer, I'll text her."
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "future result",
+          "prompt": "If I miss the last train tonight I stay at a friend's house.",
+          "answer": "If I miss the last train tonight, I'll stay at a friend's house.",
+          "acceptedAnswers": [
+            "If I miss the last train tonight, I'll stay at a friend's house.",
+            "If I miss the last train tonight, I will stay at a friend's house."
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        }
+      ]
+    }
+  ]
+});
+
+window.GRAMMAR_DATA.push({
+  "id": "grammar-lesson-21-future-time-clauses",
+  "order": 19,
+  "title": "Future time clauses: when, as soon as, until, unless, in case",
+  "level": "B2.1",
+  "status": "available",
+  "linkedLessonId": "lesson-21",
+  "page": "grammar-topic.html?id=grammar-lesson-21-future-time-clauses",
+  "passScore": 100,
+  "overview": {
+    "lead": "В предложениях о будущем английский часто использует настоящее время после союзов времени. Смысл союза определяет, что случится раньше, как долго ждать и какое условие или предосторожность важно.",
+    "keyRule": "Future main clause + when / after / before / as soon as / until + Present Simple (иногда Present Perfect). Не ставь will в обычном придаточном времени.",
+    "subjects": [
+      "after / before / when / as soon as / until",
+      "unless = if not",
+      "in case = precaution",
+      "if vs when",
+      "time expression + up to two other words"
+    ],
+    "example": "I'll have a shower after I do my Pilates. — Я приму душ после пилатеса."
+  },
+  "uses": [
+    {
+      "icon": "After",
+      "title": "After / before",
+      "text": "Указывают порядок событий. After — одно событие после другого; before — раньше.",
+      "example": "I'll shower after I do Pilates. / I'll pack before I go to bed."
+    },
+    {
+      "icon": "Asap",
+      "title": "As soon as",
+      "text": "Сразу после наступления события, без существенной задержки.",
+      "example": "He'll call me as soon as he arrives at his hotel."
+    },
+    {
+      "icon": "Until",
+      "title": "Until",
+      "text": "Действие или состояние продолжается до момента; often used in negatives for delayed action.",
+      "example": "We won't have dinner until you get home."
+    },
+    {
+      "icon": "Unless",
+      "title": "Unless и in case",
+      "text": "Unless = if ... not. In case = в качестве меры предосторожности на случай, если это произойдёт.",
+      "example": "We'll arrive unless traffic is bad. / I'll call him in case he forgets."
+    }
+  ],
+  "forms": [
+    {
+      "id": "time",
+      "icon": "When",
+      "title": "Придаточное времени",
+      "formula": "will + verb + when / after / before / as soon as / until + present simple",
+      "example": "I'll tell you when I arrive.",
+      "translation": "Я сообщу, когда приеду.",
+      "note": "When I will arrive — не обычная форма в придаточном времени; исключение: косвенный вопрос с when, например I don't know when he will arrive."
+    },
+    {
+      "id": "perfect",
+      "icon": "Done",
+      "title": "Подчеркнуть завершённость",
+      "formula": "after / when / as soon as + present perfect, future in main clause",
+      "example": "I'll call you as soon as I've finished.",
+      "translation": "Позвоню, как только закончу.",
+      "note": "Обычный Present Simple тоже возможен: as soon as I finish."
+    },
+    {
+      "id": "unless",
+      "icon": "If not",
+      "title": "Unless",
+      "formula": "unless + positive verb ≈ if + negative verb",
+      "example": "We'll be on time unless the traffic is bad.",
+      "translation": "Будем вовремя, если только не будет пробок.",
+      "note": "Не добавляйте ещё одно not, если оно меняет смысл: unless it isn't bad — не то же, что unless it's bad."
+    },
+    {
+      "id": "precaution",
+      "icon": "Safety",
+      "title": "In case",
+      "formula": "do something + in case + present simple",
+      "example": "I'll call my husband in case he forgets.",
+      "translation": "Позвоню мужу на случай, если он забудет.",
+      "note": "If he forgets, I'll call him — звонок после забывания; I'll call him in case he forgets — заранее для предотвращения."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "wrong": "I'll call you as soon as I'll arrive.",
+      "correct": "I'll call you as soon as I arrive.",
+      "explanation": "Союз as soon as вводит придаточное времени о будущем с Present Simple."
+    },
+    {
+      "wrong": "I won't eat until you will come home.",
+      "correct": "I won't eat until you come home.",
+      "explanation": "После until о будущем Present Simple."
+    },
+    {
+      "wrong": "We'll arrive on time unless the traffic isn't bad.",
+      "correct": "We'll arrive on time unless the traffic is bad.",
+      "explanation": "Unless уже содержит значение 'если не'; двойное отрицание меняет смысл."
+    },
+    {
+      "wrong": "I'll take an umbrella if it rains. (хочу взять заранее на случай дождя)",
+      "correct": "I'll take an umbrella in case it rains.",
+      "explanation": "In case подчёркивает подготовку заранее; с if решение может зависеть от того, пойдёт ли дождь."
+    }
+  ],
+  "quizExercises": [
+    {
+      "title": "1 · Выберите связку по смыслу",
+      "instructions": "Проверьте хронологию, отрицание и предосторожность.",
+      "items": [
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "after",
+          "prompt": "I'll have a shower ___ I do my Pilates.",
+          "options": [
+            "after",
+            "unless",
+            "in case"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "as soon as",
+          "prompt": "He'll call me ___ he arrives at his hotel. (immediately)",
+          "options": [
+            "in case",
+            "as soon as",
+            "unless"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "unless",
+          "prompt": "We'll arrive in time ___ the traffic is bad. (= if it isn't bad)",
+          "options": [
+            "unless",
+            "until",
+            "after"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "in case",
+          "prompt": "I'll call him ___ he forgets his appointment. (precaution)",
+          "options": [
+            "in case",
+            "until",
+            "before"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "2 · Вставьте выражение времени",
+      "instructions": "Введите союз или союзную фразу, не переписывая всё предложение.",
+      "items": [
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "sequence",
+          "prompt": "Sarah will pack her suitcase ___ she goes to bed.",
+          "answer": "before",
+          "acceptedAnswers": [
+            "before"
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "until",
+          "prompt": "We won't have dinner ___ you get home.",
+          "answer": "until",
+          "acceptedAnswers": [
+            "until"
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "when",
+          "prompt": "I'll stay with friends ___ I go to New York.",
+          "answer": "when",
+          "acceptedAnswers": [
+            "when"
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "condition",
+          "prompt": "Don't wait up for me ___ I'm late tonight.",
+          "answer": "if",
+          "acceptedAnswers": [
+            "if"
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        }
+      ]
+    },
+    {
+      "title": "3 · Выберите правильное время",
+      "instructions": "Выберите корректное продолжение с учётом будущего смысла.",
+      "items": [
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "present after as soon as",
+          "prompt": "I'll text you as soon as I ___ home.",
+          "options": [
+            "get",
+            "will get"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "present after after",
+          "prompt": "We'll leave after we ___ dinner.",
+          "options": [
+            "have",
+            "will have"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "present after until",
+          "prompt": "I won't go until she ___.",
+          "options": [
+            "arrives",
+            "will arrive"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "select",
+          "difficulty": "Practice",
+          "skill": "present perfect in time clause",
+          "prompt": "I'll call you as soon as ___ the report.",
+          "options": [
+            "I've finished",
+            "I'll have finished"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "4 · Исправьте ошибки",
+      "instructions": "Перепишите целое предложение с правильным союзом или формой.",
+      "items": [
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "time clause",
+          "prompt": "We'll wait until you will be ready.",
+          "answer": "We'll wait until you are ready.",
+          "acceptedAnswers": [
+            "We'll wait until you are ready."
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "after",
+          "prompt": "I'll leave after I will finish my work.",
+          "answer": "I'll leave after I finish my work.",
+          "acceptedAnswers": [
+            "I'll leave after I finish my work."
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "unless",
+          "prompt": "We'll arrive on time unless the traffic isn't bad.",
+          "answer": "We'll arrive on time unless the traffic is bad.",
+          "acceptedAnswers": [
+            "We'll arrive on time unless the traffic is bad."
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        },
+        {
+          "type": "text",
+          "difficulty": "Practice",
+          "skill": "in case precaution",
+          "prompt": "I'll call him if he forgets his appointment. (I want to remind him beforehand)",
+          "answer": "I'll call him in case he forgets his appointment.",
+          "acceptedAnswers": [
+            "I'll call him in case he forgets his appointment."
+          ],
+          "placeholder": "Write only the missing phrase unless asked for the whole sentence"
+        }
+      ]
+    }
+  ]
+});
