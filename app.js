@@ -1182,7 +1182,7 @@
     if (item.example) {
       const worked = item.workedExample && typeof item.workedExample === 'object' ? item.workedExample : null;
       if (worked) {
-        const question = escapeHtml(worked.question || item.prompt || '').replaceAll('\\n', '<br>');
+        const question = escapeHtml(worked.question || item.prompt || '').replaceAll('\n', '<br>');
         const answerSegments = Array.isArray(worked.completed) ? worked.completed : [];
         const completed = answerSegments.length === 3
           ? `${escapeHtml(answerSegments[0])}<strong class="worked-example-highlight">${escapeHtml(answerSegments[1])}</strong>${escapeHtml(answerSegments[2])}`
