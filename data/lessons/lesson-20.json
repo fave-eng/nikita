@@ -1,0 +1,490 @@
+{
+  "id": "lesson-20",
+  "number": 20,
+  "title": "4A Stormy weather · Seasons and vowel sounds",
+  "subtitle": "B2.1 · English File Upper-Intermediate · Unit 4A, Vocabulary 2d–e + Pronunciation 3a–b",
+  "status": "available",
+  "publishedAt": "2026-12-09",
+  "notification": {
+    "enabled": true,
+    "version": 1
+  },
+  "grammarIds": [],
+  "vocabularyId": "vocab-lesson-19-weather",
+  "blocks": [
+    {
+      "type": "section",
+      "title": "4A · STORMY WEATHER — 2 VOCABULARY: the weather"
+    },
+    {
+      "type": "exercise",
+      "id": "hw20-ex2d",
+      "title": "2d · Weather in the UK: four seasons",
+      "instructions": "Complete each paragraph using the five words shown immediately above it. Use each word once in that month. Number 1 (freezing) is already done as an example; fill gaps 2–20 with ONE complete word each.",
+      "items": [
+        {
+          "id": "2d-example",
+          "number": 1,
+          "example": true,
+          "prompt": "The temperature sometimes drops to 0°C, so it’s ______ outside.",
+          "exampleAnswer": "freezing",
+          "workedExample": {
+            "question": "The temperature sometimes drops to 0°C, so it’s ______ outside.",
+            "completed": [
+              "The temperature sometimes drops to 0°C, so it’s ",
+              "freezing",
+              " outside."
+            ],
+            "explanation": "Вписано freezing: температура около 0°C и очень холодно. В первом абзаце это слово уже стоит на месте №1. Остальные слова нужно вписать самостоятельно."
+          }
+        },
+        {
+          "id": "2d-january",
+          "number": "",
+          "prompt": "January",
+          "input": "gaps",
+          "wordBank": [
+            "freezing (example)",
+            "hail",
+            "heavy",
+            "icy",
+            "strong"
+          ],
+          "distinctGaps": true,
+          "gapNumbers": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "segments": [
+            "January is one of the coldest months in the UK. The temperature sometimes drops to 0°C, so it’s freezing outside, and the roads are ",
+            ". There are often ",
+            " winds and ",
+            " rain; during some storms, ",
+            " may fall instead of rain."
+          ],
+          "answers": [
+            [
+              "icy"
+            ],
+            [
+              "strong"
+            ],
+            [
+              "heavy"
+            ],
+            [
+              "hail"
+            ]
+          ]
+        },
+        {
+          "id": "2d-april",
+          "number": "",
+          "prompt": "April",
+          "input": "gaps",
+          "wordBank": [
+            "breeze",
+            "changeable",
+            "mild",
+            "showers",
+            "sunny"
+          ],
+          "distinctGaps": true,
+          "gapNumbers": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "segments": [
+            "In April, it isn’t as cold, and some days can be quite ",
+            " — around 16°C. There are often rain ",
+            ", with ",
+            " periods between them because the weather is very ",
+            ". There’s often a ",
+            ", which can sometimes be quite cool."
+          ],
+          "answers": [
+            [
+              "mild"
+            ],
+            [
+              "showers"
+            ],
+            [
+              "sunny"
+            ],
+            [
+              "changeable"
+            ],
+            [
+              "breeze"
+            ]
+          ]
+        },
+        {
+          "id": "2d-july",
+          "number": "",
+          "prompt": "July",
+          "input": "gaps",
+          "wordBank": [
+            "bright",
+            "cool",
+            "drizzling",
+            "settled",
+            "warm"
+          ],
+          "distinctGaps": true,
+          "gapNumbers": [
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "segments": [
+            "In July, the weather still isn’t ",
+            ", and it continues to change a lot: one minute there’s ",
+            " sunshine, and the next it rains. The rain isn’t usually heavy; it’s often ",
+            ". In general, it’s ",
+            " during the day — around 20°C — but it can get ",
+            " in the evenings, so you need a light jacket."
+          ],
+          "answers": [
+            [
+              "settled"
+            ],
+            [
+              "bright"
+            ],
+            [
+              "drizzling"
+            ],
+            [
+              "warm"
+            ],
+            [
+              "cool"
+            ]
+          ]
+        },
+        {
+          "id": "2d-october",
+          "number": "",
+          "prompt": "October",
+          "input": "gaps",
+          "wordBank": [
+            "chilly",
+            "clear",
+            "damp",
+            "mist",
+            "pours"
+          ],
+          "distinctGaps": true,
+          "gapNumbers": [
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "segments": [
+            "By October, the temperature starts to fall again, and it can be quite ",
+            " outside — only 5°C or 6°C. Some mornings start out with ",
+            " in the mountains and near the sea, while on others there are ",
+            " skies and you can see for a long way. Towards the end of the autumn, the weather can be rather ",
+            ", and it often ",
+            " with rain."
+          ],
+          "answers": [
+            [
+              "chilly"
+            ],
+            [
+              "mist"
+            ],
+            [
+              "clear"
+            ],
+            [
+              "damp"
+            ],
+            [
+              "pours"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw20-ex2e",
+      "title": "2e · Describe the weather in your country",
+      "instructions": "Write ONE paragraph about the typical weather in your country in January, April, July and October. Mention all four months, use at least five weather words from the vocabulary, and write at least five complete sentences. Your text will be saved for teacher review, not marked as right or wrong automatically.",
+      "items": [
+        {
+          "id": "2e-example",
+          "number": "Example",
+          "example": true,
+          "prompt": "Write about all four months. Connect your ideas into a paragraph.",
+          "exampleAnswer": "In my country, January is usually freezing and snowy. In April, the weather becomes milder, although it can be changeable. July is often warm, with bright sunshine and occasional showers. By October, the mornings can be chilly and damp.",
+          "workedExample": {
+            "question": "Describe the weather in your country in January, April, July and October.",
+            "completed": [
+              "",
+              "In my country, January is usually freezing and snowy. In April, the weather becomes milder, although it can be changeable. July is often warm, with bright sunshine and occasional showers. By October, the mornings can be chilly and damp.",
+              ""
+            ],
+            "explanation": "Это образец построения текста, а не сведения о конкретной стране. Напиши собственный связный абзац, описывая реальную погоду."
+          }
+        },
+        {
+          "id": "2e-writing",
+          "number": "Your paragraph",
+          "prompt": "Weather in my country: January · April · July · October",
+          "input": "textarea",
+          "placeholder": "In my country, January is usually…",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "4A · STORMY WEATHER — 3 PRONUNCIATION: vowel sounds"
+    },
+    {
+      "type": "exercise",
+      "id": "hw20-ex3a",
+      "title": "3a · Choose the different vowel sound",
+      "instructions": "Look at the reference word and its British English vowel sound. For each group, select the ONE word whose stressed vowel sound is different from the reference. Number 1 is a worked example.",
+      "items": [
+        {
+          "id": "3a-1",
+          "number": 1,
+          "example": true,
+          "prompt": "Reference sound: tree /iː/. Choose the word with a different vowel: breeze / freezing / great / heatwave.",
+          "exampleAnswer": "great",
+          "workedExample": {
+            "question": "tree /iː/: breeze · freezing · great · heatwave",
+            "completed": [
+              "breeze · freezing · ",
+              "great",
+              " · heatwave"
+            ],
+            "explanation": "great /ɡreɪt/ has /eɪ/; the others use /iː/ in their first stressed syllable. В остальных строках выбери слово с другим гласным звуком."
+          }
+        },
+        {
+          "id": "3a-2",
+          "number": 2,
+          "prompt": "boot /uː/ — choose the word with a different vowel sound.",
+          "input": "inline-single",
+          "segments": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "options": [
+                "cool",
+                "flood",
+                "monsoon",
+                "typhoon"
+              ],
+              "answer": 1
+            }
+          ],
+          "explanation": "flood /flʌd/ has /ʌ/, not /uː/."
+        },
+        {
+          "id": "3a-3",
+          "number": 3,
+          "prompt": "bike /aɪ/ — choose the word with a different vowel sound.",
+          "input": "inline-single",
+          "segments": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "options": [
+                "bright",
+                "icy",
+                "lightning",
+                "mist"
+              ],
+              "answer": 3
+            }
+          ],
+          "explanation": "mist /mɪst/ has /ɪ/, not /aɪ/."
+        },
+        {
+          "id": "3a-4",
+          "number": 4,
+          "prompt": "owl /aʊ/ — choose the word with a different vowel sound.",
+          "input": "inline-single",
+          "segments": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "options": [
+                "blow",
+                "drought",
+                "shower",
+                "towel"
+              ],
+              "answer": 0
+            }
+          ],
+          "explanation": "blow /bləʊ/ has /əʊ/, not /aʊ/."
+        },
+        {
+          "id": "3a-5",
+          "number": 5,
+          "prompt": "fish /ɪ/ — choose the word with a different vowel sound.",
+          "input": "inline-single",
+          "segments": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "options": [
+                "blizzard",
+                "drizzling",
+                "chilly",
+                "mild"
+              ],
+              "answer": 3
+            }
+          ],
+          "explanation": "mild /maɪld/ has /aɪ/, not /ɪ/."
+        },
+        {
+          "id": "3a-6",
+          "number": 6,
+          "prompt": "up /ʌ/ — choose the word with a different vowel sound.",
+          "input": "inline-single",
+          "segments": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "options": [
+                "humid",
+                "hurricane",
+                "sunny",
+                "thunder"
+              ],
+              "answer": 0
+            }
+          ],
+          "explanation": "humid /ˈhjuːmɪd/ has /juː/, not /ʌ/."
+        },
+        {
+          "id": "3a-7",
+          "number": 7,
+          "prompt": "ear /ɪə/ — choose the word with a different vowel sound.",
+          "input": "inline-single",
+          "segments": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "options": [
+                "clear",
+                "here",
+                "wear",
+                "zero"
+              ],
+              "answer": 2
+            }
+          ],
+          "explanation": "wear /weə/ has /eə/, not /ɪə/ (standard BrE reference used in the workbook)."
+        },
+        {
+          "id": "3a-8",
+          "number": 8,
+          "prompt": "egg /e/ — choose the word with a different vowel sound.",
+          "input": "inline-single",
+          "segments": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "options": [
+                "heat",
+                "heavy",
+                "sweat",
+                "weather"
+              ],
+              "answer": 0
+            }
+          ],
+          "explanation": "heat /hiːt/ has /iː/, not /e/."
+        },
+        {
+          "id": "3a-9",
+          "number": 9,
+          "prompt": "horse /ɔː/ — choose the word with a different vowel sound.",
+          "input": "inline-single",
+          "segments": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "options": [
+                "scorching",
+                "storm",
+                "warm",
+                "world"
+              ],
+              "answer": 3
+            }
+          ],
+          "explanation": "world /wɜːld/ has /ɜː/, not /ɔː/."
+        },
+        {
+          "id": "3a-10",
+          "number": 10,
+          "prompt": "phone /əʊ/ — choose the word with a different vowel sound.",
+          "input": "inline-single",
+          "segments": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "options": [
+                "although",
+                "below",
+                "pouring",
+                "snow"
+              ],
+              "answer": 2
+            }
+          ],
+          "explanation": "pouring /ˈpɔːrɪŋ/ has /ɔː/, not /əʊ/."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw20-ex3b",
+      "title": "3b · Listen, check and repeat",
+      "instructions": "Play track 4.1 from the workbook. Check your answers to exercise 3a, then listen again and repeat all four words in each group. This is listening and speaking practice, so there are no written answers to submit.",
+      "audio": "audio/EF4e_UpperInt_WB_4.1.mp3",
+      "items": []
+    }
+  ],
+  "totalPoints": 28
+}
