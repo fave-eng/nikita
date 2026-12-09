@@ -966,10 +966,7 @@
       const locked = item.status === 'locked';
       const complete = isComplete(item);
       const lessonNumber = Number(item.number || 0);
-      const numberPrefix = lessonNumber > 0 ? `Lesson ${lessonNumber} · ` : '';
-      const title = locked
-        ? `🔒 ${numberPrefix}Coming soon`
-        : `${numberPrefix}${safeText(item.title, 'Homework')}`;
+      const title = locked ? 'Coming soon' : safeText(item.title, 'Homework');
       const savedResult = progress.results[item.id];
       const scoreSuffix = savedResult && Number(savedResult.total || 0) > 0
         ? ` · Result ${Number(savedResult.correct || 0)}/${Number(savedResult.total || 0)}`
@@ -979,13 +976,40 @@
         : `${safeText(item.subtitle, 'Interactive task')}${scoreSuffix}`;
       const status = complete ? 'completed' : safeText(item.status, 'available');
       const label = complete ? 'Completed' : status === 'available' ? 'Available' : status === 'locked' ? 'Locked' : 'Draft';
-      const tag = locked ? 'div' : 'a';
-      const href = locked ? '' : ` href="${escapeHtml(item.page || `lesson.html?id=${encodeURIComponent(item.id)}`)}"`;
-      return `<${tag} class="card item-card ${locked ? 'disabled' : 'interactive'}"${href}>
-        <div class="item-icon">${complete ? '✅' : locked ? '🔒' : '📝'}</div>
-        <div class="item-main"><h3>${escapeHtml(title)}</h3><p>${escapeHtml(subtitle)}</p></div>
-        <span class="status-badge status-${escapeHtml(status)}">${escapeHtml(label)}</span>
-      </${tag}>`;
+      const header = lessonNumber > 0 ? `HOMEWORK #${lessonNumber}` : 'HOMEWORK';
+      const url = item.page || `lesson.html?id=${encodeURIComponent(item.id)}`;
+
+      // Material links are independent anchors, never nested inside the lesson link.
+      // Hide links to unpublished or missing topics rather than displaying dead buttons.
+      const vocab = !locked && item.vocabularyId
+        ? VOCABULARY_DATA.find((topic) => topic.id === item.vocabularyId && topic.status !== 'locked' && topic.status !== 'draft')
+        : null;
+      const grammarIds = Array.isArray(item.grammarIds) ? [...new Set(item.grammarIds)] : [];
+      const grammarTopics = locked ? [] : grammarIds
+        .map((id) => GRAMMAR_DATA.find((topic) => topic.id === id && topic.status !== 'locked' && topic.status !== 'draft'))
+        .filter(Boolean);
+      const materials = [];
+      if (vocab) {
+        materials.push(`<a class="homework-material-chip is-vocab" href="${escapeHtml(vocab.page || `vocabulary.html?id=${encodeURIComponent(vocab.id)}`)}" title="${escapeHtml(vocab.title || 'Vocabulary')}" aria-label="Open vocabulary: ${escapeHtml(vocab.title || 'Vocabulary')}"><span aria-hidden="true">💥</span><span class="homework-material-chip-title">Vocab</span><span aria-hidden="true">→</span></a>`);
+      }
+      grammarTopics.forEach((topic) => {
+        materials.push(`<a class="homework-material-chip is-grammar" href="${escapeHtml(topic.page || `grammar-topic.html?id=${encodeURIComponent(topic.id)}`)}" title="${escapeHtml(topic.title || 'Grammar')}" aria-label="Open grammar: ${escapeHtml(topic.title || 'Grammar')}"><span aria-hidden="true">📐</span><span class="homework-material-chip-title">${escapeHtml(topic.title || 'Grammar')}</span><span aria-hidden="true">→</span></a>`);
+      });
+
+      const inner = `<div class="item-icon" aria-hidden="true">${complete ? '✅' : locked ? '🔒' : '📝'}</div>
+        <div class="item-main">
+          <span class="homework-assignment-number">${escapeHtml(header)}</span>
+          <h3>${escapeHtml(title)}</h3>
+          <p>${escapeHtml(subtitle)}</p>
+        </div>
+        <span class="status-badge status-${escapeHtml(status)}">${escapeHtml(label)}</span>`;
+      const primary = locked
+        ? `<div class="homework-assignment-main is-locked">${inner}</div>`
+        : `<a class="homework-assignment-main" href="${escapeHtml(url)}" aria-label="Open ${escapeHtml(header)}: ${escapeHtml(title)}">${inner}</a>`;
+      const footer = materials.length
+        ? `<div class="homework-assignment-materials"><span class="homework-materials-label">Materials</span><div class="homework-materials-links">${materials.join('')}</div></div>`
+        : '';
+      return `<article class="card homework-assignment${locked ? ' is-locked' : ''}">${primary}${footer}</article>`;
     };
 
     const renderGroup = (title, items, tone = '') => {
@@ -1156,6 +1180,20 @@
     const numberMarkup = number === '' || number === null ? '' : `<span class="exercise-number">${escapeHtml(number)}</span>`;
 
     if (item.example) {
+      const worked = item.workedExample && typeof item.workedExample === 'object' ? item.workedExample : null;
+      if (worked) {
+        const question = escapeHtml(worked.question || item.prompt || '').replaceAll('\\n', '<br>');
+        const answerSegments = Array.isArray(worked.completed) ? worked.completed : [];
+        const completed = answerSegments.length === 3
+          ? `${escapeHtml(answerSegments[0])}<strong class="worked-example-highlight">${escapeHtml(answerSegments[1])}</strong>${escapeHtml(answerSegments[2])}`
+          : escapeHtml(item.exampleAnswer || '');
+        return `<div class="exercise-item exercise-example exercise-worked-example" data-exercise-item="${escapeHtml(itemId)}">
+          <div class="worked-example-heading"><span class="worked-example-number">${escapeHtml(number)} · Example</span><span class="worked-example-label">Worked example</span></div>
+          <div class="worked-example-stage"><span class="worked-example-stage-label">Question</span><div class="worked-example-original">${question}</div></div>
+          <div class="worked-example-stage is-complete"><span class="worked-example-stage-label">Correct answer</span><div class="worked-example-completed">${completed}</div></div>
+          ${worked.explanation ? `<p class="worked-example-explanation">${escapeHtml(worked.explanation)}</p>` : ''}
+        </div>`;
+      }
       return `<div class="exercise-item exercise-example" data-exercise-item="${escapeHtml(itemId)}">
         <div class="exercise-item-header">${numberMarkup}<div class="exercise-prompt">${prompt}</div></div>
         <div class="example-answer"><span>Answer</span><strong>${escapeHtml(item.exampleAnswer || '')}</strong></div>
