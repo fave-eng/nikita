@@ -1,0 +1,500 @@
+{
+  "id": "lesson-19",
+  "number": 19,
+  "title": "4A Stormy weather · The weather",
+  "subtitle": "B2.1 · English File Upper-Intermediate · Unit 4A, Grammar 1d + Vocabulary 2a–c",
+  "status": "available",
+  "publishedAt": "2026-12-09",
+  "notification": {
+    "enabled": true,
+    "version": 1
+  },
+  "grammarIds": [
+    "grammar-lesson-18-future-perfect",
+    "grammar-lesson-18-future-continuous"
+  ],
+  "vocabularyId": "vocab-lesson-19-weather",
+  "blocks": [
+    {
+      "type": "section",
+      "title": "4A · STORMY WEATHER — 1 GRAMMAR: personal practice"
+    },
+    {
+      "type": "exercise",
+      "id": "hw19-ex1d",
+      "title": "1d · Your future plans",
+      "instructions": "Answer all eight questions from exercise 1c in the previous homework. Write your own answers in complete sentences. These personal answers are saved for your teacher and are not automatically graded.",
+      "items": [
+        {
+          "id": "1d-model",
+          "number": "Example",
+          "example": true,
+          "prompt": "What will you be doing at eight o’clock tonight?",
+          "exampleAnswer": "I’ll be having dinner with my family."
+        },
+        {
+          "id": "1d-1",
+          "number": 1,
+          "prompt": "When will you be having your next holiday?",
+          "input": "textarea",
+          "placeholder": "Write a personal answer in a full sentence",
+          "scored": false
+        },
+        {
+          "id": "1d-2",
+          "number": 2,
+          "prompt": "What will you be doing this time tomorrow?",
+          "input": "textarea",
+          "placeholder": "Write a personal answer in a full sentence",
+          "scored": false
+        },
+        {
+          "id": "1d-3",
+          "number": 3,
+          "prompt": "What time will you be getting up tomorrow morning?",
+          "input": "textarea",
+          "placeholder": "Write a personal answer in a full sentence",
+          "scored": false
+        },
+        {
+          "id": "1d-4",
+          "number": 4,
+          "prompt": "How much TV will you have watched by the end of the week?",
+          "input": "textarea",
+          "placeholder": "Write a personal answer in a full sentence",
+          "scored": false
+        },
+        {
+          "id": "1d-5",
+          "number": 5,
+          "prompt": "Where will you be going next weekend?",
+          "input": "textarea",
+          "placeholder": "Write a personal answer in a full sentence",
+          "scored": false
+        },
+        {
+          "id": "1d-6",
+          "number": 6,
+          "prompt": "When will you be finishing your English homework?",
+          "input": "textarea",
+          "placeholder": "Write a personal answer in a full sentence",
+          "scored": false
+        },
+        {
+          "id": "1d-7",
+          "number": 7,
+          "prompt": "How many times will you have looked at your phone by the end of today?",
+          "input": "textarea",
+          "placeholder": "Write a personal answer in a full sentence",
+          "scored": false
+        },
+        {
+          "id": "1d-8",
+          "number": 8,
+          "prompt": "How many hours will you have spent studying English by the end of the week?",
+          "input": "textarea",
+          "placeholder": "Write a personal answer in a full sentence",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "4A · STORMY WEATHER — 2 VOCABULARY: the weather"
+    },
+    {
+      "type": "exercise",
+      "id": "hw19-ex2a",
+      "title": "2a · Which word is different?",
+      "instructions": "Choose the one word that does not belong with the other three.",
+      "items": [
+        {
+          "id": "2a-1",
+          "number": 1,
+          "example": true,
+          "prompt": "below zero  ·  cold  ·  cool  ·  mild",
+          "exampleAnswer": "mild"
+        },
+        {
+          "id": "2a-2",
+          "number": 2,
+          "prompt": "",
+          "input": "single",
+          "options": [
+            "damp",
+            "drizzling",
+            "drought",
+            "humid"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "2a-3",
+          "number": 3,
+          "prompt": "",
+          "input": "single",
+          "options": [
+            "boiling",
+            "freezing",
+            "hot",
+            "scorching"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "2a-4",
+          "number": 4,
+          "prompt": "",
+          "input": "single",
+          "options": [
+            "breeze",
+            "chilly",
+            "hurricane",
+            "windy"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "2a-5",
+          "number": 5,
+          "prompt": "",
+          "input": "single",
+          "options": [
+            "changeable",
+            "fog",
+            "mist",
+            "smog"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "2a-6",
+          "number": 6,
+          "prompt": "",
+          "input": "single",
+          "options": [
+            "pouring",
+            "showers",
+            "warm",
+            "wet"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw19-ex2b",
+      "title": "2b · Complete the weather sentences",
+      "instructions": "Use the first letters as clues. Type the COMPLETE weather word in each gap.",
+      "items": [
+        {
+          "id": "2b-1",
+          "number": 1,
+          "example": true,
+          "prompt": "We’re having a heatwave. It isn’t usually so hot at this time of year.",
+          "exampleAnswer": "heatwave"
+        },
+        {
+          "id": "2b-2",
+          "number": 2,
+          "prompt": "Starts with: bl…",
+          "input": "gaps",
+          "segments": [
+            "Many drivers had to spend the night in their vehicles after they were caught in the ",
+            " and their cars got stuck in the snow."
+          ],
+          "answers": [
+            [
+              "blizzard"
+            ]
+          ],
+          "wideGaps": true
+        },
+        {
+          "id": "2b-3",
+          "number": 3,
+          "prompt": "Starts with: fl…",
+          "input": "gaps",
+          "segments": [
+            "People say that there may be a ",
+            " if the river continues rising."
+          ],
+          "answers": [
+            [
+              "flood"
+            ]
+          ],
+          "wideGaps": true
+        },
+        {
+          "id": "2b-4",
+          "number": 4,
+          "prompt": "Starts with: h…",
+          "input": "gaps",
+          "segments": [
+            "In some areas there was ",
+            " . The balls of ice were enormous!"
+          ],
+          "answers": [
+            [
+              "hail"
+            ]
+          ],
+          "wideGaps": true
+        },
+        {
+          "id": "2b-5",
+          "number": 5,
+          "prompt": "Starts with: th…",
+          "input": "gaps",
+          "segments": [
+            "Last night there was a violent storm and the sound of ",
+            " woke me up."
+          ],
+          "answers": [
+            [
+              "thunder"
+            ]
+          ],
+          "wideGaps": true
+        },
+        {
+          "id": "2b-6",
+          "number": 6,
+          "prompt": "Starts with: dr…",
+          "input": "gaps",
+          "segments": [
+            "The government wants us to save water because of the ",
+            "."
+          ],
+          "answers": [
+            [
+              "drought"
+            ]
+          ],
+          "wideGaps": true
+        },
+        {
+          "id": "2b-7",
+          "number": 7,
+          "prompt": "Starts with: m…",
+          "input": "gaps",
+          "segments": [
+            "In India, the ",
+            " usually lasts until October. The rain can be very heavy."
+          ],
+          "answers": [
+            [
+              "monsoon"
+            ]
+          ],
+          "wideGaps": true
+        },
+        {
+          "id": "2b-8",
+          "number": 8,
+          "prompt": "Starts with: l…",
+          "input": "gaps",
+          "segments": [
+            "The ",
+            " lit up the sky during the thunderstorm."
+          ],
+          "answers": [
+            [
+              "lightning"
+            ]
+          ],
+          "wideGaps": true
+        },
+        {
+          "id": "2b-9",
+          "number": 9,
+          "prompt": "Starts with: h…",
+          "input": "gaps",
+          "segments": [
+            "Hundreds of trees blew down in the ",
+            ", and several buildings were damaged."
+          ],
+          "answers": [
+            [
+              "hurricane"
+            ]
+          ],
+          "wideGaps": true
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw19-ex2c",
+      "title": "2c · Match 1–9 to a–i",
+      "instructions": "Read the nine sentence endings below, then select the matching letter a–i for each beginning. Use each letter once.",
+      "wordBank": [
+        "a — roads, so drivers should take care.",
+        "b — next week – we’re going on a cruise.",
+        "c — skies so that they can see the solar eclipse.",
+        "d — sunshine today, and it will be quite warm.",
+        "e — rain, so the barbecue has been cancelled.",
+        "f — winds during last night’s storm.",
+        "g — so I’m taking my sunglasses and an umbrella.",
+        "h — fog, so several flights have been cancelled.",
+        "i — periods that we didn’t spend much time at the beach."
+      ],
+      "items": [
+        {
+          "id": "2c-1",
+          "number": 1,
+          "example": true,
+          "prompt": "Everyone is hoping for clear",
+          "exampleAnswer": "c — skies so that they can see the solar eclipse."
+        },
+        {
+          "id": "2c-2",
+          "number": 2,
+          "prompt": "They said the weather will be changeable,",
+          "input": "select",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i"
+          ],
+          "answer": 6
+        },
+        {
+          "id": "2c-3",
+          "number": 3,
+          "prompt": "There were so few sunny",
+          "input": "select",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i"
+          ],
+          "answer": 8
+        },
+        {
+          "id": "2c-4",
+          "number": 4,
+          "prompt": "The forecast is for heavy",
+          "input": "select",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i"
+          ],
+          "answer": 4
+        },
+        {
+          "id": "2c-5",
+          "number": 5,
+          "prompt": "Planes can’t take off in this thick",
+          "input": "select",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i"
+          ],
+          "answer": 7
+        },
+        {
+          "id": "2c-6",
+          "number": 6,
+          "prompt": "Driving will be dangerous this morning because of the icy",
+          "input": "select",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "2c-7",
+          "number": 7,
+          "prompt": "Most parts of the country will enjoy bright",
+          "input": "select",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "2c-8",
+          "number": 8,
+          "prompt": "Many trees were blown down by strong",
+          "input": "select",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i"
+          ],
+          "answer": 5
+        },
+        {
+          "id": "2c-9",
+          "number": 9,
+          "prompt": "We hope the weather will be more settled",
+          "input": "select",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "totalPoints": 21
+}
