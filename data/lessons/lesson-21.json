@@ -1,0 +1,603 @@
+{
+  "id": "lesson-21",
+  "number": 21,
+  "title": "4B A risky business · Conditionals and future time clauses",
+  "subtitle": "B2.1 · English File Upper-Intermediate · Unit 4B, Grammar 1a–c",
+  "status": "available",
+  "publishedAt": "2026-12-09",
+  "notification": {
+    "enabled": true,
+    "version": 1
+  },
+  "grammarIds": [
+    "grammar-lesson-21-zero-conditional",
+    "grammar-lesson-21-first-conditional",
+    "grammar-lesson-21-future-time-clauses"
+  ],
+  "vocabularyId": null,
+  "blocks": [
+    {
+      "type": "grammar-link",
+      "grammarId": "grammar-lesson-21-zero-conditional",
+      "title": "Zero conditional: факты и закономерности",
+      "text": "Present Simple в условии и результате, употребление, особенности и тест.",
+      "buttonLabel": "Open grammar"
+    },
+    {
+      "type": "grammar-link",
+      "grammarId": "grammar-lesson-21-first-conditional",
+      "title": "First conditional: реальное будущее",
+      "text": "Условие в Present Simple, результат в will / can / imperative, важные исключения.",
+      "buttonLabel": "Open grammar"
+    },
+    {
+      "type": "grammar-link",
+      "grammarId": "grammar-lesson-21-future-time-clauses",
+      "title": "Future time clauses: when, until, unless, in case и другие",
+      "text": "Как правильно выбирать союз, почему после него не ставят will и что меняет смысл.",
+      "buttonLabel": "Open grammar"
+    },
+    {
+      "type": "section",
+      "title": "4B · A RISKY BUSINESS — 1 GRAMMAR: zero and first conditionals, future time clauses"
+    },
+    {
+      "type": "exercise",
+      "id": "hw21-ex1a",
+      "title": "1a · Complete the sentence and classify the conditional",
+      "instructions": "Choose ONE verb phrase from the list for each sentence. Then choose 0 (zero conditional: general fact) or 1 (first conditional: real future possibility). The example shows BOTH answers. Each remaining verb phrase is used once.",
+      "wordBank": [
+        "are",
+        "cooks",
+        "doesn’t answer",
+        "doesn’t come",
+        "don’t get (example)",
+        "eat",
+        "’ll stay",
+        "won’t move"
+      ],
+      "items": [
+        {
+          "id": "1a-1",
+          "number": 1,
+          "example": true,
+          "prompt": "Plants die if they ______ enough water. ___",
+          "exampleAnswer": "don’t get · 0",
+          "workedExample": {
+            "question": "Plants die if they ______ enough water. 0 or 1?",
+            "completed": [
+              "Plants die if they ",
+              "don’t get",
+              " enough water. Type: 0 (zero conditional)."
+            ],
+            "explanation": "Сначала выбираем don’t get из списка, затем 0: это общий факт. Обе части стоят в Present Simple."
+          }
+        },
+        {
+          "id": "1a-2",
+          "number": 2,
+          "prompt": "",
+          "input": "select-gaps",
+          "segments": [
+            "If you ",
+            " too many calories, you put on weight.  Type: ",
+            ""
+          ],
+          "optionGroups": [
+            [
+              "are",
+              "cooks",
+              "doesn’t answer",
+              "doesn’t come",
+              "eat",
+              "’ll stay",
+              "won’t move"
+            ],
+            [
+              "0 — zero conditional",
+              "1 — first conditional"
+            ]
+          ],
+          "gapLabels": [
+            "Choose a verb from the list",
+            "Choose 0 (general fact) or 1 (real future possibility)"
+          ],
+          "answers": [
+            4,
+            0
+          ]
+        },
+        {
+          "id": "1a-3",
+          "number": 3,
+          "prompt": "",
+          "input": "select-gaps",
+          "segments": [
+            "I",
+            " at a friend’s house tonight if I miss the last train.  Type: ",
+            ""
+          ],
+          "optionGroups": [
+            [
+              "are",
+              "cooks",
+              "doesn’t answer",
+              "doesn’t come",
+              "eat",
+              "’ll stay",
+              "won’t move"
+            ],
+            [
+              "0 — zero conditional",
+              "1 — first conditional"
+            ]
+          ],
+          "gapLabels": [
+            "Choose a verb from the list",
+            "Choose 0 (general fact) or 1 (real future possibility)"
+          ],
+          "answers": [
+            5,
+            1
+          ]
+        },
+        {
+          "id": "1a-4",
+          "number": 4,
+          "prompt": "",
+          "input": "select-gaps",
+          "segments": [
+            "My sister ",
+            " her phone if she’s watching a film on TV.  Type: ",
+            ""
+          ],
+          "optionGroups": [
+            [
+              "are",
+              "cooks",
+              "doesn’t answer",
+              "doesn’t come",
+              "eat",
+              "’ll stay",
+              "won’t move"
+            ],
+            [
+              "0 — zero conditional",
+              "1 — first conditional"
+            ]
+          ],
+          "gapLabels": [
+            "Choose a verb from the list",
+            "Choose 0 (general fact) or 1 (real future possibility)"
+          ],
+          "answers": [
+            2,
+            0
+          ]
+        },
+        {
+          "id": "1a-5",
+          "number": 5,
+          "prompt": "",
+          "input": "select-gaps",
+          "segments": [
+            "Some dogs bite if they ",
+            " scared.  Type: ",
+            ""
+          ],
+          "optionGroups": [
+            [
+              "are",
+              "cooks",
+              "doesn’t answer",
+              "doesn’t come",
+              "eat",
+              "’ll stay",
+              "won’t move"
+            ],
+            [
+              "0 — zero conditional",
+              "1 — first conditional"
+            ]
+          ],
+          "gapLabels": [
+            "Choose a verb from the list",
+            "Choose 0 (general fact) or 1 (real future possibility)"
+          ],
+          "answers": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "1a-6",
+          "number": 6,
+          "prompt": "",
+          "input": "select-gaps",
+          "segments": [
+            "If we don’t sell our house, we ",
+            ".  Type: ",
+            ""
+          ],
+          "optionGroups": [
+            [
+              "are",
+              "cooks",
+              "doesn’t answer",
+              "doesn’t come",
+              "eat",
+              "’ll stay",
+              "won’t move"
+            ],
+            [
+              "0 — zero conditional",
+              "1 — first conditional"
+            ]
+          ],
+          "gapLabels": [
+            "Choose a verb from the list",
+            "Choose 0 (general fact) or 1 (real future possibility)"
+          ],
+          "answers": [
+            6,
+            1
+          ]
+        },
+        {
+          "id": "1a-7",
+          "number": 7,
+          "prompt": "",
+          "input": "select-gaps",
+          "segments": [
+            "If Justin ",
+            " dinner tonight, Karen will be delighted.  Type: ",
+            ""
+          ],
+          "optionGroups": [
+            [
+              "are",
+              "cooks",
+              "doesn’t answer",
+              "doesn’t come",
+              "eat",
+              "’ll stay",
+              "won’t move"
+            ],
+            [
+              "0 — zero conditional",
+              "1 — first conditional"
+            ]
+          ],
+          "gapLabels": [
+            "Choose a verb from the list",
+            "Choose 0 (general fact) or 1 (real future possibility)"
+          ],
+          "answers": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "1a-8",
+          "number": 8,
+          "prompt": "",
+          "input": "select-gaps",
+          "segments": [
+            "If the bus ",
+            " soon, I’ll get a taxi.  Type: ",
+            ""
+          ],
+          "optionGroups": [
+            [
+              "are",
+              "cooks",
+              "doesn’t answer",
+              "doesn’t come",
+              "eat",
+              "’ll stay",
+              "won’t move"
+            ],
+            [
+              "0 — zero conditional",
+              "1 — first conditional"
+            ]
+          ],
+          "gapLabels": [
+            "Choose a verb from the list",
+            "Choose 0 (general fact) or 1 (real future possibility)"
+          ],
+          "answers": [
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw21-ex1b",
+      "title": "1b · Complete the sentences with the correct verb form",
+      "instructions": "Type ONLY the missing verb form, using the verb in brackets. Check whether the sentence describes a fact, a real future possibility, or an action happening now. The example is completed in the sentence.",
+      "items": [
+        {
+          "id": "1b-1",
+          "number": 1,
+          "example": true,
+          "prompt": "______ your swimsuit if you want to use the pool. (bring)",
+          "exampleAnswer": "Bring",
+          "workedExample": {
+            "question": "______ your swimsuit if you want to use the pool. (bring)",
+            "completed": [
+              "",
+              "Bring",
+              " your swimsuit if you want to use the pool."
+            ],
+            "explanation": "Сюда нужна повелительная форма Bring (без will и без to). Условие if you want to use the pool содержит Present Simple."
+          }
+        },
+        {
+          "id": "1b-2",
+          "number": 2,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "If my husband ",
+            " home before 7.30, he gets caught in the rush-hour traffic. (not leave)"
+          ],
+          "answers": [
+            [
+              "doesn’t leave",
+              "does not leave"
+            ]
+          ]
+        },
+        {
+          "id": "1b-3",
+          "number": 3,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "It’s raining. You’ll get wet if you ",
+            " an umbrella with you. (not take)"
+          ],
+          "answers": [
+            [
+              "don’t take",
+              "do not take"
+            ]
+          ]
+        },
+        {
+          "id": "1b-4",
+          "number": 4,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "Don’t interrupt Emily if she ",
+            ". (study)"
+          ],
+          "answers": [
+            [
+              "is studying",
+              "’s studying",
+              "'s studying"
+            ]
+          ]
+        },
+        {
+          "id": "1b-5",
+          "number": 5,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "If you ",
+            " 18 or over, you can vote in a general election. (be)"
+          ],
+          "answers": [
+            [
+              "are"
+            ]
+          ]
+        },
+        {
+          "id": "1b-6",
+          "number": 6,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "If you can’t take me to the airport, I ",
+            " a friend. (ask)"
+          ],
+          "answers": [
+            [
+              "will ask",
+              "’ll ask",
+              "'ll ask"
+            ]
+          ]
+        },
+        {
+          "id": "1b-7",
+          "number": 7,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "If you ",
+            " Jessie Burton’s new book yet, I’ll buy you a copy for your birthday. (not read)"
+          ],
+          "answers": [
+            [
+              "haven’t read",
+              "have not read"
+            ]
+          ]
+        },
+        {
+          "id": "1b-8",
+          "number": 8,
+          "prompt": "",
+          "input": "gaps",
+          "segments": [
+            "If I ",
+            " eight hours’ sleep, I always feel awful the next day. (not get)"
+          ],
+          "answers": [
+            [
+              "don’t get",
+              "do not get"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "hw21-ex1c",
+      "title": "1c · Rewrite using future time expressions",
+      "instructions": "Read the first sentence(s). Complete the SECOND sentence so that it means the same. Use a time expression from the list plus NO MORE THAN TWO other words. Type the entire missing phrase in the blank, not the whole sentence. Use each expression once.",
+      "wordBank": [
+        "after (example)",
+        "as soon as",
+        "before",
+        "if",
+        "in case",
+        "unless",
+        "until",
+        "when"
+      ],
+      "items": [
+        {
+          "id": "1c-1",
+          "number": 1,
+          "example": true,
+          "prompt": "I’ll do my Pilates, and then I’ll have a shower.\nI’ll have a shower ______ my Pilates.",
+          "exampleAnswer": "after I do",
+          "workedExample": {
+            "question": "I’ll do my Pilates, and then I’ll have a shower.\nI’ll have a shower ______ my Pilates.",
+            "completed": [
+              "I’ll have a shower ",
+              "after I do",
+              " my Pilates."
+            ],
+            "explanation": "После after добавляем I do, а не I will do: после союзов времени о будущем используем Present Simple. Вписывать нужно только after I do."
+          }
+        },
+        {
+          "id": "1c-2",
+          "number": 2,
+          "prompt": "My boyfriend will arrive at his hotel. He’ll call me immediately.",
+          "input": "gaps",
+          "segments": [
+            "My boyfriend will call me ",
+            " at his hotel."
+          ],
+          "answers": [
+            [
+              "as soon as he arrives"
+            ]
+          ],
+          "wideGaps": true
+        },
+        {
+          "id": "1c-3",
+          "number": 3,
+          "prompt": "We’ll arrive in time for lunch if the traffic isn’t bad.",
+          "input": "gaps",
+          "segments": [
+            "We’ll arrive in time for lunch ",
+            " is bad."
+          ],
+          "answers": [
+            [
+              "unless the traffic"
+            ]
+          ],
+          "wideGaps": true
+        },
+        {
+          "id": "1c-4",
+          "number": 4,
+          "prompt": "I’m going to call my husband. He might forget his doctor’s appointment.",
+          "input": "gaps",
+          "segments": [
+            "I’m going to call my husband ",
+            " his doctor’s appointment."
+          ],
+          "answers": [
+            [
+              "in case he forgets"
+            ]
+          ],
+          "wideGaps": true
+        },
+        {
+          "id": "1c-5",
+          "number": 5,
+          "prompt": "Sarah is going to pack her suitcase. Then she’ll go to bed.",
+          "input": "gaps",
+          "segments": [
+            "Sarah is going to pack her suitcase ",
+            " to bed."
+          ],
+          "answers": [
+            [
+              "before she goes"
+            ]
+          ],
+          "wideGaps": true
+        },
+        {
+          "id": "1c-6",
+          "number": 6,
+          "prompt": "We’ll wait for you to get home, then we’ll have dinner.",
+          "input": "gaps",
+          "segments": [
+            "We won’t have dinner ",
+            " home."
+          ],
+          "answers": [
+            [
+              "until you get"
+            ]
+          ],
+          "wideGaps": true
+        },
+        {
+          "id": "1c-7",
+          "number": 7,
+          "prompt": "I might be late tonight, so don’t wait up for me.",
+          "input": "gaps",
+          "segments": [
+            "Don’t wait up for me ",
+            " late tonight."
+          ],
+          "answers": [
+            [
+              "if I’m",
+              "if I am",
+              "if I'm"
+            ]
+          ],
+          "wideGaps": true
+        },
+        {
+          "id": "1c-8",
+          "number": 8,
+          "prompt": "I’ll go to New York and I’ll stay with some friends.",
+          "input": "gaps",
+          "segments": [
+            "I’ll stay with some friends ",
+            " to New York."
+          ],
+          "answers": [
+            [
+              "when I go"
+            ]
+          ],
+          "wideGaps": true
+        }
+      ]
+    }
+  ],
+  "totalPoints": 28
+}
