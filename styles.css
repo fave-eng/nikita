@@ -3535,3 +3535,87 @@ body[data-view="lesson"] #lesson-root {
   [data-task="hw20-ex3a"] .exercise-control { padding-left: 0; }
   .exercise-item-word-bank { margin-left: 0; }
 }
+
+
+/* Homework 21: unit 4B conditionals and clause rewrites */
+[data-task="hw21-ex1a"] .exercise-item:not(.exercise-example) {
+  border-color: #d9e3f2;
+}
+[data-task="hw21-ex1a"] .exercise-item:not(.exercise-example) .exercise-item-header {
+  margin-bottom: 7px;
+}
+[data-task="hw21-ex1a"] .exercise-item:not(.exercise-example) .exercise-prompt:empty,
+[data-task="hw21-ex1b"] .exercise-item:not(.exercise-example) .exercise-prompt:empty {
+  display: none;
+}
+[data-task="hw21-ex1a"] .exercise-control,
+[data-task="hw21-ex1b"] .exercise-control,
+[data-task="hw21-ex1c"] .exercise-control { min-width: 0; }
+[data-task="hw21-ex1a"] .sentence-gaps.has-select-gaps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 6px;
+  align-items: center;
+  color: #243247;
+  font-size: .97rem;
+  line-height: 1.8;
+}
+[data-task="hw21-ex1a"] .dialogue-answer-select {
+  display: inline-block;
+  flex: 0 1 auto;
+  width: auto;
+  min-width: 160px;
+  max-width: 100%;
+  min-height: 43px;
+  margin: 0;
+  padding: 7px 30px 7px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  background: #f8fafc;
+  color: #1e293b;
+  font: inherit;
+  font-size: .93rem;
+  font-weight: 700;
+  text-align: left;
+}
+[data-task="hw21-ex1a"] .dialogue-answer-select[data-gap-index="1"] {
+  min-width: 180px;
+  max-width: min(100%, 225px);
+  background: #f5f3ff;
+  border-color: #ddd6fe;
+}
+[data-task="hw21-ex1b"] .sentence-gaps,
+[data-task="hw21-ex1c"] .sentence-gaps {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 7px 5px;
+  line-height: 2.25;
+}
+[data-task="hw21-ex1b"] .gap-input {
+  width: clamp(160px, 32vw, 225px);
+  max-width: 100%;
+  text-align: left;
+  font-weight: 700;
+}
+[data-task="hw21-ex1c"] .gap-input {
+  width: clamp(220px, 45vw, 330px);
+  max-width: 100%;
+  text-align: left;
+  font-weight: 700;
+}
+[data-task="hw21-ex1c"] .exercise-item:not(.exercise-example) .exercise-prompt {
+  font-weight: 650;
+  color: #475569;
+}
+[data-task="hw21-ex1a"] .word-bank,
+[data-task="hw21-ex1c"] .word-bank {
+  gap: 8px;
+}
+@media(max-width: 640px) {
+  [data-task="hw21-ex1a"] .exercise-control { padding-left: 0; }
+  [data-task="hw21-ex1a"] .dialogue-answer-select[data-gap-index="0"] { width: min(100%, 235px); }
+  [data-task="hw21-ex1a"] .dialogue-answer-select[data-gap-index="1"] { width: min(100%, 225px); }
+  [data-task="hw21-ex1b"] .gap-input { width: min(100%, 205px); }
+  [data-task="hw21-ex1c"] .gap-input { width: min(100%, 310px); }
+}
