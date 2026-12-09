@@ -1220,7 +1220,8 @@
       const segments = Array.isArray(item.segments) ? item.segments : [];
       const gapClass = `${item.layout === 'dialogue' ? 'sentence-gaps is-dialogue' : 'sentence-gaps'}${item.wideGaps ? ' has-wide-gaps' : ''}`;
       const segmentMarkup = (segment) => escapeHtml(segment).replaceAll('\n', '<br>');
-      control = `<div class="${gapClass}" aria-label="${prompt}">${answers.map((answer, gapIndex) => `${gapIndex < segments.length ? `<span>${segmentMarkup(segments[gapIndex])}</span>` : ''}<input class="gap-input" data-gap-index="${gapIndex}" aria-label="Gap ${gapIndex + 1}" autocomplete="off">`).join('')}${segments.length > answers.length ? `<span>${segmentMarkup(segments[segments.length - 1])}</span>` : ''}</div>`;
+      const labels = Array.isArray(item.gapNumbers) ? item.gapNumbers : [];
+      control = `<div class="${gapClass}" aria-label="${prompt}">${answers.map((answer, gapIndex) => `${gapIndex < segments.length ? `<span>${segmentMarkup(segments[gapIndex])}</span>` : ''}${labels[gapIndex] ? `<span class="gap-index-marker" aria-hidden="true">${escapeHtml(labels[gapIndex])}</span>` : ''}<input class="gap-input" data-gap-index="${gapIndex}" aria-label="Gap ${escapeHtml(labels[gapIndex] || gapIndex + 1)}" autocomplete="off">`).join('')}${segments.length > answers.length ? `<span>${segmentMarkup(segments[segments.length - 1])}</span>` : ''}</div>`;
     } else if (item.input === 'select-gaps') {
       const answers = Array.isArray(item.answers) ? item.answers : [];
       const segments = Array.isArray(item.segments) ? item.segments : [];
@@ -1251,9 +1252,12 @@
       control = `<input class="text-field" id="${escapeHtml(inputId)}" autocomplete="off" placeholder="${escapeHtml(item.placeholder || '')}">`;
     }
 
+    const itemBank = Array.isArray(item.wordBank) && item.wordBank.length
+      ? `<div class="exercise-item-word-bank" aria-label="Words for this paragraph">${item.wordBank.map((word) => `<span>${escapeHtml(word)}</span>`).join('')}</div>`
+      : '';
     return `<div class="exercise-item" data-exercise-item="${escapeHtml(itemId)}" data-input-type="${escapeHtml(item.input || 'text')}">
       <div class="exercise-item-header">${numberMarkup}<label class="exercise-prompt" for="${escapeHtml(inputId)}">${prompt}</label></div>
-      <div class="exercise-control">${control}</div>
+      ${itemBank}<div class="exercise-control">${control}</div>
       <div class="feedback" aria-live="polite"></div>
     </div>`;
   }
