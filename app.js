@@ -1035,7 +1035,7 @@
 
     root.innerHTML = [
       homeworkCatalogHadErrors ? '<div class="card info-card" role="status"><p class="muted">Some materials could not be loaded. Available homework is shown below. The list will retry automatically.</p></div>' : '',
-      renderGroup('To do', toDo, 'homework-group-todo'),
+      renderGroup('New', toDo, 'homework-group-todo'),
       renderGroup('Completed', done, 'homework-group-done'),
       renderGroup('Soon', comingSoon, 'homework-group-locked')
     ].join('');
