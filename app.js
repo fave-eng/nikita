@@ -1229,11 +1229,12 @@
       const gapClass = item.layout === 'dialogue' ? 'sentence-gaps is-dialogue has-select-gaps' : 'sentence-gaps has-select-gaps';
       const segmentMarkup = (segment) => escapeHtml(segment).replaceAll('\n', '<br>');
       const optionGroups = Array.isArray(item.optionGroups) ? item.optionGroups : null;
+      const gapLabels = Array.isArray(item.gapLabels) ? item.gapLabels : [];
       const optionMarkupFor = (gapIndex) => {
         const gapOptions = Array.isArray(optionGroups?.[gapIndex]) ? optionGroups[gapIndex] : options;
         return gapOptions.map((option, optionIndex) => `<option value="${optionIndex}">${escapeHtml(option)}</option>`).join('');
       };
-      control = `<div class="${gapClass}" aria-label="${prompt}">${answers.map((answer, gapIndex) => `${gapIndex < segments.length ? `<span>${segmentMarkup(segments[gapIndex])}</span>` : ''}<select class="dialogue-answer-select" data-gap-index="${gapIndex}" aria-label="Gap ${gapIndex + 1}: choose a, b, or c"><option value="">Choose</option>${optionMarkupFor(gapIndex)}</select>`).join('')}${segments.length > answers.length ? `<span>${segmentMarkup(segments[segments.length - 1])}</span>` : ''}</div>`;
+      control = `<div class="${gapClass}" aria-label="${prompt}">${answers.map((answer, gapIndex) => `${gapIndex < segments.length ? `<span>${segmentMarkup(segments[gapIndex])}</span>` : ''}<select class="dialogue-answer-select" data-gap-index="${gapIndex}" aria-label="${escapeHtml(gapLabels[gapIndex] || `Gap ${gapIndex + 1}: choose an answer`)}"><option value="">Choose</option>${optionMarkupFor(gapIndex)}</select>`).join('')}${segments.length > answers.length ? `<span>${segmentMarkup(segments[segments.length - 1])}</span>` : ''}</div>`;
     } else if (item.input === 'mark') {
       let markIndex = 0;
       const paragraphs = Array.isArray(item.paragraphs) ? item.paragraphs : [];
